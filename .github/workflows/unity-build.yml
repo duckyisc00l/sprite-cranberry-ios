@@ -84,6 +84,8 @@ jobs:
           echo "C# errors: $(wc -l < out/cs-errors.txt)" | tee -a out/summary.txt
           grep -oE "error CS[0-9]+" out/cs-errors.txt | sort | uniq -c | sort -rn | head -20 | tee -a out/summary.txt
           grep -E "CI (BUILD|COMPILE) RESULT|Scripts have compiler errors|No valid Unity Editor license" out/unity.log | head -5 | tee -a out/summary.txt
+          # Unity exits 0 when scripts don't compile (the build method never runs): fail the job then
+          if grep -q "Scripts have compiler errors" out/unity.log; then code=1; echo "failing: scripts have compiler errors" | tee -a out/summary.txt; fi
           grep -E "^CI |CI URP|lab:" out/unity.log | head -60 > out/ci-lines.txt || true
           grep -E "Compiling shader \"" out/unity.log | sed -E 's/.*Compiling shader "([^"]+)".*/\1/' | sort | uniq -c | sort -rn | head -40 > out/shader-compiles.txt || true
           grep -A25 "CI BUILD ERROR" out/unity.log | grep -vE "StackTraceUtility|DebugLogHandler|UnityEngine.Logger|UnityEngine.Debug:" | head -200 | tee -a out/summary.txt || true

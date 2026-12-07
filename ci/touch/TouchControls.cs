@@ -196,8 +196,10 @@ public class TouchControls : MonoBehaviour
         TInput.look = Vector2.zero;
 
         bool playing = Cursor.lockState == CursorLockMode.Locked;
-        if (UnityEngine.InputSystem.Gamepad.current != null && UnityEngine.InputSystem.Gamepad.current.wasUpdatedThisFrame
-            && UnityEngine.InputSystem.Gamepad.current.CheckStateIsAtDefaultIgnoringNoise() == false) hiddenByPad = true;
+        var g = UnityEngine.InputSystem.Gamepad.current;   // a controller in use hides the touch controls (G3)
+        if (g != null && (g.leftStick.ReadValue().sqrMagnitude > 0.1f || g.rightStick.ReadValue().sqrMagnitude > 0.1f
+            || g.buttonSouth.isPressed || g.buttonEast.isPressed || g.buttonWest.isPressed || g.buttonNorth.isPressed
+            || g.startButton.isPressed || g.leftTrigger.isPressed || g.rightTrigger.isPressed)) hiddenByPad = true;
         if (Input.touchCount > 0) hiddenByPad = false;
         bool show = playing && !hiddenByPad;
         if (canvas.enabled != show) { canvas.enabled = show; if (!show) ReleaseAll(); }
