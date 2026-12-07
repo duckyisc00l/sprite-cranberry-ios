@@ -73,13 +73,19 @@ jobs:
           set +e
           method=CI.Build.Compile; [ "${{ inputs.mode }}" != compile ] && method=CI.Build.iOS
           [ "${{ inputs.mode }}" = sim ] && export CI_SIMULATOR=1
+          # heartbeat: every 2 minutes, what Unity is doing (shader compiles, CI lines), so a slow step shows where the time goes
+          ( while sleep 120; do echo "--- $(date +%H:%M) $(grep -c 'Compiling shader' out/unity.log 2>/dev/null) shader compiles; $(tail -1 out/unity.log 2>/dev/null | cut -c1-160)"; done ) &
+          beat=$!
           "$UNITY_EDITOR_PATH" -batchmode -nographics -projectPath "$PWD/proj" -buildTarget iOS \
             -executeMethod $method -logFile out/unity.log
+          kill $beat 2>/dev/null
           code=$?; echo "unity exit $code" | tee out/summary.txt
           grep -E "error CS[0-9]+" out/unity.log | sed 's#.*/proj/##' | sort -u > out/cs-errors.txt
           echo "C# errors: $(wc -l < out/cs-errors.txt)" | tee -a out/summary.txt
           grep -oE "error CS[0-9]+" out/cs-errors.txt | sort | uniq -c | sort -rn | head -20 | tee -a out/summary.txt
           grep -E "CI (BUILD|COMPILE) RESULT|Scripts have compiler errors|No valid Unity Editor license" out/unity.log | head -5 | tee -a out/summary.txt
+          grep -E "^CI |CI URP|lab:" out/unity.log | head -60 > out/ci-lines.txt || true
+          grep -E "Compiling shader \"" out/unity.log | sed -E 's/.*Compiling shader "([^"]+)".*/\1/' | sort | uniq -c | sort -rn | head -40 > out/shader-compiles.txt || true
           grep -A25 "CI BUILD ERROR" out/unity.log | grep -vE "StackTraceUtility|DebugLogHandler|UnityEngine.Logger|UnityEngine.Debug:" | head -200 | tee -a out/summary.txt || true
           # every error line with 3 lines after it (the log is too long to keep whole)
           grep -nE -A3 "(^|[^a-z])(Error|error|Exception|BuildFailedException)([^a-z]|$)|Building .* failed" out/unity.log \

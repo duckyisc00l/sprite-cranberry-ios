@@ -34,6 +34,20 @@ namespace CI
             asset.renderScale = 1f;
             asset.msaaSampleCount = 2;
             asset.maxAdditionalLightsCount = 8;
+            // Fewer shader variants to compile: switch off URP features this game never used in HDRP
+            // either way on a phone (URP strips the variants of features that are off).
+            var so = new SerializedObject(asset);
+            void SetB(string n, bool v) { var p = so.FindProperty(n); if (p != null) p.boolValue = v; else Debug.Log("CI URP: no field " + n); }
+            SetB("m_AdditionalLightShadowsSupported", false);
+            SetB("m_SoftShadowsSupported", true);
+            SetB("m_SupportsLightLayers", false);
+            SetB("m_ReflectionProbeBlending", false);
+            SetB("m_ReflectionProbeBoxProjection", false);
+            SetB("m_SupportsLightCookies", false);
+            SetB("m_UseFastSRGBLinearConversion", false);
+            SetB("m_ConservativeEnclosingSphere", true);
+            var strip = so.FindProperty("m_ShaderVariantLogLevel"); if (strip != null) strip.intValue = 1;
+            so.ApplyModifiedPropertiesWithoutUndo();
             EditorUtility.SetDirty(asset);
             GraphicsSettings.renderPipelineAsset = asset;
             var names = QualitySettings.names;
