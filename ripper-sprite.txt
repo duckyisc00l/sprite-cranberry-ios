@@ -1,0 +1,121 @@
+load 302 (form) 
+export 302 (form) 
+backend: Mono
+seconds: 58
+project: /home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/export/sprite/ExportedProject
+files: 7049
+scenes: 3
+textures: 167
+audio: 60
+all .cs by folder:
+    502 Scripts/Unity.RenderPipelines.HighDefinition.Runtime
+    411 Scripts/Unity.VisualScripting.Flow
+    408 Scripts/Unity.VisualScripting.Core
+    326 Scripts/Unity.InputSystem
+    303 Scripts/Unity.Burst.Cecil
+    265 Scripts/Newtonsoft.Json
+    256 Scripts/Unity.RenderPipelines.Core.Runtime
+    230 Scripts/Unity.Burst.Cecil.Pdb
+    138 Scripts/Unity.ProBuilder
+    116 Scripts/UnityEngine.UI
+    113 Scripts/Unity.TextMeshPro
+     84 Scripts/Unity.Timeline
+     76 Scripts/Unity.Mathematics
+     69 Scripts/Unity.VisualScripting.Antlr3.Runtime
+     66 Scripts/Unity.Services.Core.Internal
+all .dll: 0 
+game scripts (.cs under Assets/Scripts): 3738
+script folders: Assembly-CSharp Newtonsoft.Json System.Runtime.CompilerServices.Unsafe Unity.Burst Unity.Burst.Cecil Unity.Burst.Cecil.Mdb Unity.Burst.Cecil.Pdb Unity.Burst.Cecil.Rocks Unity.Burst.Unsafe Unity.InputSystem Unity.Mathematics Unity.ProBuilder Unity.ProBuilder.Csg Unity.ProBuilder.KdTree Unity.ProBuilder.Poly2Tri Unity.ProBuilder.Stl Unity.RenderPipelines.Core.Runtime Unity.RenderPipelines.Core.ShaderLibrary Unity.RenderPipelines.HighDefinition.Config.Runtime Unity.RenderPipelines.HighDefinition.Runtime Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary Unity.Services.Core Unity.Services.Core.Analytics Unity.Services.Core.Configuration Unity.Services.Core.Device Unity.Services.Core.Environments Unity.Services.Core.Environments.Internal Unity.Services.Core.Internal Unity.Services.Core.Networking Unity.Services.Core.Registration Unity.Services.Core.Scheduler Unity.Services.Core.Telemetry Unity.Services.Core.Threading Unity.TerrainTools Unity.TextMeshPro Unity.Timeline Unity.VisualEffectGraph.Runtime Unity.VisualScripting.Antlr3.Runtime Unity.VisualScripting.Core Unity.VisualScripting.Flow Unity.VisualScripting.State UnityEngine.UI 
+stub bodies (throw null / NotImplemented): 2075
+ProjectVersion: m_EditorVersion: 2021.3.6f1
+packages: com.unity.modules.ai com.unity.modules.androidjni com.unity.modules.animation com.unity.modules.assetbundle com.unity.modules.audio com.unity.modules.cloth com.unity.modules.director com.unity.modules.imageconversion com.unity.modules.imgui com.unity.modules.jsonserialize com.unity.modules.particlesystem com.unity.modules.physics com.unity.modules.physics2d com.unity.modules.screencapture com.unity.modules.terrain com.unity.modules.terrainphysics com.unity.modules.tilemap com.unity.modules.ui com.unity.modules.uielements com.unity.modules.umbra com.unity.modules.unityanalytics com.unity.modules.unitywebrequest com.unity.modules.unitywebrequestassetbundle com.unity.modules.unitywebrequestaudio com.unity.modules.unitywebrequesttexture com.unity.modules.unitywebrequestwww com.unity.modules.vehicles com.unity.modules.video com.unity.modules.vr com.unity.modules.wind com.unity.modules.xr
+android plugins: 
+--- sample script (first 60 lines of the biggest game script)
+/home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/export/sprite/ExportedProject/Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/JsonTextReader.cs
+using System;
+using System.Globalization;
+using System.IO;
+using System.Numerics;
+using System.Runtime.CompilerServices;
+using System.Threading;
+using System.Threading.Tasks;
+using Newtonsoft.Json.Utilities;
+
+namespace Newtonsoft.Json
+{
+	public class JsonTextReader : JsonReader, IJsonLineInfo
+	{
+		private readonly bool _safeAsync;
+
+		private const char UnicodeReplacementChar = '\ufffd';
+
+		private const int MaximumJavascriptIntegerCharacterLength = 380;
+
+		private const int LargeBufferLength = 1073741823;
+
+		private readonly TextReader _reader;
+
+		private char[]? _chars;
+
+		private int _charsUsed;
+
+		private int _charPos;
+
+		private int _lineStartPos;
+
+		private int _lineNumber;
+
+		private bool _isEndOfFile;
+
+		private StringBuffer _stringBuffer;
+
+		private StringReference _stringReference;
+
+		private IArrayPool<char>? _arrayPool;
+
+		public JsonNameTable? PropertyNameTable { get; set; }
+
+		public IArrayPool<char>? ArrayPool
+		{
+			get
+			{
+				return _arrayPool;
+			}
+			set
+			{
+				if (value == null)
+				{
+					throw new ArgumentNullException("value");
+				}
+				_arrayPool = value;
+			}
+		}
+
+		public int LineNumber
+--- server log lines for this game (errors, warnings, scripting)
+General : ScriptContentLevel: Level2
+General : ScriptExportMode: Decompiled
+General : ScriptLanguageVersion: AutoSafe
+Import : Files use the 'Mono' scripting backend.
+Import : During Mono initialization, found 131 assemblies
+Processing : Processing Scriptable Object Groups
+Import : Assembly 'UnityEngine.TestRunner' hasn't been found
+ExportProgress : (357/868) Exporting 'MonoBehaviour'
+ExportProgress : (370/868) Exporting 'MonoBehaviour'
+ExportProgress : (444/868) Exporting 'MonoBehaviour'
+ExportProgress : (446/868) Exporting 'MonoBehaviour'
+ExportProgress : (453/868) Exporting 'MonoBehaviour'
+ExportProgress : (669/868) Exporting 'Hidden/HDRP/MaterialError'
+ExportProgress : (676/868) Exporting 'Hidden/ScriptableRenderPipeline/DebugDisplayHDShadowMap'
+ExportProgress : (687/868) Exporting 'Hidden/ScriptableRenderPipeline/ShadowBlit'
+ExportProgress : (693/868) Exporting 'Hidden/Shader Graph/FallbackError'
+ExportProgress : (697/868) Exporting 'Hidden/ScriptableRenderPipeline/ShadowClear'
+ExportProgress : (796/868) Exporting 'ScriptExportCollection'
+Export : Exporting scripts...
+Export : Decompiling Unity.VisualScripting.Core
+Export : Decompiling Unity.VisualScripting.Flow
+Export : Decompiling Assembly-CSharp-firstpass
+Export : Decompiling Unity.VisualScripting.State
+Export : Decompiling Unity.VisualScripting.Antlr3.Runtime
+Export : Decompiling Assembly-CSharp
+Export : Saving game assemblies...
