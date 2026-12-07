@@ -4,5 +4,5 @@ Private iPhone port of *Thirstiest Time Of The Year Reimagined* (Wanna Sprite Cr
 
 Route (apk-to-ipa skill, step U7): recover the Unity project with AssetRipper, move HDRP to URP for iPhone, build with Unity on GitHub Actions.
 
-- `recover` workflow: game archive (release `data`) -> recovered project on branch `project-sprite`, reports on `r-recover`.
+- `recover` workflow: game archive (branch `data`, in parts) -> recovered project on branch `project-sprite`, reports on `r-recover`.
 - `unity-build` workflow: project branch -> compile check, Simulator run or unsigned IPA.

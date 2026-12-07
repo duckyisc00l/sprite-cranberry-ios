@@ -1,6 +1,6 @@
 name: recover
 # Skill step U7 for a PC Unity (Mono) build: fetch the game archive from the private
-# `data` release, recover the Unity project with AssetRipper, clean it up for iOS and
+# `data` branch, recover the Unity project with AssetRipper, clean it up for iOS and
 # push it to its own branch (project-sprite). Only reports go to branch r-recover.
 on:
   workflow_dispatch:
@@ -23,7 +23,10 @@ jobs:
       - name: Get the game from the data release
         run: |
           sudo apt-get install -y -q unrar >/dev/null
-          mkdir -p dl out && gh release download data -R "${{ github.repository }}" -D dl
+          # the original archive lives in 30 MB parts on the private `data` branch
+          mkdir -p dl out && git fetch -q --depth 1 origin data && git archive FETCH_HEAD | tar -x -C dl
+          cat dl/game.rar.part* > dl/game.rar && rm dl/game.rar.part*
+          echo "$(cat dl/game.rar.sha256)  dl/game.rar" | sha256sum -c
           mkdir -p game && unrar x -idq -o+ dl/*.rar game/
           root=$(dirname "$(find game -maxdepth 3 -type d -name '*_Data' | head -1)")
           echo "game root: $root" | tee out/root.txt
