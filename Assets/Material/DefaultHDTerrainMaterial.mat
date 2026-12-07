@@ -8,14 +8,13 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: DefaultHDTerrainMaterial
-  m_Shader: {fileID: 4800000, guid: b9619ee0cfaa337468001583ec331ab6, type: 3}
-  m_ValidKeywords:
-  - _TERRAIN_INSTANCED_PERPIXEL_NORMAL
+  m_Shader: {fileID: 4800000, guid: 69c1f799e772cb6438f56c23efccb782, type: 3}
+  m_ValidKeywords: []
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: 2225
+  m_CustomRenderQueue: -1
   stringTagMap: {}
   disabledShaderPasses:
   - MOTIONVECTORS
@@ -32,6 +31,10 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: {}
     m_Floats:
+    - _Cull: 2.0
+    - _ZWrite: 1.0
+    - _DstBlend: 0.0
+    - _SrcBlend: 1.0
       _AddPrecomputedVelocity: 0
       _CullMode: 2
       _EditorExpendedAreas: 0

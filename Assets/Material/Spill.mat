@@ -8,17 +8,15 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Spill
-  m_Shader: {fileID: 4800000, guid: 613a07343ad96ba4084644a2a4f4c7c0, type: 3}
-  m_ValidKeywords:
-  - _ENABLE_FOG_ON_TRANSPARENT
-  - _SURFACE_TYPE_TRANSPARENT
+  m_Shader: {fileID: 4800000, guid: 0406db5a14f94604a8c57ccfbc9f3b46, type: 3}
+  m_ValidKeywords: []
   m_InvalidKeywords:
   - _DISABLE_SSR_TRANSPARENT
   - _NORMALMAP_TANGENT_SPACE
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: 3000
+  m_CustomRenderQueue: -1
   stringTagMap:
     MotionVector: User
     RenderType: Transparent
@@ -49,6 +47,10 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: {}
     m_Floats:
+    - _Cull: 2.0
+    - _ZWrite: 1.0
+    - _DstBlend: 0.0
+    - _SrcBlend: 1.0
       _AORemapMax: 1
       _AORemapMin: 0
       _ATDistance: 1
