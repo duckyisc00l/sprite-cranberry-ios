@@ -29,6 +29,8 @@ jobs:
           echo "$(cat dl/game.rar.sha256)  dl/game.rar" | sha256sum -c
           mkdir -p game && unrar x -idq -o+ dl/*.rar game/
           root=$(dirname "$(find game -maxdepth 3 -type d -name '*_Data' | head -1)")
+          # ripper.sh reads "game root backend" split on spaces: give the folder a plain name
+          [ "$root" != game/pc ] && mv "$root" game/pc && root=game/pc
           echo "game root: $root" | tee out/root.txt
           python3 -c "import json,sys; json.dump([{'engine':'Unity','game':'sprite','root':sys.argv[1],'backend':'Mono','unity_version':'${UNITY_VERSION}'}], open('out/detect.json','w'))" "$root"
       - name: Recover with AssetRipper
