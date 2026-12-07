@@ -28,8 +28,16 @@ namespace CI
             return n.Contains("loading") || n.Contains("boot") || n.Contains("splash") ? 0 : n.Contains("main") || n.Contains("menu") ? 1 : 2;
         }
 
+        // project-specific setup that runs before every build (ci/urp/UrpSetup.cs, if present)
+        static void PreBuild()
+        {
+            var t = System.Type.GetType("CI.UrpSetup, Assembly-CSharp-Editor");
+            if (t != null) t.GetMethod("Run").Invoke(null, null);
+        }
+
         public static void iOS()
         {
+            PreBuild();
             var bundle = System.Environment.GetEnvironmentVariable("CI_BUNDLE_ID");
             if (!string.IsNullOrEmpty(bundle)) PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.iOS, bundle);
             PlayerSettings.iOS.targetOSVersionString = "15.0";
@@ -62,6 +70,7 @@ namespace CI
 
         public static void Compile()
         {
+            if (!EditorUtility.scriptCompilationFailed) PreBuild();
             // Opening the project in batch mode already compiled every script; report and quit.
             var failed = EditorUtility.scriptCompilationFailed;
             Debug.Log("CI COMPILE RESULT: " + (failed ? "FAILED" : "OK"));

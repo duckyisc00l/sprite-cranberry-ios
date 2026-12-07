@@ -43,7 +43,7 @@ jobs:
           v=$(grep m_EditorVersion: proj/ProjectSettings/ProjectVersion.txt | awk '{print $2}' | sed 's/c[0-9]*$//')
           if [ -n "${{ inputs.unity_version }}" ]; then echo "upgrading $v -> ${{ inputs.unity_version }}"; v="${{ inputs.unity_version }}"; fi
           echo "UNITY_VERSION=$v" >> $GITHUB_ENV; echo "Unity $v"
-          mkdir -p proj/Assets/Editor/CI out && cp ci/unity/Build.cs proj/Assets/Editor/CI/
+          mkdir -p proj/Assets/Editor/CI out && cp ci/unity/Build.cs proj/Assets/Editor/CI/ && cp ci/urp/UrpSetup.cs proj/Assets/Editor/CI/
       - name: Cache Unity's import cache (Library)
         uses: actions/cache@v4
         with:
