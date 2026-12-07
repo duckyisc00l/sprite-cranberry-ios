@@ -1,0 +1,5306 @@
+{
+"31205bd8223c50a848f09a679b8f38b0": [
+"Unity.Burst.SharedStatic",
+"com.unity.burst"
+],
+"75c964f26eb161b29670b82b4f0e70a8": [
+"Unity.Burst.NoAliasAttribute",
+"com.unity.burst"
+],
+"a7ebf43fc001e0dc3979228e7417729a": [
+"Unity.Burst.BurstCompileAttribute",
+"com.unity.burst"
+],
+"c5b0d9aff5caed3ba089fb5d515ae6ad": [
+"Unity.Burst.BurstCompiler",
+"com.unity.burst"
+],
+"1dd4dab0da519b2b525b0433420bb605": [
+"Unity.Burst.CompilerServices.Hint",
+"com.unity.burst"
+],
+"34f2159919ff93b02fe847e8886c3436": [
+"Unity.Burst.CompilerServices.Constant",
+"com.unity.burst"
+],
+"1775890bf89d59ec973514e22af59060": [
+"Unity.Burst.CompilerServices.Aliasing",
+"com.unity.burst"
+],
+"1b3810391f8c8b4e21a602174faac1ed": [
+"Unity.Burst.CompilerServices.SkipLocalsInitAttribute",
+"com.unity.burst"
+],
+"ddde2078d525b375b9c3456b4b0fb906": [
+"Unity.Burst.CompilerServices.IgnoreWarningAttribute",
+"com.unity.burst"
+],
+"abdfc2cd83792c7b00583e589fdf15b8": [
+"Unity.Burst.CompilerServices.AssumeRangeAttribute",
+"com.unity.burst"
+],
+"91fbe38a82129349c983003791cd5e17": [
+"Unity.Burst.Intrinsics.Common",
+"com.unity.burst"
+],
+"326addce722d70d8d3627a62c788a984": [
+"UISupport",
+"com.unity.inputsystem"
+],
+"7ec1e524e4f032f9aad15cb26661e513": [
+"UnityEngine.InputSystem.InputSettings",
+"com.unity.inputsystem"
+],
+"5e56df2366f9ae54236cdb1da3acb0ec": [
+"UnityEngine.InputSystem.InputDevice",
+"com.unity.inputsystem"
+],
+"2fec4d7e75e264f40d083f2ae6ddc376": [
+"UnityEngine.InputSystem.InputControlPath",
+"com.unity.inputsystem"
+],
+"5a28da1385204544ce42cbebfad2a055": [
+"UnityEngine.InputSystem.DefaultInputActions",
+"com.unity.inputsystem"
+],
+"e74894e27429204e192eea6bdef22672": [
+"UnityEngine.InputSystem.InputProcessor",
+"com.unity.inputsystem"
+],
+"23a3b000fefaa449d910e22e35447287": [
+"UnityEngine.InputSystem.Pen",
+"com.unity.inputsystem"
+],
+"811782204395bd31506cdefaeb672c1f": [
+"UnityEngine.InputSystem.InputActionMap",
+"com.unity.inputsystem"
+],
+"c8427fd7c2456e999a282bf4a589fa09": [
+"UnityEngine.InputSystem.InputActionRebindingExtensions",
+"com.unity.inputsystem"
+],
+"98fb8016521e047b46f816bbf476d652": [
+"UnityEngine.InputSystem.InputActionAsset",
+"com.unity.inputsystem"
+],
+"02b490526b0df5e712631b588600c86f": [
+"UnityEngine.InputSystem.InputControlExtensions",
+"com.unity.inputsystem"
+],
+"327a3fbee0a3070afd23af7c5a46ecce": [
+"UnityEngine.InputSystem.InputManager",
+"com.unity.inputsystem"
+],
+"4f09af76211cd938e099429f3fdc97bf": [
+"UnityEngine.InputSystem.InputAction",
+"com.unity.inputsystem"
+],
+"33c56b1aad496fa36b562ecf298f56b2": [
+"UnityEngine.InputSystem.PlayerInputManager",
+"com.unity.inputsystem"
+],
+"d73dbb03a4817d56586b6ce4f4b8d87f": [
+"UnityEngine.InputSystem.FastTouchscreen",
+"com.unity.inputsystem"
+],
+"7ee03ee17df70f478488998661cf8c64": [
+"UnityEngine.InputSystem.TrackedDevice",
+"com.unity.inputsystem"
+],
+"741fef87ab2d6f6d6ec4ae4dbdfb1b2f": [
+"UnityEngine.InputSystem.Pointer",
+"com.unity.inputsystem"
+],
+"f1a2e56b2f7af2e36deb5a39b9ed9441": [
+"UnityEngine.InputSystem.Gamepad",
+"com.unity.inputsystem"
+],
+"5f06f60b1df2fadfb8b8d25510e034e5": [
+"UnityEngine.InputSystem.InputActionReference",
+"com.unity.inputsystem"
+],
+"6b86fcd73515359fab09398298a4f01b": [
+"UnityEngine.InputSystem.InputActionState",
+"com.unity.inputsystem"
+],
+"be8b32d03e056c93050640896c986153": [
+"UnityEngine.InputSystem.CommonUsages",
+"com.unity.inputsystem"
+],
+"6767cd996303775c913eb6085c54ba0e": [
+"UnityEngine.InputSystem.Mouse",
+"com.unity.inputsystem"
+],
+"3b48d3cff879851e1ed203054ee4d9fc": [
+"UnityEngine.InputSystem.Joystick",
+"com.unity.inputsystem"
+],
+"657d1b57773f805ebd40f2db33125682": [
+"UnityEngine.InputSystem.PlayerInput",
+"com.unity.inputsystem"
+],
+"1e5a90c938b0963dcbb82b91c6006ca5": [
+"UnityEngine.InputSystem.RemoteInputPlayerConnection",
+"com.unity.inputsystem"
+],
+"6a740f42f176ac871a61090e9a5f1f18": [
+"UnityEngine.InputSystem.InputFeatureNames",
+"com.unity.inputsystem"
+],
+"04bda46a569165004b1bc93b652fcc97": [
+"UnityEngine.InputSystem.Touchscreen",
+"com.unity.inputsystem"
+],
+"2c399a8fbfe9df1ae313e9694dcf4651": [
+"UnityEngine.InputSystem.InputValue",
+"com.unity.inputsystem"
+],
+"c1447c8c857862c3bf4c64c79fd0183f": [
+"UnityEngine.InputSystem.InputActionSetupExtensions",
+"com.unity.inputsystem"
+],
+"e4ca81d985052749f83286a22d8465bf": [
+"UnityEngine.InputSystem.InputRemoting",
+"com.unity.inputsystem"
+],
+"90b8300c3c897a4c1f60630228567c85": [
+"UnityEngine.InputSystem.Sensor",
+"com.unity.inputsystem"
+],
+"73eac34262f59b64a6af66cfc5498e67": [
+"UnityEngine.InputSystem.InputExtensions",
+"com.unity.inputsystem"
+],
+"37871b878970d2ce9838631fa3f2d065": [
+"UnityEngine.InputSystem.FastMouse",
+"com.unity.inputsystem"
+],
+"a46aaba319af4d9216640fcd878b9cd8": [
+"UnityEngine.InputSystem.Keyboard",
+"com.unity.inputsystem"
+],
+"a7ad5774bb596a7197152a11241def91": [
+"UnityEngine.InputSystem.InputControl",
+"com.unity.inputsystem"
+],
+"e210d03a819170eea139a46f3cd32039": [
+"UnityEngine.InputSystem.FastKeyboard",
+"com.unity.inputsystem"
+],
+"fe5cf08cd61ca09261fff80f369660f4": [
+"UnityEngine.InputSystem.InputSystem",
+"com.unity.inputsystem"
+],
+"35281936f0b31b17954daabd11bf608b": [
+"UnityEngine.InputSystem.InputBindingComposite",
+"com.unity.inputsystem"
+],
+"888c5051003343110eaf026494f0d6b7": [
+"UnityEngine.InputSystem.XInput.XInputControllerWindows",
+"com.unity.inputsystem"
+],
+"b795de4836e7e1e296ab8f1f51935789": [
+"UnityEngine.InputSystem.XInput.XInputSupport",
+"com.unity.inputsystem"
+],
+"1569636ac80a4b3c8f2c8394286dd961": [
+"UnityEngine.InputSystem.XInput.XInputController",
+"com.unity.inputsystem"
+],
+"b97bd3cf1433de414b7879dac9ffc12b": [
+"UnityEngine.InputSystem.XR.XRLayoutBuilder",
+"com.unity.inputsystem"
+],
+"bb2f0776dc5c3f48eacc448eff4f5d83": [
+"UnityEngine.InputSystem.XR.TrackedPoseDriver",
+"com.unity.inputsystem"
+],
+"9ac1d20dce60b9e975d5394f908709c9": [
+"UnityEngine.InputSystem.XR.XRSupport",
+"com.unity.inputsystem"
+],
+"fac2a80f839bcacc24382e03d437f30b": [
+"UnityEngine.InputSystem.XR.PoseControl",
+"com.unity.inputsystem"
+],
+"4e010f77553cbcbc59bf60b469f983eb": [
+"UnityEngine.InputSystem.Processors.ScaleProcessor",
+"com.unity.inputsystem"
+],
+"1990bc9d02b2e67cbdb5453434387126": [
+"UnityEngine.InputSystem.Processors.ScaleVector3Processor",
+"com.unity.inputsystem"
+],
+"23c9d3bd048abe15f6b5e3a1c5c60f8a": [
+"UnityEngine.InputSystem.Processors.CompensateDirectionProcessor",
+"com.unity.inputsystem"
+],
+"9b8a840546aa970f1ef5b8ad5aab2708": [
+"UnityEngine.InputSystem.Processors.NormalizeProcessor",
+"com.unity.inputsystem"
+],
+"390ba6735a6bfe99e02e76168c650bef": [
+"UnityEngine.InputSystem.Processors.ClampProcessor",
+"com.unity.inputsystem"
+],
+"7d13e00ebba1aea0890e121ebf95410f": [
+"UnityEngine.InputSystem.Processors.ScaleVector2Processor",
+"com.unity.inputsystem"
+],
+"ca68781eeb6d7e6b501fdb2b96125cdb": [
+"UnityEngine.InputSystem.Processors.AxisDeadzoneProcessor",
+"com.unity.inputsystem"
+],
+"0dd31bdd64d224a85920414b0e1e675b": [
+"UnityEngine.InputSystem.Processors.StickDeadzoneProcessor",
+"com.unity.inputsystem"
+],
+"01a041388923967769b5a6367404032b": [
+"UnityEngine.InputSystem.Processors.InvertProcessor",
+"com.unity.inputsystem"
+],
+"9217751f7fa88f97d2b24c23fa558596": [
+"UnityEngine.InputSystem.Processors.NormalizeVector3Processor",
+"com.unity.inputsystem"
+],
+"860d6716ae7b1d039e5b9c12930bd99f": [
+"UnityEngine.InputSystem.Processors.InvertVector3Processor",
+"com.unity.inputsystem"
+],
+"5ec6c13e044c024e04d5c0ee9a642a22": [
+"UnityEngine.InputSystem.Processors.InvertVector2Processor",
+"com.unity.inputsystem"
+],
+"d63d28af6b1d1b3e3085b7d46b24c74b": [
+"UnityEngine.InputSystem.Processors.NormalizeVector2Processor",
+"com.unity.inputsystem"
+],
+"6c6b52879b47638129b46031076d120b": [
+"UnityEngine.InputSystem.Processors.CompensateRotationProcessor",
+"com.unity.inputsystem"
+],
+"75dedd88ea3de6e7b0055460cd24bc3d": [
+"UnityEngine.InputSystem.Controls.DiscreteButtonControl",
+"com.unity.inputsystem"
+],
+"92070222d22538b56517703d0fac82e6": [
+"UnityEngine.InputSystem.Controls.AnyKeyControl",
+"com.unity.inputsystem"
+],
+"a60105638f8a53da17fb0843f5a2a236": [
+"UnityEngine.InputSystem.Controls.DpadControl",
+"com.unity.inputsystem"
+],
+"8de9f32a0a2ea07aba1df6e2eba69821": [
+"UnityEngine.InputSystem.Controls.KeyControl",
+"com.unity.inputsystem"
+],
+"034a39549f31501bd04c72c91f36a266": [
+"UnityEngine.InputSystem.Controls.IntegerControl",
+"com.unity.inputsystem"
+],
+"da9cae878c51c0dd0ad44e8d25d8f845": [
+"UnityEngine.InputSystem.Controls.Vector2Control",
+"com.unity.inputsystem"
+],
+"1cbfc8b8d0bbb1c1d5d5ec8632e3ba18": [
+"UnityEngine.InputSystem.Controls.ButtonControl",
+"com.unity.inputsystem"
+],
+"e56cc6b28021c4d8d8eddf8bc2d31f00": [
+"UnityEngine.InputSystem.Controls.StickControl",
+"com.unity.inputsystem"
+],
+"0ff22b19314f55e1e8a88286e7cac0c3": [
+"UnityEngine.InputSystem.Controls.TouchControl",
+"com.unity.inputsystem"
+],
+"96c2e138ef5db248ae198e30bc00dd23": [
+"UnityEngine.InputSystem.Controls.Vector3Control",
+"com.unity.inputsystem"
+],
+"cbe71d6d0fcf6adcffa6c7b8fe1de5a5": [
+"UnityEngine.InputSystem.Controls.TouchPressControl",
+"com.unity.inputsystem"
+],
+"e4fa56c98854490cb4168369c55d412f": [
+"UnityEngine.InputSystem.Controls.QuaternionControl",
+"com.unity.inputsystem"
+],
+"7830bd300d80394815d8225bb84e5678": [
+"UnityEngine.InputSystem.Controls.AxisControl",
+"com.unity.inputsystem"
+],
+"824e0e076c3ada4094ddc4debb1bb1d0": [
+"UnityEngine.InputSystem.Controls.TouchPhaseControl",
+"com.unity.inputsystem"
+],
+"d3e8f921447f8ca379ea9a5103fbf379": [
+"UnityEngine.InputSystem.Controls.DoubleControl",
+"com.unity.inputsystem"
+],
+"41e59fda106c8416615dbb2f5e57a931": [
+"UnityEngine.InputSystem.Utilities.NumberHelpers",
+"com.unity.inputsystem"
+],
+"457d603e2276f862336482046b1376ca": [
+"UnityEngine.InputSystem.Utilities.DelegateHelpers",
+"com.unity.inputsystem"
+],
+"728af869a24645117f79eaedfb8d2b80": [
+"UnityEngine.InputSystem.Utilities.InputActionTrace",
+"com.unity.inputsystem"
+],
+"bba3b46a795cca8538fb0ef7d09965a8": [
+"UnityEngine.InputSystem.Utilities.ExceptionHelpers",
+"com.unity.inputsystem"
+],
+"8181a23bdc9cb58d9e9ae4bcd1158e9b": [
+"UnityEngine.InputSystem.Utilities.MemoryHelpers",
+"com.unity.inputsystem"
+],
+"1e3e25802a7d39c8542a286072d8914d": [
+"UnityEngine.InputSystem.Utilities.Observable",
+"com.unity.inputsystem"
+],
+"1c75d14411a3805d1a9305b52d01b539": [
+"UnityEngine.InputSystem.Utilities.StringHelpers",
+"com.unity.inputsystem"
+],
+"d3a213e98a3f9d6ec48bf55e8797061c": [
+"UnityEngine.InputSystem.Utilities.CSharpCodeHelpers",
+"com.unity.inputsystem"
+],
+"d5075b0d22e9cbb8a026740c186a7935": [
+"UnityEngine.InputSystem.Utilities.TypeHelpers",
+"com.unity.inputsystem"
+],
+"87482dee995330eff2c673ca14934d17": [
+"UnityEngine.InputSystem.Utilities.ArrayHelpers",
+"com.unity.inputsystem"
+],
+"1c0f65eb5f27c31be5eb1d0dbc81dcfb": [
+"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable",
+"com.unity.inputsystem"
+],
+"390d934f22edd36e2b59583edc85505a": [
+"UnityEngine.InputSystem.Utilities.DisplayStringFormatAttribute",
+"com.unity.inputsystem"
+],
+"99281255417fe7bc52dc2b0b3973755f": [
+"UnityEngine.InputSystem.Utilities.MiscHelpers",
+"com.unity.inputsystem"
+],
+"506caff315a7ee1be86faf7f7a0361b8": [
+"UnityEngine.InputSystem.DualShock.DualShockGamepad",
+"com.unity.inputsystem"
+],
+"32f7665982293961504124c1a24e28a3": [
+"UnityEngine.InputSystem.DualShock.DualShockSupport",
+"com.unity.inputsystem"
+],
+"ba74f1501d95533009675641ee269fa0": [
+"UnityEngine.InputSystem.DualShock.FastDualShock4GamepadHID",
+"com.unity.inputsystem"
+],
+"601770d9ed8f48d77f83a97772abe928": [
+"UnityEngine.InputSystem.Layouts.InputControlAttribute",
+"com.unity.inputsystem"
+],
+"2c0725560daa3aa911647fab8ae933af": [
+"UnityEngine.InputSystem.Layouts.InputControlLayoutAttribute",
+"com.unity.inputsystem"
+],
+"649098adfe3cc677a20968b0c63b71e0": [
+"UnityEngine.InputSystem.Layouts.InputControlLayout",
+"com.unity.inputsystem"
+],
+"7800c1e6cac070e6bae110b1631b5a5b": [
+"UnityEngine.InputSystem.Interactions.SlowTapInteraction",
+"com.unity.inputsystem"
+],
+"53f8d13ea956aabc6f7a80394e210c59": [
+"UnityEngine.InputSystem.Interactions.TapInteraction",
+"com.unity.inputsystem"
+],
+"3119acbf10a5889fa5d982c0cda2cf39": [
+"UnityEngine.InputSystem.Interactions.PressInteraction",
+"com.unity.inputsystem"
+],
+"9144429c6e9a6571161351b9809c36c7": [
+"UnityEngine.InputSystem.Interactions.HoldInteraction",
+"com.unity.inputsystem"
+],
+"56193a189dcf400ef1741b234b931449": [
+"UnityEngine.InputSystem.Interactions.MultiTapInteraction",
+"com.unity.inputsystem"
+],
+"e5d6ef104f9fe250ff565a8267be1d72": [
+"UnityEngine.InputSystem.HID.HIDParser",
+"com.unity.inputsystem"
+],
+"a44d354d4b13ad8f47457877d0969898": [
+"UnityEngine.InputSystem.HID.HIDSupport",
+"com.unity.inputsystem"
+],
+"0d3e76d31075b03e2d52e9c05de6b1df": [
+"UnityEngine.InputSystem.HID.HID",
+"com.unity.inputsystem"
+],
+"7e15574aaee4c63bd4330d698de9007e": [
+"UnityEngine.InputSystem.Composites.Vector3Composite",
+"com.unity.inputsystem"
+],
+"afc44e8115e1318ab3fcfc2dc6300294": [
+"UnityEngine.InputSystem.Composites.OneModifierComposite",
+"com.unity.inputsystem"
+],
+"76be2214f3ee1919b6c6caa235177abe": [
+"UnityEngine.InputSystem.Composites.AxisComposite",
+"com.unity.inputsystem"
+],
+"d98cabecd83efcf0956b03939e70a1ad": [
+"UnityEngine.InputSystem.Composites.ButtonWithOneModifier",
+"com.unity.inputsystem"
+],
+"ebb63f48746b30b6f07b2cab5004d32c": [
+"UnityEngine.InputSystem.Composites.Vector2Composite",
+"com.unity.inputsystem"
+],
+"ef494ce5ad8cc7bf7a0db477c336f947": [
+"UnityEngine.InputSystem.Composites.ButtonWithTwoModifiers",
+"com.unity.inputsystem"
+],
+"24232ab203cadb856875574392d9eb4a": [
+"UnityEngine.InputSystem.Composites.TwoModifiersComposite",
+"com.unity.inputsystem"
+],
+"af316ba0f6642eca6f8b7553e6276407": [
+"UnityEngine.InputSystem.OnScreen.OnScreenButton",
+"com.unity.inputsystem"
+],
+"09cedfb1a4034d76b4b26f3f8a7e85d2": [
+"UnityEngine.InputSystem.OnScreen.OnScreenStick",
+"com.unity.inputsystem"
+],
+"413c78a8822f08b14a0503e9556ae589": [
+"UnityEngine.InputSystem.OnScreen.OnScreenControl",
+"com.unity.inputsystem"
+],
+"1fbab244ebf71a0b1ecbedffdeee49c8": [
+"UnityEngine.InputSystem.UI.BaseInputOverride",
+"com.unity.inputsystem"
+],
+"0b22d1346b1500676caf61b0a309d52c": [
+"UnityEngine.InputSystem.UI.TrackedDeviceRaycaster",
+"com.unity.inputsystem"
+],
+"c0fddd917f2060cb3c51de9b02e546b5": [
+"UnityEngine.InputSystem.UI.MultiplayerEventSystem",
+"com.unity.inputsystem"
+],
+"b73a9709c77ec76bdf0d5b40668ce956": [
+"UnityEngine.InputSystem.UI.InputSystemUIInputModule",
+"com.unity.inputsystem"
+],
+"a88091346e49a2ace8d1a593293fdc26": [
+"UnityEngine.InputSystem.UI.VirtualMouseInput",
+"com.unity.inputsystem"
+],
+"80a458b584dea5ea0b00e226865a174c": [
+"UnityEngine.InputSystem.UI.ExtendedAxisEventData",
+"com.unity.inputsystem"
+],
+"a10e4c2d4129f5aeaa0a6286d1e74b08": [
+"UnityEngine.InputSystem.UI.ExtendedPointerEventData",
+"com.unity.inputsystem"
+],
+"e32a799c16d96aee411b8235124e8a3d": [
+"UnityEngine.InputSystem.LowLevel.InputStateHistory",
+"com.unity.inputsystem"
+],
+"32883388316d25fb086f5ba2f98add7a": [
+"UnityEngine.InputSystem.LowLevel.NativeInputRuntime",
+"com.unity.inputsystem"
+],
+"1ca1bb19fe28673c0cc7d1376faf8b87": [
+"UnityEngine.InputSystem.LowLevel.InputState",
+"com.unity.inputsystem"
+],
+"1a6dedc10b607afcaf51043b6c13f444": [
+"UnityEngine.InputSystem.LowLevel.InputEventTrace",
+"com.unity.inputsystem"
+],
+"0b258c5e7eef7fe404e2566e13d4c4c0": [
+"UnityEngine.InputSystem.Switch.SwitchProControllerHID",
+"com.unity.inputsystem"
+],
+"c311a880ec51bffa22a54b65682a544f": [
+"UnityEngine.InputSystem.Switch.SwitchSupportHID",
+"com.unity.inputsystem"
+],
+"1f3dc2db828347a80fda89c864af0974": [
+"UnityEngine.InputSystem.Users.InputUserSettings",
+"com.unity.inputsystem"
+],
+"29b8578d5e6a9d729a9221c58614623c": [
+"UnityEngine.InputSystem.EnhancedTouch.TouchSimulation",
+"com.unity.inputsystem"
+],
+"21aed87931d328cb6726cc25a0c0d495": [
+"UnityEngine.InputSystem.EnhancedTouch.Finger",
+"com.unity.inputsystem"
+],
+"ad17c8ee23d8e2d3215c7ff537d13ab1": [
+"UnityEngine.InputSystem.EnhancedTouch.EnhancedTouchSupport",
+"com.unity.inputsystem"
+],
+"6acc558978d5b583accb2981653f6a42": [
+"Unity.Mathematics.math",
+"com.unity.mathematics"
+],
+"1fa4eb2f0304c2b94f71d3a2ce60c465": [
+"Unity.IL2CPP.CompilerServices.Il2CppEagerStaticClassConstructionAttribute",
+"com.unity.mathematics"
+],
+"6dc6ac3a0eb1bed1bbc064df93641fbb": [
+"UnityEngine.ProBuilder.Transform2D",
+"com.unity.probuilder"
+],
+"e4c5d69d738046896a19fea8d2fe52ef": [
+"UnityEngine.ProBuilder.ColliderBehaviour",
+"com.unity.probuilder"
+],
+"9ea417bfbee20b2fac364c99c4480395": [
+"UnityEngine.ProBuilder.VectorHash",
+"com.unity.probuilder"
+],
+"f9372b6ab6408bd4fa94dfa31bbe23e3": [
+"UnityEngine.ProBuilder.BezierShape",
+"com.unity.probuilder"
+],
+"4acfc9e42b20504a3297f7d46ca8ef53": [
+"UnityEngine.ProBuilder.EntityBehaviour",
+"com.unity.probuilder"
+],
+"5ea9b4dd0b3a65d06a932be47472f0fd": [
+"UnityEngine.ProBuilder.WingedEdge",
+"com.unity.probuilder"
+],
+"11ccc36c32e6d57cfa78f453238b17ba": [
+"UnityEngine.ProBuilder.PreferenceKeys",
+"com.unity.probuilder"
+],
+"611843e0f005f060e79ec3de6f24ccaa": [
+"UnityEngine.ProBuilder.Projection",
+"com.unity.probuilder"
+],
+"ff677619ad9859aa11bfd8e218ff9a4f": [
+"UnityEngine.ProBuilder.ColorPalette",
+"com.unity.probuilder"
+],
+"a4da2ba7e2765131b34c3dd1901ca559": [
+"UnityEngine.ProBuilder.ColorUtility",
+"com.unity.probuilder"
+],
+"a77324cca0e827a7877e9bf8b04f0977": [
+"UnityEngine.ProBuilder.UvUnwrapping",
+"com.unity.probuilder"
+],
+"283a4dddf7f9f805aaac290948c31cf0": [
+"UnityEngine.ProBuilder.Log",
+"com.unity.probuilder"
+],
+"56463107561445db272413a8489defe2": [
+"UnityEngine.ProBuilder.RaycastHit",
+"com.unity.probuilder"
+],
+"ecff7d8ca55349514e814a2d5815843f": [
+"UnityEngine.ProBuilder.ShapeGenerator",
+"com.unity.probuilder"
+],
+"1197999af705e2649f5d311d81432352": [
+"UnityEngine.ProBuilder.Smoothing",
+"com.unity.probuilder"
+],
+"666fe96df80d292834483d1eb189a628": [
+"UnityEngine.ProBuilder.EdgeUtility",
+"com.unity.probuilder"
+],
+"1e08c9f9694e6cedae5c5b1e0ba79773": [
+"UnityEngine.ProBuilder.HandleConstraint2D",
+"com.unity.probuilder"
+],
+"3b1573909d2afbdaa2b0644494453819": [
+"UnityEngine.ProBuilder.WingedEdgeEnumerator",
+"com.unity.probuilder"
+],
+"b14f4376d1b9b637c0c6106f4a2cb5d8": [
+"UnityEngine.ProBuilder.UnwrapParameters",
+"com.unity.probuilder"
+],
+"a28ea233892251b1d80fa6b653c70b1c": [
+"UnityEngine.ProBuilder.MeshHandle",
+"com.unity.probuilder"
+],
+"34746e13d6e7ee4ec7486e91a9d32acd": [
+"UnityEngine.ProBuilder.MaterialUtility",
+"com.unity.probuilder"
+],
+"8bd79223dc38294e290e00a479e1ba6d": [
+"UnityEngine.ProBuilder.ProBuilderSnapping",
+"com.unity.probuilder"
+],
+"eeeca38ac7b52fe25e7d4af08eb3863f": [
+"UnityEngine.ProBuilder.Vertex",
+"com.unity.probuilder"
+],
+"a767d41c4f4f33496d359ee4278ea61a": [
+"UnityEngine.ProBuilder.SelectionPicker",
+"com.unity.probuilder"
+],
+"aa9a7c606bf6f8878642800f536674b0": [
+"UnityEngine.ProBuilder.Clipping",
+"com.unity.probuilder"
+],
+"028fc2659862e6e42749c57cb3e143aa": [
+"UnityEngine.ProBuilder.TransformUtility",
+"com.unity.probuilder"
+],
+"c4a216ce4ef02f7ba51691eb0699045f": [
+"UnityEngine.ProBuilder.MeshUtility",
+"com.unity.probuilder"
+],
+"5f0b550aad9b21a57d45e14043ad0623": [
+"UnityEngine.ProBuilder.Bounds2D",
+"com.unity.probuilder"
+],
+"3ec0195e477375102c8c7f00aa6aaab4": [
+"UnityEngine.ProBuilder.ProBuilderMesh",
+"com.unity.probuilder"
+],
+"9d384b458febf7018631366a7f47b477": [
+"UnityEngine.ProBuilder.Math",
+"com.unity.probuilder"
+],
+"1f5ede830ed1674c9c915ad4a05d032d": [
+"UnityEngine.ProBuilder.Spline",
+"com.unity.probuilder"
+],
+"f4a614ba3cfb5bd6787399975477ff61": [
+"UnityEngine.ProBuilder.ActionResult",
+"com.unity.probuilder"
+],
+"4e1dac8e7a5e09f337fb3f0a3795c7e4": [
+"UnityEngine.ProBuilder.PolyShape",
+"com.unity.probuilder"
+],
+"0c60a92259eaea983d1a1fc150033f4b": [
+"UnityEngine.ProBuilder.ArrayUtility",
+"com.unity.probuilder"
+],
+"47c9994271cd617302e4776288b606f6": [
+"UnityEngine.ProBuilder.BuiltinMaterials",
+"com.unity.probuilder"
+],
+"7685491216a8a6f2ce6a91fd793a0b9d": [
+"UnityEngine.ProBuilder.FaceRebuildData",
+"com.unity.probuilder"
+],
+"33311ccd947e1c08f63d75fdaec50c45": [
+"UnityEngine.ProBuilder.SelectionPickerRenderer",
+"com.unity.probuilder"
+],
+"5f1ad60af969abc0f0c89df41a42e739": [
+"UnityEngine.ProBuilder.Face",
+"com.unity.probuilder"
+],
+"359475719fb33fc5618084f51de63801": [
+"UnityEngine.ProBuilder.VertexPositioning",
+"com.unity.probuilder"
+],
+"12ee89598c4971f16ceaf1a5e598226e": [
+"UnityEngine.ProBuilder.ShapeFactory",
+"com.unity.probuilder"
+],
+"36ed7adb2a2d173bf4695aa5eb943602": [
+"UnityEngine.ProBuilder.SemVer",
+"com.unity.probuilder"
+],
+"37b85b3926b45738eef0e893de163f8b": [
+"UnityEngine.ProBuilder.PreferenceDictionary",
+"com.unity.probuilder"
+],
+"f1699a30e94d2e85990ee249cc766b3a": [
+"UnityEngine.ProBuilder.Submesh",
+"com.unity.probuilder"
+],
+"606130b7773222572053b016932115d9": [
+"UnityEngine.ProBuilder.TriggerBehaviour",
+"com.unity.probuilder"
+],
+"d996c2a08be884b2823eb1134ec0bb87": [
+"UnityEngine.ProBuilder.Changelog",
+"com.unity.probuilder"
+],
+"62be77824c5a795d047054498ff679ba": [
+"UnityEngine.ProBuilder.Normals",
+"com.unity.probuilder"
+],
+"f45d0bb938fa85bf0cee45c7b9d7643a": [
+"UnityEngine.ProBuilder.HandleUtility",
+"com.unity.probuilder"
+],
+"daa7fad86890458ad545f9a22dc0cdf6": [
+"UnityEngine.ProBuilder.SelectPathFaces",
+"com.unity.probuilder"
+],
+"c5c4a435e408c9b2b9c774d96f33d951": [
+"UnityEngine.ProBuilder.InternalUtility",
+"com.unity.probuilder"
+],
+"db4948a30b389f817f0998b108e35d94": [
+"UnityEngine.ProBuilder.MeshHandles",
+"com.unity.probuilder"
+],
+"50cdaf7f854d7a5148590cb9b38251f1": [
+"UnityEngine.ProBuilder.SharedVertex",
+"com.unity.probuilder"
+],
+"b55e932c0f776967d07512fca83c3849": [
+"UnityEngine.ProBuilder.Entity",
+"com.unity.probuilder"
+],
+"492fab79ada64cb74ce59558059bc926": [
+"UnityEngine.ProBuilder.MeshOperations.AppendElements",
+"com.unity.probuilder"
+],
+"b4ba96cc302dfc09e4fa758435ea1b86": [
+"UnityEngine.ProBuilder.MeshOperations.VertexEditing",
+"com.unity.probuilder"
+],
+"0a9e904eeb94b2885e2ce05a98a35680": [
+"UnityEngine.ProBuilder.MeshOperations.MeshImporter",
+"com.unity.probuilder"
+],
+"baacb79553998433bb4d494c4d06dbcd": [
+"UnityEngine.ProBuilder.MeshOperations.UVEditing",
+"com.unity.probuilder"
+],
+"cab740af04f9ecd5b3bcd66d79fe325a": [
+"UnityEngine.ProBuilder.MeshOperations.ExtrudeElements",
+"com.unity.probuilder"
+],
+"84cc1dba84e90cc8b1ff509daf2cda50": [
+"UnityEngine.ProBuilder.MeshOperations.MeshTransform",
+"com.unity.probuilder"
+],
+"e6568dd9d6c071d78e91131d9b423e17": [
+"UnityEngine.ProBuilder.MeshOperations.InternalMeshUtility",
+"com.unity.probuilder"
+],
+"e5fbc3c04f5ab2ba32358a34e55372e4": [
+"UnityEngine.ProBuilder.MeshOperations.Bevel",
+"com.unity.probuilder"
+],
+"cbb028583d9c37f50707abbe64e7480e": [
+"UnityEngine.ProBuilder.MeshOperations.DeleteElements",
+"com.unity.probuilder"
+],
+"5e6575cffd8c41f418c43d6d922b2cda": [
+"UnityEngine.ProBuilder.MeshOperations.Subdivision",
+"com.unity.probuilder"
+],
+"e260abc9d54568b6c8d6a5c0145ed792": [
+"UnityEngine.ProBuilder.MeshOperations.CombineMeshes",
+"com.unity.probuilder"
+],
+"87a07e2859a438bd17f2a9e102b592f4": [
+"UnityEngine.ProBuilder.MeshOperations.SurfaceTopology",
+"com.unity.probuilder"
+],
+"02257a331f86056bb97e8f126c10f2c3": [
+"UnityEngine.ProBuilder.MeshOperations.ElementSelection",
+"com.unity.probuilder"
+],
+"5daba8ecd719399488c75e7cd0690e53": [
+"UnityEngine.ProBuilder.MeshOperations.Triangulation",
+"com.unity.probuilder"
+],
+"331f68dfd21e1dfd8f298c176ae7d410": [
+"UnityEngine.ProBuilder.MeshOperations.ConnectElements",
+"com.unity.probuilder"
+],
+"b8ef2106a56b63a6969c371fb8a85260": [
+"UnityEngine.ProBuilder.MeshOperations.MergeElements",
+"com.unity.probuilder"
+],
+"15684c7fe06be4689855fa6188f6d997": [
+"UnityEngine.ProBuilder.MeshOperations.QuadUtility",
+"com.unity.probuilder"
+],
+"67e487237096b71b97b7e014428c1e64": [
+"UnityEngine.ProBuilder.MeshOperations.MeshValidation",
+"com.unity.probuilder"
+],
+"2cfe8e072f67759034db37bb4045b7b5": [
+"UnityEngine.ProBuilder.Shapes.Prism",
+"com.unity.probuilder"
+],
+"08ed4d01069ad099b328dae41ded3de9": [
+"UnityEngine.ProBuilder.Shapes.Torus",
+"com.unity.probuilder"
+],
+"9a60c5b5b05362c4452c29328fd7a817": [
+"UnityEngine.ProBuilder.Shapes.Plane",
+"com.unity.probuilder"
+],
+"39ef75ad6515bf3063d3e4a02269f89b": [
+"UnityEngine.ProBuilder.Shapes.Sphere",
+"com.unity.probuilder"
+],
+"ce2f88b1640252801d9380e6ec74420e": [
+"UnityEngine.ProBuilder.Shapes.Cone",
+"com.unity.probuilder"
+],
+"5fdf5db4e800965efcdc4b08293d2d1d": [
+"UnityEngine.ProBuilder.Shapes.Sprite",
+"com.unity.probuilder"
+],
+"09997336cdf5d449da2d04cdd5e5c636": [
+"UnityEngine.ProBuilder.Shapes.Door",
+"com.unity.probuilder"
+],
+"964e7848a117c12586ec5019c2a7dd2f": [
+"UnityEngine.ProBuilder.Shapes.Shape",
+"com.unity.probuilder"
+],
+"bbba67d8e223244add25a94858b7d62c": [
+"UnityEngine.ProBuilder.Shapes.Pipe",
+"com.unity.probuilder"
+],
+"f86016385f13b01e0637a839ced880b1": [
+"UnityEngine.ProBuilder.Shapes.ProBuilderShape",
+"com.unity.probuilder"
+],
+"f02e83a6d8430c92a26700795caee8b1": [
+"UnityEngine.ProBuilder.Shapes.Arch",
+"com.unity.probuilder"
+],
+"2e41115caef63e2d85709f0800ff126a": [
+"UnityEngine.ProBuilder.Shapes.Cylinder",
+"com.unity.probuilder"
+],
+"2aefe637735c72fe7dc440c400a8627d": [
+"UnityEngine.ProBuilder.Shapes.Stairs",
+"com.unity.probuilder"
+],
+"bfe0843375d04e7e99b1316b397f5298": [
+"UnityEngine.ProBuilder.Shapes.Cube",
+"com.unity.probuilder"
+],
+"6d478dc8ccdff042797c34b28dfa39fb": [
+"UnityEngine.ProBuilder.Csg.Polygon",
+"com.unity.probuilder"
+],
+"82e7137326240c58d3bc4f999e0b4cdd": [
+"UnityEngine.ProBuilder.Csg.Plane",
+"com.unity.probuilder"
+],
+"3d56bd64a99d5e0593e5e5a83be9fbef": [
+"UnityEngine.ProBuilder.Csg.Node",
+"com.unity.probuilder"
+],
+"2658302c745af171624f15083f4b1909": [
+"UnityEngine.ProBuilder.Csg.Model",
+"com.unity.probuilder"
+],
+"2b150ba2060081864966b3f5d707a6cf": [
+"UnityEngine.ProBuilder.Csg.VertexUtility",
+"com.unity.probuilder"
+],
+"9d9e8095946827ed1beb199b4cdd5fc3": [
+"UnityEngine.ProBuilder.Csg.CSG",
+"com.unity.probuilder"
+],
+"848d2fd958d4afcc9d1c1acf3d55572a": [
+"UnityEngine.ProBuilder.KdTree.Math.DoubleMath",
+"com.unity.probuilder"
+],
+"f3bf406656d53127725006d8f599f5e0": [
+"UnityEngine.ProBuilder.KdTree.Math.FloatMath",
+"com.unity.probuilder"
+],
+"1369ecba08cfc98db4af8554bc23a074": [
+"UnityEngine.ProBuilder.Poly2Tri.DTSweepPointComparator",
+"com.unity.probuilder"
+],
+"abf4057575cec3e238800561188d2db1": [
+"UnityEngine.ProBuilder.Poly2Tri.Polygon",
+"com.unity.probuilder"
+],
+"39b54b06fc754e1605b25b75c618c0ce": [
+"UnityEngine.ProBuilder.Poly2Tri.AdvancingFrontNode",
+"com.unity.probuilder"
+],
+"c5c458c83ac69ebb0ca1e77669734532": [
+"UnityEngine.ProBuilder.Poly2Tri.PolygonSet",
+"com.unity.probuilder"
+],
+"5592660316dc01bf50e8a0f2c9664458": [
+"UnityEngine.ProBuilder.Poly2Tri.TriangulationPoint",
+"com.unity.probuilder"
+],
+"9d746da0e8bf6e606c6eb7f19fa6608b": [
+"UnityEngine.ProBuilder.Poly2Tri.PointOnEdgeException",
+"com.unity.probuilder"
+],
+"51d0fe86a1400e1bbe5e676b06e83865": [
+"UnityEngine.ProBuilder.Poly2Tri.TriangulationDebugContext",
+"com.unity.probuilder"
+],
+"074594468f1474dd3df27ed165b56e4a": [
+"UnityEngine.ProBuilder.Poly2Tri.DTSweepEdgeEvent",
+"com.unity.probuilder"
+],
+"dca1b42638ebc1bc2fbdf593c08df6f1": [
+"UnityEngine.ProBuilder.Poly2Tri.DTSweepConstraint",
+"com.unity.probuilder"
+],
+"d599e30feb7b4c448480eea8284647be": [
+"UnityEngine.ProBuilder.Poly2Tri.PointSet",
+"com.unity.probuilder"
+],
+"0cd1bd349777e2e31f46d0249fdad42f": [
+"UnityEngine.ProBuilder.Poly2Tri.ConstrainedPointSet",
+"com.unity.probuilder"
+],
+"4d322b71256943d1632dce4d53b155a3": [
+"UnityEngine.ProBuilder.Poly2Tri.PolygonPoint",
+"com.unity.probuilder"
+],
+"5bd4f31fac685a9ccf96f6ddb331ebce": [
+"UnityEngine.ProBuilder.Poly2Tri.AdvancingFront",
+"com.unity.probuilder"
+],
+"99bfba254c08834fec4fa5180716c876": [
+"UnityEngine.ProBuilder.Poly2Tri.PointGenerator",
+"com.unity.probuilder"
+],
+"83a544dfb552df0873cb04307058e426": [
+"UnityEngine.ProBuilder.Poly2Tri.DTSweepContext",
+"com.unity.probuilder"
+],
+"c61bfd3cf54f7328af8189ec93c5a155": [
+"UnityEngine.ProBuilder.Poly2Tri.DTSweep",
+"com.unity.probuilder"
+],
+"19fba195e37340c8c1f021dd34522de2": [
+"UnityEngine.ProBuilder.Poly2Tri.TriangulationConstraint",
+"com.unity.probuilder"
+],
+"7efc4a064abd8a824a3da3302724e32d": [
+"UnityEngine.ProBuilder.Poly2Tri.DTSweepBasin",
+"com.unity.probuilder"
+],
+"67edc949bdc9216964b75d17ae7d1829": [
+"UnityEngine.ProBuilder.Poly2Tri.DTSweepDebugContext",
+"com.unity.probuilder"
+],
+"1c6cefa4112a88b33f2ada1362c6ad07": [
+"UnityEngine.ProBuilder.Poly2Tri.TriangulationUtil",
+"com.unity.probuilder"
+],
+"19bb40eafa4eb6d0f35a34bb37fa1201": [
+"UnityEngine.ProBuilder.Poly2Tri.P2T",
+"com.unity.probuilder"
+],
+"bde7ab24a6fd0aae05c2acd27ba9cdfd": [
+"UnityEngine.ProBuilder.Poly2Tri.DelaunayTriangle",
+"com.unity.probuilder"
+],
+"16acc03b7217e3c3dafce62735162682": [
+"UnityEngine.ProBuilder.Poly2Tri.PolygonGenerator",
+"com.unity.probuilder"
+],
+"5d3bb30cb3b9c84a85a7b16bcbdd286a": [
+"UnityEngine.ProBuilder.Poly2Tri.TriangulationContext",
+"com.unity.probuilder"
+],
+"bcb54090755e9d0c70b3f89251ee7e55": [
+"UnityEngine.ProBuilder.Stl.pb_Stl_Exporter",
+"com.unity.probuilder"
+],
+"de8a2ab34a8d768fb99a649510bb9cca": [
+"UnityEngine.ProBuilder.Stl.pb_Stl_Importer",
+"com.unity.probuilder"
+],
+"4d6f8cd2dfd31deae556871bff2ff6cd": [
+"UnityEngine.ProBuilder.Stl.pb_Stl",
+"com.unity.probuilder"
+],
+"e8ace52a28465349d56ee6893d1111e2": [
+"SceneRenderPipeline",
+"com.unity.render-pipelines.core"
+],
+"97e73df1b81874e3f255206b814852b3": [
+"UnityEngine.LightAnchor",
+"com.unity.render-pipelines.core"
+],
+"bd05452043cf53799b619bf9b00f44b5": [
+"UnityEngine.Experimental.Rendering.ProbeVolume",
+"com.unity.render-pipelines.core"
+],
+"32efaf435ca14e88b6293058792debbd": [
+"UnityEngine.Experimental.Rendering.ProbeVolumePerSceneData",
+"com.unity.render-pipelines.core"
+],
+"1cc18d02f4fe10a264e1eba3f64d341d": [
+"UnityEngine.Experimental.Rendering.ProbeBrickPool",
+"com.unity.render-pipelines.core"
+],
+"6c01f3d8d40ff8409c761ae96d45abb9": [
+"UnityEngine.Experimental.Rendering.ProbeReferenceVolumeProfile",
+"com.unity.render-pipelines.core"
+],
+"8adb1d798c028d5e146c0c50c537bd71": [
+"UnityEngine.Experimental.Rendering.ProbeVolumeAsset",
+"com.unity.render-pipelines.core"
+],
+"0e2e650a870530f2301742c7e3b8611d": [
+"UnityEngine.Experimental.Rendering.ProbeBrickIndex",
+"com.unity.render-pipelines.core"
+],
+"7c36bc4db3299c3ffde668f51f693e9d": [
+"UnityEngine.Experimental.Rendering.ProbeVolumeSceneData",
+"com.unity.render-pipelines.core"
+],
+"382a6631cd04934313c0162c6005d857": [
+"UnityEngine.Experimental.Rendering.ProbeReferenceVolume",
+"com.unity.render-pipelines.core"
+],
+"d92efc2b8c2a73995908f2252f2a807f": [
+"UnityEngine.Experimental.Rendering.RenderGraphModule.RenderGraphObjectPool",
+"com.unity.render-pipelines.core"
+],
+"1e281db681506510e9e59c59475e73dd": [
+"UnityEngine.Experimental.Rendering.RenderGraphModule.RenderGraphPass",
+"com.unity.render-pipelines.core"
+],
+"2fd750f1e6c0f43e1671cb420199c78a": [
+"UnityEngine.Experimental.Rendering.RenderGraphModule.RenderGraphResourceRegistry",
+"com.unity.render-pipelines.core"
+],
+"75b53cb6ce1ebfb91fee31d252b03839": [
+"UnityEngine.Experimental.Rendering.RenderGraphModule.RenderGraph",
+"com.unity.render-pipelines.core"
+],
+"3b21350e2cd67c5907b4eb81fa4e2364": [
+"UnityEngine.Experimental.Rendering.RenderGraphModule.RenderGraphLogger",
+"com.unity.render-pipelines.core"
+],
+"21aafd8b92d6a4e45977607a6d9046c3": [
+"UnityEngine.Experimental.Rendering.RenderGraphModule.RenderGraphDefaultResources",
+"com.unity.render-pipelines.core"
+],
+"8937740256505d793b4acbf53df54814": [
+"UnityEngine.Rendering.ArrayExtensions",
+"com.unity.render-pipelines.core"
+],
+"5f5f5737265f6c69cb341566f7de9308": [
+"UnityEngine.Rendering.XRGraphicsAutomatedTests",
+"com.unity.render-pipelines.core"
+],
+"4e2bb020b5dc38a4305dca5e268496bf": [
+"UnityEngine.Rendering.DebugUpdater",
+"com.unity.render-pipelines.core"
+],
+"09638cbaa0fb644b9ce18b61d979989d": [
+"UnityEngine.Rendering.TileLayoutUtils",
+"com.unity.render-pipelines.core"
+],
+"6703be67020ed02eb1e15b7cb18ec1da": [
+"UnityEngine.Rendering.ConstantBuffer",
+"com.unity.render-pipelines.core"
+],
+"0b5009ac9ab84a575b7eaf1f96c24cef": [
+"UnityEngine.Rendering.FSRUtils",
+"com.unity.render-pipelines.core"
+],
+"528f8898b2bdeffb0b3a8a7fffdf31a5": [
+"UnityEngine.Rendering.ColorUtils",
+"com.unity.render-pipelines.core"
+],
+"4ea0aa4b0a2513bbb91da4676ae75ad3": [
+"UnityEngine.Rendering.DebugUI",
+"com.unity.render-pipelines.core"
+],
+"ef120b93526b19bcc85e089480f5b152": [
+"UnityEngine.Rendering.HableCurve",
+"com.unity.render-pipelines.core"
+],
+"7eae35764b07be6c9fd307a8d8881d6d": [
+"UnityEngine.Rendering.RTHandles",
+"com.unity.render-pipelines.core"
+],
+"9c78ac174b5699a4f24fd158ccc05082": [
+"UnityEngine.Rendering.RTHandleSystem",
+"com.unity.render-pipelines.core"
+],
+"843b0ccefda5c2f0c8b207ea1e62ee7d": [
+"UnityEngine.Rendering.DebugManager",
+"com.unity.render-pipelines.core"
+],
+"b45d8cdbc7d42173eb91ef3ec2f60021": [
+"UnityEngine.Rendering.VolumeStack",
+"com.unity.render-pipelines.core"
+],
+"24051a4aada7f3575bcfaa5f1c1fa86a": [
+"UnityEngine.Rendering.HaltonSequence",
+"com.unity.render-pipelines.core"
+],
+"a4b5c223d1ec43a2a830c6fa7a7bbc0f": [
+"UnityEngine.Rendering.TextureXR",
+"com.unity.render-pipelines.core"
+],
+"926d41fc4944da3139969da42ad5e3a3": [
+"UnityEngine.Rendering.RTHandle",
+"com.unity.render-pipelines.core"
+],
+"55697cde973b7e51f90ff8dd334c2e9b": [
+"UnityEngine.Rendering.VolumeParameter",
+"com.unity.render-pipelines.core"
+],
+"c9e7fc357258a5f05f20ebc5d14cc6a4": [
+"UnityEngine.Rendering.DynamicResolutionHandler",
+"com.unity.render-pipelines.core"
+],
+"2b7dbce83628fdbf2f21b48ab9e19282": [
+"UnityEngine.Rendering.MousePositionDebug",
+"com.unity.render-pipelines.core"
+],
+"c2b783aa68f1d4b57c476ef26de3762b": [
+"UnityEngine.Rendering.FreeCamera",
+"com.unity.render-pipelines.core"
+],
+"d76a3e7cf4868415e14be677824e3e6a": [
+"UnityEngine.Rendering.Texture2DAtlas",
+"com.unity.render-pipelines.core"
+],
+"c4079f0ebb4f066eaad20cd223db18f3": [
+"UnityEngine.Rendering.Volume",
+"com.unity.render-pipelines.core"
+],
+"1d464717bc30755d53acedc705220ce4": [
+"UnityEngine.Rendering.LensFlareDataSRP",
+"com.unity.render-pipelines.core"
+],
+"387701e8cbf0933376f5da73e729c4a3": [
+"UnityEngine.Rendering.XRUtils",
+"com.unity.render-pipelines.core"
+],
+"cb74957ac98b61b46f78314133ef055e": [
+"UnityEngine.Rendering.DelegateUtility",
+"com.unity.render-pipelines.core"
+],
+"0a1e659c94a060c7ca9ef5505411f8df": [
+"UnityEngine.Rendering.CoreUtils",
+"com.unity.render-pipelines.core"
+],
+"a4d6c588213a169df87f1ad38678251f": [
+"UnityEngine.Rendering.BufferedRTHandleSystem",
+"com.unity.render-pipelines.core"
+],
+"153e5482b21aba1ecd10663721924312": [
+"UnityEngine.Rendering.TextureCurve",
+"com.unity.render-pipelines.core"
+],
+"b93e8ae0a4fcf48fb7da1720a32a0207": [
+"UnityEngine.Rendering.RenderPipelineResources",
+"com.unity.render-pipelines.core"
+],
+"ba340f7fd52c3e6d26892758ade293cb": [
+"UnityEngine.Rendering.PowerOfTwoTextureAtlas",
+"com.unity.render-pipelines.core"
+],
+"efa8e444e34f92949696e4f4bc961e0e": [
+"UnityEngine.Rendering.Texture2DAtlasDynamic",
+"com.unity.render-pipelines.core"
+],
+"af8c09000b633de2ef9db4b9c89b2805": [
+"UnityEngine.Rendering.VolumeManager",
+"com.unity.render-pipelines.core"
+],
+"2d7a07fc617d6a977b7cae5129b25bcc": [
+"UnityEngine.Rendering.XRGraphics",
+"com.unity.render-pipelines.core"
+],
+"626bec4cd30643a42cb9528cdb67cd14": [
+"UnityEngine.Rendering.CameraSwitcher",
+"com.unity.render-pipelines.core"
+],
+"9b76d11b3f538d319ab6ae8bb2bc4bf6": [
+"UnityEngine.Rendering.CameraCaptureBridge",
+"com.unity.render-pipelines.core"
+],
+"a190833e272fdd9810956a9ff6328f53": [
+"UnityEngine.Rendering.CoreUnsafeUtils",
+"com.unity.render-pipelines.core"
+],
+"34b15708e9febe7e710766574cb86b0a": [
+"UnityEngine.Rendering.LensFlareComponentSRP",
+"com.unity.render-pipelines.core"
+],
+"d2d4c3ecc289f1242d932b2bf731d2f7": [
+"UnityEngine.Rendering.DebugShapes",
+"com.unity.render-pipelines.core"
+],
+"fa87079695886be10917d318fb4763c4": [
+"UnityEngine.Rendering.VolumeProfile",
+"com.unity.render-pipelines.core"
+],
+"59e4b62f791e9493ad5ad4ba79ed503e": [
+"UnityEngine.Rendering.CommandBufferPool",
+"com.unity.render-pipelines.core"
+],
+"c506af399e5f1ccca1b0c5ad8d24d0af": [
+"UnityEngine.Rendering.LensFlareCommonSRP",
+"com.unity.render-pipelines.core"
+],
+"410f1c4d031c5df3b6e8813fa6980bb5": [
+"UnityEngine.Rendering.SerializableEnum",
+"com.unity.render-pipelines.core"
+],
+"6d92f21125bbf1865712060e23b09abe": [
+"UnityEngine.Rendering.CoreMatrixUtils",
+"com.unity.render-pipelines.core"
+],
+"5c75138621791a96e03f78dce0076a3a": [
+"UnityEngine.Rendering.VolumeComponent",
+"com.unity.render-pipelines.core"
+],
+"996cb4b65920c4ed18485950845f6d1c": [
+"UnityEngine.Rendering.MeshGizmo",
+"com.unity.render-pipelines.core"
+],
+"73888ec36498fab6b091ccc662956b5e": [
+"UnityEngine.Rendering.Blitter",
+"com.unity.render-pipelines.core"
+],
+"e55f2e5ae50e2c07b8ab754672bc78f7": [
+"UnityEngine.Rendering.UI.DebugUIHandlerVBox",
+"com.unity.render-pipelines.core"
+],
+"eb73367b0626ff457817411f9eacbbfc": [
+"UnityEngine.Rendering.UI.DebugUIHandlerEnumHistory",
+"com.unity.render-pipelines.core"
+],
+"b1efc69fba82e1f63bae5e4ee0875791": [
+"UnityEngine.Rendering.UI.DebugUIHandlerIntField",
+"com.unity.render-pipelines.core"
+],
+"4c26151dd1dc9ff21c808d7cc0dc27af": [
+"UnityEngine.Rendering.UI.DebugUIHandlerCanvas",
+"com.unity.render-pipelines.core"
+],
+"62b0a72e6d6da29480c02a909e97206d": [
+"UnityEngine.Rendering.UI.DebugUIHandlerButton",
+"com.unity.render-pipelines.core"
+],
+"262bbc51e05fc486cf250d01cf6034b2": [
+"UnityEngine.Rendering.UI.DebugUIHandlerToggleHistory",
+"com.unity.render-pipelines.core"
+],
+"0cdffabb1e1ef2311473e7a752c42cb1": [
+"UnityEngine.Rendering.UI.DebugUIHandlerToggle",
+"com.unity.render-pipelines.core"
+],
+"c44cf6aa8f024e6d93392b6a0d14a6bc": [
+"UnityEngine.Rendering.UI.DebugUIHandlerValue",
+"com.unity.render-pipelines.core"
+],
+"0f204c93147ea38af391b4142c624463": [
+"UnityEngine.Rendering.UI.DebugUIHandlerPersistentCanvas",
+"com.unity.render-pipelines.core"
+],
+"5d0fa656d2a75136048a044673ea76db": [
+"UnityEngine.Rendering.UI.DebugUIHandlerWidget",
+"com.unity.render-pipelines.core"
+],
+"56737016454c9ee3d818053d5f85cd66": [
+"UnityEngine.Rendering.UI.DebugUIHandlerFloatField",
+"com.unity.render-pipelines.core"
+],
+"49f5da04cb8e5600989d2ca62643f597": [
+"UnityEngine.Rendering.UI.DebugUIHandlerPanel",
+"com.unity.render-pipelines.core"
+],
+"bce84e5e5ed6f3047060cfa4caa98c7e": [
+"UnityEngine.Rendering.UI.DebugUIHandlerVector4",
+"com.unity.render-pipelines.core"
+],
+"6bf2e5459a462824a149534ac5a12af6": [
+"UnityEngine.Rendering.UI.DebugUIHandlerVector3",
+"com.unity.render-pipelines.core"
+],
+"76bac5afcb4c5674c2d2fcc4b2b1c0b3": [
+"UnityEngine.Rendering.UI.DebugUIHandlerUIntField",
+"com.unity.render-pipelines.core"
+],
+"158149c94756f7be26ba3cc88294e7ba": [
+"UnityEngine.Rendering.UI.DebugUIHandlerVector2",
+"com.unity.render-pipelines.core"
+],
+"f448377c3eed57c6e27d5f5b99f145f5": [
+"UnityEngine.Rendering.UI.DebugUIHandlerBitField",
+"com.unity.render-pipelines.core"
+],
+"2ffc026402241b9cefbbbda236f466c4": [
+"UnityEngine.Rendering.UI.DebugUIHandlerRow",
+"com.unity.render-pipelines.core"
+],
+"18c18e8a7126be6642c195549c175d45": [
+"UnityEngine.Rendering.UI.DebugUIHandlerMessageBox",
+"com.unity.render-pipelines.core"
+],
+"4683f8dd433fe9da3c925c6d77c325ae": [
+"UnityEngine.Rendering.UI.DebugUIHandlerIndirectFloatField",
+"com.unity.render-pipelines.core"
+],
+"c75f290e5a018013bc20725c333dd1de": [
+"UnityEngine.Rendering.UI.DebugUIHandlerEnumField",
+"com.unity.render-pipelines.core"
+],
+"88d2c5c7e878806f2815a834f4bf483e": [
+"UnityEngine.Rendering.UI.DebugUIHandlerColor",
+"com.unity.render-pipelines.core"
+],
+"55623eabdd64a7143214ca3aa8d8fc23": [
+"UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+"com.unity.render-pipelines.core"
+],
+"efb627be4a1e2a63cce328f66d5ca81e": [
+"UnityEngine.Rendering.UI.DebugUIHandlerHBox",
+"com.unity.render-pipelines.core"
+],
+"88fba17d5d842f1e928f31c0fb9aba33": [
+"UnityEngine.Rendering.UI.DebugUIHandlerFoldout",
+"com.unity.render-pipelines.core"
+],
+"6d2002ab61470be74b20f36f6e228b1d": [
+"UnityEngine.Rendering.UI.UIFoldout",
+"com.unity.render-pipelines.core"
+],
+"4889242e4d786de031f08991f7921158": [
+"UnityEngine.Rendering.UI.DebugUIHandlerGroup",
+"com.unity.render-pipelines.core"
+],
+"723eaff0e8d13c967bd08f1569aa76ea": [
+"UnityEngine.Rendering.UI.DebugUIHandlerIndirectToggle",
+"com.unity.render-pipelines.core"
+],
+"bf9714314a894fad650b39263da63f7a": [
+"DummyShaderLibrary",
+"com.unity.render-pipelines.core"
+],
+"29e2ceb27a8273bdf868fb472b9ae9de": [
+"UnityEngine.Rendering.HighDefinition.ShaderConfig",
+"com.unity.render-pipelines.high-definition"
+],
+"f1e8fc24f9e4c2e0c265572ec1f25faa": [
+"UnityEngine.Experimental.Rendering.ProbeVolumesOptions",
+"com.unity.render-pipelines.high-definition"
+],
+"5a3ab298ea5f4227707d78624f133157": [
+"UnityEngine.Rendering.EncodeBC6H",
+"com.unity.render-pipelines.high-definition"
+],
+"7480658d0012cedbb62a0e12f40ca58b": [
+"UnityEngine.Rendering.AdditionalShadowData",
+"com.unity.render-pipelines.high-definition"
+],
+"0790f0ce9ec49b3f283c06dfb6e2fe8d": [
+"UnityEngine.Rendering.GPUCopy",
+"com.unity.render-pipelines.high-definition"
+],
+"7cf334333035d17189d35896e4c88191": [
+"UnityEngine.Rendering.HighDefinition.Unlit",
+"com.unity.render-pipelines.high-definition"
+],
+"b6320fab9788d2e3394d655e3fc9d2cb": [
+"UnityEngine.Rendering.HighDefinition.CloudLayerRenderer",
+"com.unity.render-pipelines.high-definition"
+],
+"5f0f26f222b9ea94ca3733d7adb9b370": [
+"UnityEngine.Rendering.HighDefinition.MigrationStep",
+"com.unity.render-pipelines.high-definition"
+],
+"edee35f784bbd8e1b555a4d8c6dbe444": [
+"UnityEngine.Rendering.HighDefinition.CustomPassVolume",
+"com.unity.render-pipelines.high-definition"
+],
+"e36bcfe25d4796f0bb05828840c3cdfe": [
+"UnityEngine.Rendering.HighDefinition.LightCluster",
+"com.unity.render-pipelines.high-definition"
+],
+"e194af7d0fafc9bd11a73aaa8a100b55": [
+"UnityEngine.Rendering.HighDefinition.HDShadowUtils",
+"com.unity.render-pipelines.high-definition"
+],
+"59bd7dd57dffee2f64b56fe1ce6f732b": [
+"UnityEngine.Rendering.HighDefinition.StackLit",
+"com.unity.render-pipelines.high-definition"
+],
+"34ad1f9f3c0020825a2c629aca03a972": [
+"UnityEngine.Rendering.HighDefinition.HDAdditionalReflectionData",
+"com.unity.render-pipelines.high-definition"
+],
+"9cdbd91bbd4faf4df73dcb29ed5b94f5": [
+"UnityEngine.Rendering.HighDefinition.TextureCacheCubemap",
+"com.unity.render-pipelines.high-definition"
+],
+"f67ca440048a8ae8add4d02df5aadbb6": [
+"UnityEngine.Rendering.HighDefinition.HDGpuLightsBuilder",
+"com.unity.render-pipelines.high-definition"
+],
+"63c32244aed9885e66cf73d80a628b7a": [
+"UnityEngine.Rendering.HighDefinition.CloudRenderer",
+"com.unity.render-pipelines.high-definition"
+],
+"80cd17443d0c20f226169e8e0f5f8614": [
+"UnityEngine.Rendering.HighDefinition.DLSSPass",
+"com.unity.render-pipelines.high-definition"
+],
+"b56e48e34c26eef4ca83208b66503791": [
+"UnityEngine.Rendering.HighDefinition.PlanarReflectionProbe",
+"com.unity.render-pipelines.high-definition"
+],
+"1108ccc260664306d70cc4f01a98d35b": [
+"UnityEngine.Rendering.HighDefinition.AOVRequestDataCollection",
+"com.unity.render-pipelines.high-definition"
+],
+"de02670b8f18f1af76c5589e0e688b2e": [
+"UnityEngine.Rendering.HighDefinition.MipGenerator",
+"com.unity.render-pipelines.high-definition"
+],
+"b133f9695ad1eed92a15b3923ced3c32": [
+"UnityEngine.Rendering.HighDefinition.FrameSettingsFieldAttribute",
+"com.unity.render-pipelines.high-definition"
+],
+"63c1991b104eda3732d07aa66c9cbb1f": [
+"UnityEngine.Rendering.HighDefinition.FilmGrain",
+"com.unity.render-pipelines.high-definition"
+],
+"deffcd3e11e00883e3c64bf19b194a54": [
+"UnityEngine.Rendering.HighDefinition.ScreenSpaceReflection",
+"com.unity.render-pipelines.high-definition"
+],
+"95ea3ac36f5b04e4d8951d9e97bbe7bd": [
+"UnityEngine.Rendering.HighDefinition.LocalVolumetricFog",
+"com.unity.render-pipelines.high-definition"
+],
+"67117bf56199fd53127fe4be6b686d08": [
+"UnityEngine.Rendering.HighDefinition.SkyUpdateContext",
+"com.unity.render-pipelines.high-definition"
+],
+"3bacad7c9a8f6530fd9c6b1e6e39c173": [
+"UnityEngine.Rendering.HighDefinition.HDLightRenderDatabase",
+"com.unity.render-pipelines.high-definition"
+],
+"a8ec1f1fd43b5dc9150d716b5f8b8905": [
+"UnityEngine.Rendering.HighDefinition.HDRenderPipeline",
+"com.unity.render-pipelines.high-definition"
+],
+"29040549e50c84ec928db5260d9956d0": [
+"UnityEngine.Rendering.HighDefinition.SubSurfaceScattering",
+"com.unity.render-pipelines.high-definition"
+],
+"3aac166b11b0042dda2a12be1ab00169": [
+"UnityEngine.Rendering.HighDefinition.CustomPassUtils",
+"com.unity.render-pipelines.high-definition"
+],
+"5301cbabda7904e710d9da8236872c3b": [
+"UnityEngine.Rendering.HighDefinition.Bloom",
+"com.unity.render-pipelines.high-definition"
+],
+"52f5c42369595bc934ce38c98d3ef6a8": [
+"UnityEngine.Rendering.HighDefinition.LTCAreaLight",
+"com.unity.render-pipelines.high-definition"
+],
+"05e9345f4553f314dc456f890d7ebc1f": [
+"UnityEngine.Rendering.HighDefinition.IndirectLightingController",
+"com.unity.render-pipelines.high-definition"
+],
+"5456fd2cb55c9e3a79ca2d2eaa057b45": [
+"UnityEngine.Rendering.HighDefinition.VolumetricFog",
+"com.unity.render-pipelines.high-definition"
+],
+"86e50549de7d5febd7d16a461c25d4f0": [
+"UnityEngine.Rendering.HighDefinition.DepthOfField",
+"com.unity.render-pipelines.high-definition"
+],
+"a022f51dab63f58bca734f7a3ba5b00f": [
+"UnityEngine.Rendering.HighDefinition.HDShadowManager",
+"com.unity.render-pipelines.high-definition"
+],
+"64a7c3e692a5d078dd863e4fce644b0e": [
+"UnityEngine.Rendering.HighDefinition.StaticLightingSky",
+"com.unity.render-pipelines.high-definition"
+],
+"1e7be9fb04e6729cf11e9b0d9565b4ca": [
+"UnityEngine.Rendering.HighDefinition.ScreenSpaceRefraction",
+"com.unity.render-pipelines.high-definition"
+],
+"9cd00bafe5e8901b7dc99066dccbd42b": [
+"UnityEngine.Rendering.HighDefinition.PhysicallyBasedSkyRenderer",
+"com.unity.render-pipelines.high-definition"
+],
+"5ee0b3179523353d011cf47ff62611c9": [
+"UnityEngine.Rendering.HighDefinition.GameObjectExtension",
+"com.unity.render-pipelines.high-definition"
+],
+"efc8fbfc2a590d1ab34e8b8fc88bba22": [
+"UnityEngine.Rendering.HighDefinition.CloudSettings",
+"com.unity.render-pipelines.high-definition"
+],
+"e37d6cbf566cf26cc33aaadfe2baad9c": [
+"UnityEngine.Rendering.HighDefinition.TextureCache2D",
+"com.unity.render-pipelines.high-definition"
+],
+"1baf87bc281bd7950a3eab078ef81205": [
+"UnityEngine.Rendering.HighDefinition.AtmosphericScattering",
+"com.unity.render-pipelines.high-definition"
+],
+"adae9459b3490835f860ad282901b1fb": [
+"UnityEngine.Rendering.HighDefinition.HDCachedShadowManager",
+"com.unity.render-pipelines.high-definition"
+],
+"d78727a7bd91331d2d5d8b8b9de1d9eb": [
+"UnityEngine.Rendering.HighDefinition.HDRenderPipelineRuntimeResources",
+"com.unity.render-pipelines.high-definition"
+],
+"5d2ddda60ae5d0cc3db66a5c27c70140": [
+"UnityEngine.Rendering.HighDefinition.VolumetricLightingController",
+"com.unity.render-pipelines.high-definition"
+],
+"607f3607b9bba538fd1a3f80d1c80d71": [
+"UnityEngine.Rendering.HighDefinition.Lit",
+"com.unity.render-pipelines.high-definition"
+],
+"34735f6bc133663c7adf7acdecc7ad55": [
+"UnityEngine.Rendering.HighDefinition.IBLFilterCharlie",
+"com.unity.render-pipelines.high-definition"
+],
+"2ece0bd693b9fd1996a1c7da05bfe79d": [
+"UnityEngine.Rendering.HighDefinition.GradientSkyRenderer",
+"com.unity.render-pipelines.high-definition"
+],
+"d4f507a058fe230f5f27cd0660837b10": [
+"UnityEngine.Rendering.HighDefinition.DrawRenderersCustomPass",
+"com.unity.render-pipelines.high-definition"
+],
+"b92594808a37c4de4b017806eb7c16e2": [
+"UnityEngine.Rendering.HighDefinition.HDRenderPipelineGlobalSettings",
+"com.unity.render-pipelines.high-definition"
+],
+"548c2fbabc8c203e43fc21410f8a4f82": [
+"UnityEngine.Rendering.HighDefinition.GlobalIlluminationUtils",
+"com.unity.render-pipelines.high-definition"
+],
+"bb50422e6027e6e42a7db1675798930b": [
+"UnityEngine.Rendering.HighDefinition.ReflectionProbeCache",
+"com.unity.render-pipelines.high-definition"
+],
+"f78a418cd1bb25633d3260a5f351646a": [
+"UnityEngine.Rendering.HighDefinition.AxF",
+"com.unity.render-pipelines.high-definition"
+],
+"c5554084a55ec1f16d3d3bf479438a27": [
+"UnityEngine.Rendering.HighDefinition.SceneObjectIDMap",
+"com.unity.render-pipelines.high-definition"
+],
+"3205190d699bf46f904433a230d4de45": [
+"UnityEngine.Rendering.HighDefinition.GlobalLightingQualitySettings",
+"com.unity.render-pipelines.high-definition"
+],
+"e4807880c6533052a4cd4e23ccb44be1": [
+"UnityEngine.Rendering.HighDefinition.GlobalPostProcessingQualitySettings",
+"com.unity.render-pipelines.high-definition"
+],
+"f65c788462b608fa2a1e14d130e1392f": [
+"UnityEngine.Rendering.HighDefinition.PreIntegratedFGD",
+"com.unity.render-pipelines.high-definition"
+],
+"ef075b41c0b82d720a066fb8085f0b2c": [
+"UnityEngine.Rendering.HighDefinition.TextureCache",
+"com.unity.render-pipelines.high-definition"
+],
+"f3c83466a538e87de392c6930cca971c": [
+"UnityEngine.Rendering.HighDefinition.HDShadowSettings",
+"com.unity.render-pipelines.high-definition"
+],
+"bbf3f3d374564e309c44f691a9820514": [
+"UnityEngine.Rendering.HighDefinition.HDCachedShadowAtlas",
+"com.unity.render-pipelines.high-definition"
+],
+"f942235c095b3915152fbecd615d0565": [
+"UnityEngine.Rendering.HighDefinition.CustomPostProcessVolumeComponent",
+"com.unity.render-pipelines.high-definition"
+],
+"ff14ac573ce7a558393320d1a435c008": [
+"UnityEngine.Rendering.HighDefinition.HDRaytracingLightCluster",
+"com.unity.render-pipelines.high-definition"
+],
+"c8bf45adf104a1aced1b2862d673ca4d": [
+"UnityEngine.Rendering.HighDefinition.AOVRequestBuilder",
+"com.unity.render-pipelines.high-definition"
+],
+"3bdd7790f8769959865dd655eaa47f9c": [
+"UnityEngine.Rendering.HighDefinition.ScalableSettingSchema",
+"com.unity.render-pipelines.high-definition"
+],
+"45a360136d67105d13a52996afbde88b": [
+"UnityEngine.Rendering.HighDefinition.HDProbe",
+"com.unity.render-pipelines.high-definition"
+],
+"0d22911b849dc7594fd29a07082484d5": [
+"UnityEngine.Rendering.HighDefinition.HDDiffuseShadowDenoiser",
+"com.unity.render-pipelines.high-definition"
+],
+"fcd7963b8f6487477d9867871a64428d": [
+"UnityEngine.Rendering.HighDefinition.HDRenderPipelineAsset",
+"com.unity.render-pipelines.high-definition"
+],
+"51cc35291f9f98f3957edf9ebef3072f": [
+"UnityEngine.Rendering.HighDefinition.VolumetricClouds",
+"com.unity.render-pipelines.high-definition"
+],
+"0ce4f887c24281834b4317e1b2f346db": [
+"UnityEngine.Rendering.HighDefinition.DecalSystem",
+"com.unity.render-pipelines.high-definition"
+],
+"5559261a985257fbb7714583ed016d8c": [
+"UnityEngine.Rendering.HighDefinition.HDAdditionalLightData",
+"com.unity.render-pipelines.high-definition"
+],
+"223be511071b026ac830d38eea9ab174": [
+"UnityEngine.Rendering.HighDefinition.HDRenderQueue",
+"com.unity.render-pipelines.high-definition"
+],
+"169ab9c52cd4e4fd4273dc031596ad29": [
+"UnityEngine.Rendering.HighDefinition.LiftGammaGain",
+"com.unity.render-pipelines.high-definition"
+],
+"a99bd7817dc842ea3b67e52007763996": [
+"UnityEngine.Rendering.HighDefinition.IBLFilterGGX",
+"com.unity.render-pipelines.high-definition"
+],
+"aea17bbf022e5e00c577afeb4adeeea4": [
+"UnityEngine.Rendering.HighDefinition.HDRISky",
+"com.unity.render-pipelines.high-definition"
+],
+"a053726ff2639094fc1d1dc108f8a5a4": [
+"UnityEngine.Rendering.HighDefinition.RayCountManager",
+"com.unity.render-pipelines.high-definition"
+],
+"d296c465b5d401c179f93e42a37b1958": [
+"UnityEngine.Rendering.HighDefinition.HDProbeSystem",
+"com.unity.render-pipelines.high-definition"
+],
+"8d16293570142f28b3fb86329915c023": [
+"UnityEngine.Rendering.HighDefinition.MicroShadowing",
+"com.unity.render-pipelines.high-definition"
+],
+"d7ef31b2e56eee743c222ff6f3de1dd5": [
+"UnityEngine.Rendering.HighDefinition.MRTBufferManager",
+"com.unity.render-pipelines.high-definition"
+],
+"78acb0a8bca2d43db6711c8f8bc246b5": [
+"UnityEngine.Rendering.HighDefinition.SplitToning",
+"com.unity.render-pipelines.high-definition"
+],
+"644a4025efb9c240647d77fa3e50437f": [
+"UnityEngine.Rendering.HighDefinition.CloudLayer",
+"com.unity.render-pipelines.high-definition"
+],
+"cc4926af1d1b3e66549417efdd75b7a0": [
+"UnityEngine.Rendering.HighDefinition.GradientSky",
+"com.unity.render-pipelines.high-definition"
+],
+"ce58777b71223c0187fc1c22133b5549": [
+"UnityEngine.Rendering.HighDefinition.SkyRenderer",
+"com.unity.render-pipelines.high-definition"
+],
+"88466198a9ce3697166876a746dadd4f": [
+"UnityEngine.Rendering.HighDefinition.VolumeComponentWithQuality",
+"com.unity.render-pipelines.high-definition"
+],
+"887cedc94eced3b1e93c06ee4b87f5ed": [
+"UnityEngine.Rendering.HighDefinition.HDDiffuseDenoiser",
+"com.unity.render-pipelines.high-definition"
+],
+"d5f62f2af241a21c1154d5718c0616b2": [
+"UnityEngine.Rendering.HighDefinition.HDDynamicResolutionPlatformCapabilities",
+"com.unity.render-pipelines.high-definition"
+],
+"933e65bb78f73ec8c0dbcdaba9ef0cde": [
+"UnityEngine.Rendering.HighDefinition.HDProcessedVisibleLightsBuilder",
+"com.unity.render-pipelines.high-definition"
+],
+"d8e91ecb28ce2e3805d896bda2f9fd1c": [
+"UnityEngine.Rendering.HighDefinition.Texture3DAtlasDynamic",
+"com.unity.render-pipelines.high-definition"
+],
+"5810f201708766566ab831d9361013f1": [
+"UnityEngine.Rendering.HighDefinition.Exposure",
+"com.unity.render-pipelines.high-definition"
+],
+"a3f5043bfcfed401b54bae7d5dc050d6": [
+"UnityEngine.Rendering.HighDefinition.DebugOverlay",
+"com.unity.render-pipelines.high-definition"
+],
+"e9027bb4f8e078d05611e0b756bcc0f1": [
+"UnityEngine.Rendering.HighDefinition.SkySettings",
+"com.unity.render-pipelines.high-definition"
+],
+"0fb6ac93a8f4822be96b1cad56ee8090": [
+"UnityEngine.Rendering.HighDefinition.IBLFilterBSDF",
+"com.unity.render-pipelines.high-definition"
+],
+"63fdc74905dc9fff72ef97ce0b5ee830": [
+"UnityEngine.Rendering.HighDefinition.SPTDistribution",
+"com.unity.render-pipelines.high-definition"
+],
+"1e0357078138527fdd08fd3fe98ec083": [
+"UnityEngine.Rendering.HighDefinition.XRSystem",
+"com.unity.render-pipelines.high-definition"
+],
+"236ce763b08b155f41a2ec00b957e027": [
+"UnityEngine.Rendering.HighDefinition.FullScreenCustomPass",
+"com.unity.render-pipelines.high-definition"
+],
+"08b3500920a9f2856cbafcba2eefb9df": [
+"UnityEngine.Rendering.HighDefinition.PhysicallyBasedSky",
+"com.unity.render-pipelines.high-definition"
+],
+"d7bec5d5a383c10cb2391a7a1fedaa0a": [
+"UnityEngine.Rendering.HighDefinition.ContactShadows",
+"com.unity.render-pipelines.high-definition"
+],
+"000fd911b09773acd0c9499f4f8e30c2": [
+"UnityEngine.Rendering.HighDefinition.Eye",
+"com.unity.render-pipelines.high-definition"
+],
+"a2a906363e62aae694f713b660c05044": [
+"UnityEngine.Rendering.HighDefinition.CustomPass",
+"com.unity.render-pipelines.high-definition"
+],
+"6f2bac0ea54e643a427eac7b51f406a0": [
+"UnityEngine.Rendering.HighDefinition.ComponentUtility",
+"com.unity.render-pipelines.high-definition"
+],
+"a3533accbca8bad97a6c2ae935ac01b6": [
+"UnityEngine.Rendering.HighDefinition.WhiteBalance",
+"com.unity.render-pipelines.high-definition"
+],
+"859f04580b85c7dcc7ba9d150dd46f62": [
+"UnityEngine.Rendering.HighDefinition.Decal",
+"com.unity.render-pipelines.high-definition"
+],
+"aefd262721d55e4343141942161c67cb": [
+"UnityEngine.Rendering.HighDefinition.InfluenceVolume",
+"com.unity.render-pipelines.high-definition"
+],
+"d16ab1379169a2a777f478f7742283cc": [
+"UnityEngine.Rendering.HighDefinition.MotionBlur",
+"com.unity.render-pipelines.high-definition"
+],
+"bbd220fdcc28af4744d8a1fefdfcf21d": [
+"UnityEngine.Rendering.HighDefinition.HDRISkyRenderer",
+"com.unity.render-pipelines.high-definition"
+],
+"99b900af1acf6b38b2709edb4e956d6d": [
+"UnityEngine.Rendering.HighDefinition.HDTextureUtilities",
+"com.unity.render-pipelines.high-definition"
+],
+"1a1217392b215bf58bb3cf4fe75926b6": [
+"UnityEngine.Rendering.HighDefinition.ColorCurves",
+"com.unity.render-pipelines.high-definition"
+],
+"5d1e966e8166fe9b6ece914a7c3dfc2b": [
+"UnityEngine.Rendering.HighDefinition.PathTracing",
+"com.unity.render-pipelines.high-definition"
+],
+"2132c248bbf2bc4f95eb62e710d94761": [
+"UnityEngine.Rendering.HighDefinition.ExponentialFog",
+"com.unity.render-pipelines.high-definition"
+],
+"a6a373cd30e18781a8b9302e6bf69a88": [
+"UnityEngine.Rendering.HighDefinition.ChromaticAberration",
+"com.unity.render-pipelines.high-definition"
+],
+"937dbd2f231e75440b4832680c4c5af3": [
+"UnityEngine.Rendering.HighDefinition.GlobalIllumination",
+"com.unity.render-pipelines.high-definition"
+],
+"f8a4540f3b1ad51e053f944bf67f94d3": [
+"UnityEngine.Rendering.HighDefinition.ColorAdjustments",
+"com.unity.render-pipelines.high-definition"
+],
+"3683d6c15bd71c4be8e872aa86873f46": [
+"UnityEngine.Rendering.HighDefinition.RecursiveRendering",
+"com.unity.render-pipelines.high-definition"
+],
+"0acbf58c2373d9a698c1e46d9a3ac379": [
+"UnityEngine.Rendering.HighDefinition.HDTemporalFilter",
+"com.unity.render-pipelines.high-definition"
+],
+"5270f5784371aa75f39ff9a0e23e7cd4": [
+"UnityEngine.Rendering.HighDefinition.HDCamera",
+"com.unity.render-pipelines.high-definition"
+],
+"0b3e0b5160f48af02913a03bdb7ade58": [
+"UnityEngine.Rendering.HighDefinition.HDRenderUtilities",
+"com.unity.render-pipelines.high-definition"
+],
+"64a9449bea724dae5d0991e503cc97de": [
+"UnityEngine.Rendering.HighDefinition.AmbientOcclusion",
+"com.unity.render-pipelines.high-definition"
+],
+"11e7bf03a09cd1ef0aede639c9e4ac81": [
+"UnityEngine.Rendering.HighDefinition.DebugLightVolumes",
+"com.unity.render-pipelines.high-definition"
+],
+"8dc3409383074f235decde1db484983a": [
+"UnityEngine.Rendering.HighDefinition.ShadowsMidtonesHighlights",
+"com.unity.render-pipelines.high-definition"
+],
+"157a5d9b89ed9df807ed57b64daee335": [
+"UnityEngine.Rendering.HighDefinition.Tonemapping",
+"com.unity.render-pipelines.high-definition"
+],
+"4841012c6c217f787bdcfe541fea8fed": [
+"UnityEngine.Rendering.HighDefinition.ReflectionProxyVolumeComponent",
+"com.unity.render-pipelines.high-definition"
+],
+"4b37d41a40b2780b809b94067114aeb5": [
+"UnityEngine.Rendering.HighDefinition.LocalVolumetricFogManager",
+"com.unity.render-pipelines.high-definition"
+],
+"89f08c71f65081942e912d9cf5bdac55": [
+"UnityEngine.Rendering.HighDefinition.LensDistortion",
+"com.unity.render-pipelines.high-definition"
+],
+"09ce30ebb3247b1737c5db16104e783d": [
+"UnityEngine.Rendering.HighDefinition.HDAdditionalCameraData",
+"com.unity.render-pipelines.high-definition"
+],
+"d54832168c2d567b54fea026eae91d69": [
+"UnityEngine.Rendering.HighDefinition.HDBakingUtilities",
+"com.unity.render-pipelines.high-definition"
+],
+"f8c940d27f9d3ed9bd9a5ef993a8617d": [
+"UnityEngine.Rendering.HighDefinition.VirtualTexturingSettingsSRP",
+"com.unity.render-pipelines.high-definition"
+],
+"9e4bc610f9c58248eaca5e86fd33d2ed": [
+"UnityEngine.Rendering.HighDefinition.DiffusionProfileSettings",
+"com.unity.render-pipelines.high-definition"
+],
+"1ce88f1417b07329182905977b18c9c0": [
+"UnityEngine.Rendering.HighDefinition.BlueNoise",
+"com.unity.render-pipelines.high-definition"
+],
+"8fce302dd88b8c3ee2b60cc7b8cc338a": [
+"UnityEngine.Rendering.HighDefinition.HDRenderPipelineResources",
+"com.unity.render-pipelines.high-definition"
+],
+"36f5dcb0644939949946f74b305fca6a": [
+"UnityEngine.Rendering.HighDefinition.DiffusionProfileOverride",
+"com.unity.render-pipelines.high-definition"
+],
+"e8a99877230c676f7a2e4c80924682e5": [
+"UnityEngine.Rendering.HighDefinition.HDRenderPipelineRayTracingResources",
+"com.unity.render-pipelines.high-definition"
+],
+"95385f2cd1a10a1dda20cf9f3b03ec3f": [
+"UnityEngine.Rendering.HighDefinition.Vignette",
+"com.unity.render-pipelines.high-definition"
+],
+"f803a44eca36cca0dff71920723e7ee6": [
+"UnityEngine.Rendering.HighDefinition.DecalProjector",
+"com.unity.render-pipelines.high-definition"
+],
+"167bd0da82ee9f220a5bf11b3f5d8f43": [
+"UnityEngine.Rendering.HighDefinition.HDRuntimeReflectionSystem",
+"com.unity.render-pipelines.high-definition"
+],
+"b807374664e8395bf2596c227c26e1a6": [
+"UnityEngine.Rendering.HighDefinition.HDDynamicShadowAtlas",
+"com.unity.render-pipelines.high-definition"
+],
+"884e70f1e5f1dbac114c963a05079a70": [
+"UnityEngine.Rendering.HighDefinition.VisualEnvironment",
+"com.unity.render-pipelines.high-definition"
+],
+"6dbe5dc71a41aed9b06299dfe51b76b6": [
+"UnityEngine.Rendering.HighDefinition.LightCookieManager",
+"com.unity.render-pipelines.high-definition"
+],
+"a77b1d871894a39bdbfd6335f4f486a7": [
+"UnityEngine.Rendering.HighDefinition.Documentation",
+"com.unity.render-pipelines.high-definition"
+],
+"d3fde273d2bb4b3a7a12d53aace12b81": [
+"UnityEngine.Rendering.HighDefinition.TypeInfo",
+"com.unity.render-pipelines.high-definition"
+],
+"ae98cb8566523e11bacb328ab33b4942": [
+"UnityEngine.Rendering.HighDefinition.Hair",
+"com.unity.render-pipelines.high-definition"
+],
+"5e7e18848827b2a39f4b05324b9219fb": [
+"UnityEngine.Rendering.HighDefinition.CullingGroupManager",
+"com.unity.render-pipelines.high-definition"
+],
+"df60f46e2c30b1fe13125990ef7bcded": [
+"UnityEngine.Rendering.HighDefinition.ProxyVolume",
+"com.unity.render-pipelines.high-definition"
+],
+"ba7d41c5d62127decc3860f55dfb8530": [
+"UnityEngine.Rendering.HighDefinition.PaniniProjection",
+"com.unity.render-pipelines.high-definition"
+],
+"59d35ed48323b13ad181cef6bd5e0313": [
+"UnityEngine.Rendering.HighDefinition.HDSimpleDenoiser",
+"com.unity.render-pipelines.high-definition"
+],
+"e7ba1542c34c39d05d3e8c4c76807bb9": [
+"UnityEngine.Rendering.HighDefinition.ChannelMixer",
+"com.unity.render-pipelines.high-definition"
+],
+"5770df07800ef265e65bfbbb329c2893": [
+"UnityEngine.Rendering.HighDefinition.Texture3DAtlas",
+"com.unity.render-pipelines.high-definition"
+],
+"b5405d5dc544063ec47455a2c828d8b8": [
+"UnityEngine.Rendering.HighDefinition.HDUtils",
+"com.unity.render-pipelines.high-definition"
+],
+"8e753e88f4ba0def60259816c3962708": [
+"UnityEngine.Rendering.HighDefinition.Fabric",
+"com.unity.render-pipelines.high-definition"
+],
+"7683f2394c56a4b5c9b066226479c34e": [
+"UnityEngine.Rendering.HighDefinition.SkyManager",
+"com.unity.render-pipelines.high-definition"
+],
+"d1c8e6ca2af00a7f9d9b110759913bdf": [
+"UnityEngine.Rendering.HighDefinition.ProbeSettingsUtilities",
+"com.unity.render-pipelines.high-definition"
+],
+"512aa77d8175cea7a89da2135d1a39c1": [
+"UnityEngine.Rendering.HighDefinition.Fog",
+"com.unity.render-pipelines.high-definition"
+],
+"1f692087437ab376c5d63999d34b570f": [
+"UnityEngine.Rendering.HighDefinition.HDReflectionDenoiser",
+"com.unity.render-pipelines.high-definition"
+],
+"f40bb058f4c9ddcee26e3f5805c0fd46": [
+"UnityEngine.Rendering.HighDefinition.SubFrameManager",
+"com.unity.render-pipelines.high-definition"
+],
+"e42f8ebb3345f6dbd0b67951c88589c3": [
+"UnityEngine.Rendering.HighDefinition.RayTracingSettings",
+"com.unity.render-pipelines.high-definition"
+],
+"99f8daae9eea74739c3be7049b2afc6f": [
+"UnityEngine.Rendering.HighDefinition.XRPass",
+"com.unity.render-pipelines.high-definition"
+],
+"3ccc6270ff50ea283681b4e196275fec": [
+"UnityEngine.Rendering.HighDefinition.PlanarReflectionProbeCache",
+"com.unity.render-pipelines.high-definition"
+],
+"a4135bc06078042a3baa5287257a96bd": [
+"UnityEngine.Rendering.HighDefinition.LightUtils",
+"com.unity.render-pipelines.high-definition"
+],
+"4cd7af73cb87d93d7c2890d8c865a1c5": [
+"UnityEngine.Rendering.HighDefinition.RenderPipelineMaterial",
+"com.unity.render-pipelines.high-definition"
+],
+"364de9509d243a582f19357279db3c49": [
+"UnityEngine.Rendering.HighDefinition.MigrationDescription",
+"com.unity.render-pipelines.high-definition"
+],
+"b9b2dd8b7a3b98ee01d9396acc4c9e75": [
+"UnityEngine.Rendering.HighDefinition.HDShadowAtlas",
+"com.unity.render-pipelines.high-definition"
+],
+"b27619efc1a2ecc399dc84d132cbb6ca": [
+"UnityEngine.Rendering.HighDefinition.GeometryUtils",
+"com.unity.render-pipelines.high-definition"
+],
+"f77a721fa0a08a72a64b6b96b87b1a28": [
+"UnityEngine.Rendering.HighDefinition.CameraSettingsUtilities",
+"com.unity.render-pipelines.high-definition"
+],
+"686efab7571fadec43407da0a996ed74": [
+"UnityEngine.Rendering.HighDefinition.ObjectIDCustomPass",
+"com.unity.render-pipelines.high-definition"
+],
+"2594eaccb1f8f955cb5052f62bb70437": [
+"UnityEngine.Rendering.HighDefinition.SkyRenderingContext",
+"com.unity.render-pipelines.high-definition"
+],
+"ae5e8c2a0250c9f825c3347d5b9a70e9": [
+"UnityEngine.Rendering.HighDefinition.LTC.BRDF_GGX",
+"com.unity.render-pipelines.high-definition"
+],
+"4bfa2a45c5a4b230b17e377f84acd078": [
+"UnityEngine.Rendering.HighDefinition.Compositor.CompositionFilter",
+"com.unity.render-pipelines.high-definition"
+],
+"3e229907d644e52e25a014d81b7efb97": [
+"UnityEngine.Rendering.HighDefinition.Compositor.ShaderProperty",
+"com.unity.render-pipelines.high-definition"
+],
+"0e1a28eb3fabadf876a1001d0baea584": [
+"UnityEngine.Rendering.HighDefinition.Compositor.CustomClear",
+"com.unity.render-pipelines.high-definition"
+],
+"14b2cf76fe24abe781d5b58f3036d91f": [
+"UnityEngine.Rendering.HighDefinition.Compositor.CompositionManager",
+"com.unity.render-pipelines.high-definition"
+],
+"36c85b69613d9ed42ec8f29d0dbac605": [
+"UnityEngine.Rendering.HighDefinition.Compositor.CompositorCameraRegistry",
+"com.unity.render-pipelines.high-definition"
+],
+"9a1f2f69f5fbad7d17b1d3d1c9ef3900": [
+"UnityEngine.Rendering.HighDefinition.Compositor.AlphaInjection",
+"com.unity.render-pipelines.high-definition"
+],
+"b99f8c79873dc7d0e5f55fdce09808ed": [
+"UnityEngine.Rendering.HighDefinition.Compositor.CompositionProfile",
+"com.unity.render-pipelines.high-definition"
+],
+"91e5f3c7d7d49250383849cd193a6039": [
+"UnityEngine.Rendering.HighDefinition.Compositor.AdditionalCompositorData",
+"com.unity.render-pipelines.high-definition"
+],
+"f0b7c07e0936511159e0e74da87ed16d": [
+"UnityEngine.Rendering.HighDefinition.Compositor.ChromaKeying",
+"com.unity.render-pipelines.high-definition"
+],
+"f764a6d6860dbbc44260c33c4ec69fff": [
+"UnityEngine.VFX.Utility.HDRPCameraBinder",
+"com.unity.render-pipelines.high-definition"
+],
+"8d58a79ef1440af1757988bd767bcd1f": [
+"UnityEditor.Rendering.HighDefinition.MaterialExtension",
+"com.unity.render-pipelines.high-definition"
+],
+"dc28b5c27d10f6b1d8a6489689fcac98": [
+"DummyShaderGraphLibrary",
+"com.unity.shadergraph"
+],
+"c2c7af585e43ecc14f7f9b932094c40b": [
+"TerrainGroup",
+"com.unity.terrain-tools"
+],
+"4451daa3654985b0f0a078d469c44d9d": [
+"TMPro.TMP_SubMesh",
+"com.unity.textmeshpro"
+],
+"fcadcc14e37b8a4d15eb63c7374ee302": [
+"TMPro.TMP_FontFeatureTable",
+"com.unity.textmeshpro"
+],
+"09c4992902be35b3cffec8c96785745c": [
+"TMPro.TMP_SpriteGlyph",
+"com.unity.textmeshpro"
+],
+"bed7405b847ff987b1023d86b9817311": [
+"TMPro.TMP_TextParsingUtilities",
+"com.unity.textmeshpro"
+],
+"105c99c0d6ddf825a3362dbe63e245c5": [
+"TMPro.TextContainer",
+"com.unity.textmeshpro"
+],
+"d5b6235243fa4cd119512fcad8201c98": [
+"TMPro.TMP_SubMeshUI",
+"com.unity.textmeshpro"
+],
+"07919f66825ff768fb54d6b565cdfa40": [
+"TMPro.TMP_TextElement",
+"com.unity.textmeshpro"
+],
+"cd91873da55c3967ce982946c8f0c1d7": [
+"TMPro.TMP_Compatibility",
+"com.unity.textmeshpro"
+],
+"c5a66ed5006b11fafcf7e3f7cc8ac206": [
+"TMPro.TMP_SpriteCharacter",
+"com.unity.textmeshpro"
+],
+"b1ef199675aaf3b8555ffc592bbc6a87": [
+"TMPro.TMPro_ExtensionMethods",
+"com.unity.textmeshpro"
+],
+"8cbae2bda620f19c21742c4c14c2d2a6": [
+"TMPro.TMP_Text",
+"com.unity.textmeshpro"
+],
+"de127859fc7fd527a7dd41e7a29cfad0": [
+"TMPro.TMPro_EventManager",
+"com.unity.textmeshpro"
+],
+"2eb4217a4444959260234a80f2980163": [
+"TMPro.TMP_TextElement_Legacy",
+"com.unity.textmeshpro"
+],
+"980039690deb2d195743bb215a5d7376": [
+"TMPro.TMP_MaterialManager",
+"com.unity.textmeshpro"
+],
+"5f6ef641291f6ab3c6510ba9cbd340a7": [
+"TMPro.TMP_ColorGradient",
+"com.unity.textmeshpro"
+],
+"35eac5191c5d42864995e7f6bbdf301d": [
+"TMPro.TMP_FontAssetUtilities",
+"com.unity.textmeshpro"
+],
+"eef129d5e40c07af534a8e24da6b5c16": [
+"TMPro.TMP_FontAsset",
+"com.unity.textmeshpro"
+],
+"ce32fd524196ff4ac04ee24e34f8eed6": [
+"TMPro.TMP_ScrollbarEventHandler",
+"com.unity.textmeshpro"
+],
+"0a12ab3c9781b13baa0b0a7e5061c850": [
+"TMPro.TMP_Sprite",
+"com.unity.textmeshpro"
+],
+"3f96b1d166d19b209697e35b35d65c76": [
+"TMPro.TextMeshProUGUI",
+"com.unity.textmeshpro"
+],
+"5010bf25f3be2062d4e57a7a5d95a420": [
+"TMPro.TMP_StyleSheet",
+"com.unity.textmeshpro"
+],
+"438091fe01b8d1de8967d76108a74cf6": [
+"TMPro.TMP_TextUtilities",
+"com.unity.textmeshpro"
+],
+"334b62b4cc4278abfdc8633a8613c078": [
+"TMPro.TMP_Asset",
+"com.unity.textmeshpro"
+],
+"b3ac13385bcee113c2efe961c9425965": [
+"TMPro.TMP_TextInfo",
+"com.unity.textmeshpro"
+],
+"7a872b78fc36d1d4fc2d0b438e4af19e": [
+"TMPro.TMP_DefaultControls",
+"com.unity.textmeshpro"
+],
+"17f123e88157e1697989e20c2b47f033": [
+"TMPro.TMP_InputValidator",
+"com.unity.textmeshpro"
+],
+"dfb118be96e34ebd31373e9193059731": [
+"TMPro.TMP_InputField",
+"com.unity.textmeshpro"
+],
+"3c378a0adc6647c0b84d6a5b0f7cda26": [
+"TMPro.MaterialReferenceManager",
+"com.unity.textmeshpro"
+],
+"048e953bf29dbb0a6c753520afca19de": [
+"TMPro.TMP_SpriteAnimator",
+"com.unity.textmeshpro"
+],
+"2823324e9acb048a029da0e1284d37f2": [
+"TMPro.TMP_UpdateManager",
+"com.unity.textmeshpro"
+],
+"cb76c5d17406ca687af5b03544da78f5": [
+"TMPro.TMP_SelectionCaret",
+"com.unity.textmeshpro"
+],
+"2f56315d7dcebc4c4a63fc2745da7807": [
+"TMPro.TMP_SpriteAsset",
+"com.unity.textmeshpro"
+],
+"a4f442611f923702b7da8725cb6fa576": [
+"TMPro.TMP_Character",
+"com.unity.textmeshpro"
+],
+"b3c99da3166f7ebde625a0d5838e8195": [
+"TMPro.TMP_Settings",
+"com.unity.textmeshpro"
+],
+"230acc8aeaceb5ebac5b9065907f02aa": [
+"TMPro.TMP_Style",
+"com.unity.textmeshpro"
+],
+"334b3af4b97d3ad6a80278f82bcc6489": [
+"TMPro.TextMeshPro",
+"com.unity.textmeshpro"
+],
+"0a2792842caef66f8a2d93f7ffc6202a": [
+"TMPro.FastAction",
+"com.unity.textmeshpro"
+],
+"b90b3bc10698308e1dc7806d1e151c45": [
+"TMPro.TMP_Dropdown",
+"com.unity.textmeshpro"
+],
+"c7465eddd3834110636e7250b4688c40": [
+"UnityEngine.Timeline.RuntimeElement",
+"com.unity.timeline"
+],
+"fb1b962fafb11e2c40a3987b07fcb4fc": [
+"UnityEngine.Timeline.AnimationOutputWeightProcessor",
+"com.unity.timeline"
+],
+"229efcb883b06f1b3db63d748a4a6b0e": [
+"UnityEngine.Timeline.SignalEmitter",
+"com.unity.timeline"
+],
+"9f5dbd8ad89074651fe45fb9cbee71f7": [
+"UnityEngine.Timeline.TimeUtility",
+"com.unity.timeline"
+],
+"2df6c816ed432104a97004ece2b3c001": [
+"UnityEngine.Timeline.TimeControlPlayable",
+"com.unity.timeline"
+],
+"e2979cd3a22f7887e43dec0ea8d53253": [
+"UnityEngine.Timeline.ScheduleRuntimeClip",
+"com.unity.timeline"
+],
+"89b2253367f84a5ff954e7db068fca0c": [
+"UnityEngine.Timeline.NotificationUtilities",
+"com.unity.timeline"
+],
+"abaf1b454423027272f00fff2489fa8f": [
+"UnityEngine.Timeline.SignalReceiver",
+"com.unity.timeline"
+],
+"52f9bf523de92696b2b7e705f297ea85": [
+"UnityEngine.Timeline.CustomSignalEventDrawer",
+"com.unity.timeline"
+],
+"211be37e0abd98a80c1017975864ab10": [
+"UnityEngine.Timeline.TimelineClipExtensions",
+"com.unity.timeline"
+],
+"866b8b936f39d01af196a9d75516fde9": [
+"UnityEngine.Timeline.TrackAsset",
+"com.unity.timeline"
+],
+"7e36f144e664b5a85d3e2968ae381ea0": [
+"UnityEngine.Timeline.RuntimeClipBase",
+"com.unity.timeline"
+],
+"663357c471c1f90fc45d6b64fe9e0988": [
+"UnityEngine.Timeline.AudioPlayableAsset",
+"com.unity.timeline"
+],
+"3cafba16e61d2db9ab210b3f8beb1a99": [
+"UnityEngine.Timeline.TimelineUndo",
+"com.unity.timeline"
+],
+"c31c7cbc024ee92b63890de66c0c98fc": [
+"UnityEngine.Timeline.AnimationPlayableAsset",
+"com.unity.timeline"
+],
+"ddc288ee56768d9bdacabe3501a74d1d": [
+"UnityEngine.Timeline.TimelineAsset",
+"com.unity.timeline"
+],
+"b4a84b2f587086e5d22f21a3956b66d2": [
+"UnityEngine.Timeline.TimelineCreateUtilities",
+"com.unity.timeline"
+],
+"98ecf53807b8d8845579dd5f86e4a02b": [
+"UnityEngine.Timeline.ActivationMixerPlayable",
+"com.unity.timeline"
+],
+"f26b2faf552aeeb9d158eb606df1517f": [
+"UnityEngine.Timeline.ParticleControlPlayable",
+"com.unity.timeline"
+],
+"1a559d152f7e6e7d4d098bd8bbda4ceb": [
+"UnityEngine.Timeline.HashUtility",
+"com.unity.timeline"
+],
+"b7a582fc02b78c713528fd30755d7f21": [
+"UnityEngine.Timeline.TrackColorAttribute",
+"com.unity.timeline"
+],
+"5e7720d13be75b5e5aecb8674daeb202": [
+"UnityEngine.Timeline.AnimationPreviewUpdateCallback",
+"com.unity.timeline"
+],
+"0b0fd18cc1d824272c4b9813bd5bc102": [
+"UnityEngine.Timeline.ActivationTrack",
+"com.unity.timeline"
+],
+"cafd38731dfe1e7dd8c4aa895838ffd3": [
+"UnityEngine.Timeline.AudioMixerProperties",
+"com.unity.timeline"
+],
+"f15a9a5384d8a8ac28c3d68de06160f1": [
+"UnityEngine.Timeline.ControlTrack",
+"com.unity.timeline"
+],
+"d71a81dbfcff990fbab368dc06b9fd27": [
+"UnityEngine.Timeline.SignalTrack",
+"com.unity.timeline"
+],
+"fb196a4d1a905a630372954ac4f8f652": [
+"UnityEngine.Timeline.AudioTrack",
+"com.unity.timeline"
+],
+"ce951a80af5d2b0a03ab768e6232a6cf": [
+"UnityEngine.Timeline.WeightUtility",
+"com.unity.timeline"
+],
+"b85b91c4c48566e3a76a2954f68588a9": [
+"UnityEngine.Timeline.ActivationPlayableAsset",
+"com.unity.timeline"
+],
+"b2de488eda634846fa3f9627820277b2": [
+"UnityEngine.Timeline.Marker",
+"com.unity.timeline"
+],
+"261f652519976def061ba0cf10a8cddd": [
+"UnityEngine.Timeline.TimelinePlayable",
+"com.unity.timeline"
+],
+"cfaf1e6b01edb790e5cac99c7a8437c0": [
+"UnityEngine.Timeline.DirectorControlPlayable",
+"com.unity.timeline"
+],
+"04eb1f3978a0f5f76168325f9e9fc149": [
+"UnityEngine.Timeline.TimeNotificationBehaviour",
+"com.unity.timeline"
+],
+"dc1e74d753c9e95bc5445a7b586c3e23": [
+"UnityEngine.Timeline.PlayableTrack",
+"com.unity.timeline"
+],
+"56c1d367759f46f0f4113dd6c454880b": [
+"UnityEngine.Timeline.GroupTrack",
+"com.unity.timeline"
+],
+"99b14156dd61a49c3d90dbaa45ddadb3": [
+"UnityEngine.Timeline.AudioClipProperties",
+"com.unity.timeline"
+],
+"b9267389b9629ff4265fbf80111ec5b6": [
+"UnityEngine.Timeline.Extrapolation",
+"com.unity.timeline"
+],
+"973f47d1b899838594234eb51f1ea407": [
+"UnityEngine.Timeline.RuntimeClip",
+"com.unity.timeline"
+],
+"872c8afcab9942aa205e6e8b92b097b6": [
+"UnityEngine.Timeline.MarkerTrack",
+"com.unity.timeline"
+],
+"17b8129fa58f3e831ca831fe9135781b": [
+"UnityEngine.Timeline.PrefabControlPlayable",
+"com.unity.timeline"
+],
+"03c5d17c35a44bbdf369985ee37d40c0": [
+"UnityEngine.Timeline.AnimationTrack",
+"com.unity.timeline"
+],
+"b56fe5e80ee6a1f15ad86b93e20259ee": [
+"UnityEngine.Timeline.InfiniteRuntimeClip",
+"com.unity.timeline"
+],
+"8ebf0209fab1ad6a6525161ed73cd77a": [
+"UnityEngine.Timeline.ControlPlayableAsset",
+"com.unity.timeline"
+],
+"a2f4a3745d747903d03340b3cddcc23d": [
+"UnityEngine.Timeline.TimelineHelpURLAttribute",
+"com.unity.timeline"
+],
+"651bcdd430cf283f6346b682f7f6ff34": [
+"UnityEngine.Timeline.ActivationControlPlayable",
+"com.unity.timeline"
+],
+"1dd4370046c526ce41d014fb0f5e9472": [
+"UnityEngine.Timeline.SignalAsset",
+"com.unity.timeline"
+],
+"5ebfd7ccb1f9dd7286691c54b9b00c1f": [
+"UnityEngine.Timeline.TimelineClip",
+"com.unity.timeline"
+],
+"f157763aacaf552e208a780193b91bf8": [
+"VisualEffectActivationClip",
+"com.unity.visualeffectgraph"
+],
+"626e0f801053fefbc125a9e09a6a22e4": [
+"VisualEffectActivationTrack",
+"com.unity.visualeffectgraph"
+],
+"f1194e9cc5dab87bfb518300ad915c79": [
+"VisualEffectActivationBehaviour",
+"com.unity.visualeffectgraph"
+],
+"293384c035720f9e150c9f0f5d661de1": [
+"VisualEffectActivationMixerBehaviour",
+"com.unity.visualeffectgraph"
+],
+"3428aca8377922355dc822862169c21c": [
+"UnityEngine.VFX.VFXRuntimeResources",
+"com.unity.visualeffectgraph"
+],
+"2567cc6ac20e60d11ffc0ac7f29f07e7": [
+"UnityEngine.VFX.SetSpawnTime",
+"com.unity.visualeffectgraph"
+],
+"b4f829d678c2c0f025bf81715ee6ef6f": [
+"UnityEngine.VFX.IncrementStripIndexOnStart",
+"com.unity.visualeffectgraph"
+],
+"29f7b701ff920a573d859a4422ad4ff0": [
+"UnityEngine.VFX.LoopAndDelay",
+"com.unity.visualeffectgraph"
+],
+"e9f51c84069685e9d58c3be7beb1038b": [
+"UnityEngine.VFX.SpawnOverDistance",
+"com.unity.visualeffectgraph"
+],
+"a6106f24ce2d48e5bbfedd86ae87a6a1": [
+"UnityEngine.VFX.Utility.VFXOutputEventAbstractHandler",
+"com.unity.visualeffectgraph"
+],
+"d963032ca3c732ebaf76bfba17f96a1a": [
+"UnityEngine.VFX.Utility.VFXInputMouseBinder",
+"com.unity.visualeffectgraph"
+],
+"8c16aeace3667059e057d0108b7eb473": [
+"UnityEngine.VFX.Utility.VFXMouseEventBinder",
+"com.unity.visualeffectgraph"
+],
+"fc37238657b68c584bf546f29760d0c7": [
+"UnityEngine.VFX.Utility.VFXEventBinderBase",
+"com.unity.visualeffectgraph"
+],
+"2552da785d59ddc40c9b135379faeabf": [
+"UnityEngine.VFX.Utility.VFXPropertyBindingAttribute",
+"com.unity.visualeffectgraph"
+],
+"53bf5651a02958c779c20f4b0baadac6": [
+"UnityEngine.VFX.Utility.VFXPropertyBinder",
+"com.unity.visualeffectgraph"
+],
+"e212fa5bd59d71f924619b56e68ac89b": [
+"UnityEngine.VFX.Utility.VFXVisibilityEventBinder",
+"com.unity.visualeffectgraph"
+],
+"0b731e95c37c72bcc4365e25928a0524": [
+"UnityEngine.VFX.Utility.VFXInputButtonBinder",
+"com.unity.visualeffectgraph"
+],
+"084345f9548003680031fbc0ed57d6f3": [
+"UnityEngine.VFX.Utility.VFXRaycastBinder",
+"com.unity.visualeffectgraph"
+],
+"4e296dec0765dfc2af645c46121b30ea": [
+"UnityEngine.VFX.Utility.VFXLightBinder",
+"com.unity.visualeffectgraph"
+],
+"c35a759bc0821a2d6dc047d98e29ef50": [
+"UnityEngine.VFX.Utility.VFXSphereBinder",
+"com.unity.visualeffectgraph"
+],
+"6dd55cb107cc1dd3949fb1e0a604cab9": [
+"UnityEngine.VFX.Utility.VFXInputAxisBinder",
+"com.unity.visualeffectgraph"
+],
+"50038f91e0e46f127b76e7e134cecc90": [
+"UnityEngine.VFX.Utility.VFXBinderAttribute",
+"com.unity.visualeffectgraph"
+],
+"e3e4af1ba8397810b5d76677aaee16a9": [
+"UnityEngine.VFX.Utility.VFXHierarchyAttributeMapBinder",
+"com.unity.visualeffectgraph"
+],
+"d1643710d226471d440dda478e72d6c6": [
+"UnityEngine.VFX.Utility.VFXPositionBinder",
+"com.unity.visualeffectgraph"
+],
+"e571d8e0dcc84064e189408119919c78": [
+"UnityEngine.VFX.Utility.VFXTransformBinder",
+"com.unity.visualeffectgraph"
+],
+"7b61b6306975ab79267944bc3af4515e": [
+"UnityEngine.VFX.Utility.VFXPlaneBinder",
+"com.unity.visualeffectgraph"
+],
+"1349bd7fd63749002ad90d6b98178237": [
+"UnityEngine.VFX.Utility.VFXInputTouchBinder",
+"com.unity.visualeffectgraph"
+],
+"a4bca8f30ba4fc607f7e3b8d3e87037c": [
+"UnityEngine.VFX.Utility.ExposedProperty",
+"com.unity.visualeffectgraph"
+],
+"148254eb128fe6f09bb35aff2234b8c3": [
+"UnityEngine.VFX.Utility.VFXRigidBodyCollisionEventBinder",
+"com.unity.visualeffectgraph"
+],
+"b39fb078c0de788c0902221608727c9e": [
+"UnityEngine.VFX.Utility.VFXMultiplePositionBinder",
+"com.unity.visualeffectgraph"
+],
+"5df411d6caa9d6576f66638d51d59f57": [
+"UnityEngine.VFX.Utility.VFXUIDropdownBinder",
+"com.unity.visualeffectgraph"
+],
+"dfbacee5f9a4698e4eb499559cd08505": [
+"UnityEngine.VFX.Utility.VFXInputKeyBinder",
+"com.unity.visualeffectgraph"
+],
+"a5b6483756169f94840ba4e5c8c7aa9a": [
+"UnityEngine.VFX.Utility.VFXEnabledBinder",
+"com.unity.visualeffectgraph"
+],
+"4c72af9dd5f2a3a80b4e6afa828958ef": [
+"UnityEngine.VFX.Utility.VFXTerrainBinder",
+"com.unity.visualeffectgraph"
+],
+"71b41c94e3e845af82afd680e08ee65a": [
+"UnityEngine.VFX.Utility.VFXVelocityBinder",
+"com.unity.visualeffectgraph"
+],
+"80fa53c9d9fd67aff444d222a9ec30a0": [
+"UnityEngine.VFX.Utility.VFXPreviousPositionBinder",
+"com.unity.visualeffectgraph"
+],
+"c544bb10529461f1c0820237e60bdc0d": [
+"UnityEngine.VFX.Utility.VFXTriggerEventBinder",
+"com.unity.visualeffectgraph"
+],
+"d8fe452413209d492ccd533927dd5b95": [
+"UnityEngine.VFX.Utility.VFXAudioSpectrumBinder",
+"com.unity.visualeffectgraph"
+],
+"fd08034e7658a4bd7413a92926cf2b7f": [
+"UnityEngine.VFX.Utility.VFXUISliderBinder",
+"com.unity.visualeffectgraph"
+],
+"1ea0092c09c6c619212fba4a7573f3b4": [
+"UnityEngine.VFX.Utility.VFXBinderBase",
+"com.unity.visualeffectgraph"
+],
+"badc825d3ec4e085c3b7039746b38245": [
+"UnityEngine.VFX.Utility.VFXUIToggleBinder",
+"com.unity.visualeffectgraph"
+],
+"c8e998fe88b1c74d325a3d481d996945": [
+"UnityEngine.VFX.SDF.MeshToSDFBaker",
+"com.unity.visualeffectgraph"
+],
+"626c43f6c4a1bd4bb0214574a60f2daa": [
+"Unity.VisualScripting.RightShiftHandler",
+"com.unity.visualscripting"
+],
+"2ad24b3cc05ad023668a14924e93fc94": [
+"Unity.VisualScripting.OrHandler",
+"com.unity.visualscripting"
+],
+"e186e83a62c26d162263bd529a65b09e": [
+"Unity.VisualScripting.UnityOnDropMessageListener",
+"com.unity.visualscripting"
+],
+"efcb1bbd3e29f312073e8c6c4d2e787f": [
+"Unity.VisualScripting.Serialization",
+"com.unity.visualscripting"
+],
+"6e9568226c3b25aa303c8c1be2535c13": [
+"Unity.VisualScripting.IncludeInSettingsAttribute",
+"com.unity.visualscripting"
+],
+"df5443a6ef733f9709914b8304a0baad": [
+"Unity.VisualScripting.UnityOnMouseUpAsButtonMessageListener",
+"com.unity.visualscripting"
+],
+"fd8ff598be0f056f8d0cd8dabc578164": [
+"Unity.VisualScripting.AmbiguousOperatorException",
+"com.unity.visualscripting"
+],
+"4773c512a3c04070f3052046fdb3164a": [
+"Unity.VisualScripting.CoroutineRunner",
+"com.unity.visualscripting"
+],
+"8a14e97dec1a2b34760ded4b2540311e": [
+"Unity.VisualScripting.InspectorTextAreaAttribute",
+"com.unity.visualscripting"
+],
+"5b35cdeb7e9cebf6934212a8be1f0fca": [
+"Unity.VisualScripting.AndHandler",
+"com.unity.visualscripting"
+],
+"f7fd78ba1e5b8bf6af68b920c60e65c1": [
+"Unity.VisualScripting.AdditionHandler",
+"com.unity.visualscripting"
+],
+"fad1475162caa02993b0fa58788412a6": [
+"Unity.VisualScripting.ConversionUtility",
+"com.unity.visualscripting"
+],
+"5f7141d665a3a33ccc685c37a3bd6c77": [
+"Unity.VisualScripting.XColor",
+"com.unity.visualscripting"
+],
+"966dff2de5304b69778f90d35e968734": [
+"Unity.VisualScripting.GreaterThanHandler",
+"com.unity.visualscripting"
+],
+"3c419877e492660cad82d345e50fd6d2": [
+"Unity.VisualScripting.UnityOnMouseOverMessageListener",
+"com.unity.visualscripting"
+],
+"b6899588bc2cdc09c1ef5a373a2c8ca6": [
+"Unity.VisualScripting.MacroScriptableObject",
+"com.unity.visualscripting"
+],
+"67cb84d3488bfb19357a0d6b130beb94": [
+"Unity.VisualScripting.RenamedAssemblyAttribute",
+"com.unity.visualscripting"
+],
+"379de25b458329e6912520064f778df8": [
+"Unity.VisualScripting.DictionaryCloner",
+"com.unity.visualscripting"
+],
+"49ac4647d32da20c3b33123886ee44cc": [
+"Unity.VisualScripting.WarnBeforeRemovingAttribute",
+"com.unity.visualscripting"
+],
+"e42a63e690f09de111931f6770642cff": [
+"Unity.VisualScripting.DebugUtility",
+"com.unity.visualscripting"
+],
+"8162a315906c48c0235ff3d1fbc1db09": [
+"Unity.VisualScripting.InspectorDelayedAttribute",
+"com.unity.visualscripting"
+],
+"6c185a0271d3319ac4bb9f42336d39a5": [
+"Unity.VisualScripting.UnityOnJointBreakMessageListener",
+"com.unity.visualscripting"
+],
+"0c07ce385b0580590b913d275ace0310": [
+"Unity.VisualScripting.AnimatorMessageListener",
+"com.unity.visualscripting"
+],
+"dc3fef8aa7f26ab2045d3cae16906920": [
+"Unity.VisualScripting.LeftShiftHandler",
+"com.unity.visualscripting"
+],
+"d7a2908dc9d7f28b0aa26cb8005cc254": [
+"Unity.VisualScripting.VariableDeclarationsCloner",
+"com.unity.visualscripting"
+],
+"c338eddcca842bef36ded76e61f283d4": [
+"Unity.VisualScripting.UnityOnDragMessageListener",
+"com.unity.visualscripting"
+],
+"1fafcce149c5e983742e4ab33cf79e39": [
+"Unity.VisualScripting.SerializationVersionAttribute",
+"com.unity.visualscripting"
+],
+"32877804779df48872150539a89f5c31": [
+"Unity.VisualScripting.XComparable",
+"com.unity.visualscripting"
+],
+"67e689575faf3773d54796d88eea45a3": [
+"Unity.VisualScripting.UnityOnCollisionStay2DMessageListener",
+"com.unity.visualscripting"
+],
+"820742aa86b444bb06fc81442a1d3d66": [
+"Unity.VisualScripting.VariableDeclarationCollection",
+"com.unity.visualscripting"
+],
+"30a4f4df4d0ff7529e7e8ab92f13afcf": [
+"Unity.VisualScripting.RenamedNamespaceAttribute",
+"com.unity.visualscripting"
+],
+"71769b75a08ccbd58517e3f7a183db93": [
+"Unity.VisualScripting.MemberInfoComparer",
+"com.unity.visualscripting"
+],
+"052612811e6e8d449b852e110d8a2071": [
+"Unity.VisualScripting.OperatorHandler",
+"com.unity.visualscripting"
+],
+"2b3bc3b8130fc65d4e1097b3a7016e0a": [
+"Unity.VisualScripting.ReflectionInvoker",
+"com.unity.visualscripting"
+],
+"21214d140146f83f5a022f63cb3adeed": [
+"Unity.VisualScripting.DictionaryAsset",
+"com.unity.visualscripting"
+],
+"5cea2a3e349ab5674dd7161b89502a23": [
+"Unity.VisualScripting.ApplicationVariables",
+"com.unity.visualscripting"
+],
+"8eddc4e1acef47abbc7e8ddbd9b38bd3": [
+"Unity.VisualScripting.UnityOnInputFieldValueChangedMessageListener",
+"com.unity.visualscripting"
+],
+"6c3d4f180f064e5e79e40e68a2192dc3": [
+"Unity.VisualScripting.InspectorExpandTooltipAttribute",
+"com.unity.visualscripting"
+],
+"71cd6514416f71fcb86e3eea8bd04c13": [
+"Unity.VisualScripting.DisableAnnotationAttribute",
+"com.unity.visualscripting"
+],
+"9acdc8ebaebd947d918cfd9f66e72412": [
+"Unity.VisualScripting.UnityOnCancelMessageListener",
+"com.unity.visualscripting"
+],
+"aad1c77b5934c69e5ab60cec75ae9e6c": [
+"Unity.VisualScripting.MergedGraphElementCollection",
+"com.unity.visualscripting"
+],
+"0e9d159436d0ac31725296138a0693c2": [
+"Unity.VisualScripting.InspectorActionDirectionAttribute",
+"com.unity.visualscripting"
+],
+"9b36e69808b887f2a41d1f798457683e": [
+"Unity.VisualScripting.UnityOnDeselectMessageListener",
+"com.unity.visualscripting"
+],
+"59032e1e19a727d88b5ffd8a5f905963": [
+"Unity.VisualScripting.UnityOnBecameInvisibleMessageListener",
+"com.unity.visualscripting"
+],
+"351edbe3c6dab4ab601758332f401541": [
+"Unity.VisualScripting.VariablesAsset",
+"com.unity.visualscripting"
+],
+"25ecb0e9492b7e63e4f690137b2a4eb5": [
+"Unity.VisualScripting.GraphPointer",
+"com.unity.visualscripting"
+],
+"ee23203603eb90a719e3953c6406724c": [
+"Unity.VisualScripting.BinaryOperatorHandler",
+"com.unity.visualscripting"
+],
+"05dfbb97d8a8830344c8c73cae623b97": [
+"Unity.VisualScripting.GraphPointerException",
+"com.unity.visualscripting"
+],
+"1ac573528b0423307f81418aa2eb1a75": [
+"Unity.VisualScripting.LooseAssemblyNameConverter",
+"com.unity.visualscripting"
+],
+"2bf74242a14d2898b9c33ad4d172cb7e": [
+"Unity.VisualScripting.SubtractionHandler",
+"com.unity.visualscripting"
+],
+"dfcd629ea9f7d9aacccd2e4412f5f3da": [
+"Unity.VisualScripting.InspectorAdaptiveWidthAttribute",
+"com.unity.visualscripting"
+],
+"1d996ccfcc83cbcb18621feb545d058e": [
+"Unity.VisualScripting.ExclusiveOrHandler",
+"com.unity.visualscripting"
+],
+"fb77445750588108a709f3814f3a0a75": [
+"Unity.VisualScripting.UnityObjectUtility",
+"com.unity.visualscripting"
+],
+"d75e16d6cdbf06368df6c4a62006e296": [
+"Unity.VisualScripting.OperatorException",
+"com.unity.visualscripting"
+],
+"6e81aedb972871fc14807701d8c4fc88": [
+"Unity.VisualScripting.ProfiledSegment",
+"com.unity.visualscripting"
+],
+"4c88112faa9cf857331cef387ecd2d9c": [
+"Unity.VisualScripting.NullMeansSelfAttribute",
+"com.unity.visualscripting"
+],
+"e16c21cd851d100b617095fd92e346e9": [
+"Unity.VisualScripting.InspectorVariableNameAttribute",
+"com.unity.visualscripting"
+],
+"174b5efd42490171c996dabb761e4f6a": [
+"Unity.VisualScripting.ProfiledSegmentCollection",
+"com.unity.visualscripting"
+],
+"719d5104b98e02fa20582ceb37e298ea": [
+"Unity.VisualScripting.GraphGroup",
+"com.unity.visualscripting"
+],
+"f59a8350f9be0bfded3637efba7eb775": [
+"Unity.VisualScripting.EditorBindingUtility",
+"com.unity.visualscripting"
+],
+"b2586969b19b392c1ac1ed0f5925c9d5": [
+"Unity.VisualScripting.SerializeAsAttribute",
+"com.unity.visualscripting"
+],
+"b8d03c1ee9dbe61be26d1f7f4429d068": [
+"Unity.VisualScripting.SceneVariables",
+"com.unity.visualscripting"
+],
+"18acbee645fd226f919916b8684ae3cc": [
+"Unity.VisualScripting.UnityOnPointerExitMessageListener",
+"com.unity.visualscripting"
+],
+"d71dc96c28ca5160c1c4923f49cc6c71": [
+"Unity.VisualScripting.ComponentHolderProtocol",
+"com.unity.visualscripting"
+],
+"4d0aea2addb8ce8f6fc094b5eaba28ba": [
+"Unity.VisualScripting.InvokerBase",
+"com.unity.visualscripting"
+],
+"45156acc29096d5a9e63bd819be73d3c": [
+"Unity.VisualScripting.ReflectionPropertyAccessor",
+"com.unity.visualscripting"
+],
+"a823672dd3d9e31be23be0e1352a68ae": [
+"Unity.VisualScripting.RenamedFromAttribute",
+"com.unity.visualscripting"
+],
+"cb84d99de6cda2b19c4b06ce1675e5d1": [
+"Unity.VisualScripting.GraphStack",
+"com.unity.visualscripting"
+],
+"92b3f0ce43c9a1ece31dd25a3afb003a": [
+"Unity.VisualScripting.ExceptionUtility",
+"com.unity.visualscripting"
+],
+"a5774bf2271a81e1218e3cdc1654add3": [
+"Unity.VisualScripting.ReflectionFieldAccessor",
+"com.unity.visualscripting"
+],
+"97f71b9961c05653b52b970b35c75568": [
+"Unity.VisualScripting.EqualityHandler",
+"com.unity.visualscripting"
+],
+"4857ed71985d08e5854350f9375aa5dd": [
+"Unity.VisualScripting.RuntimeCodebase",
+"com.unity.visualscripting"
+],
+"8601e403e7c1a9088c06e4686e8c5816": [
+"Unity.VisualScripting.SerializationOperation",
+"com.unity.visualscripting"
+],
+"141ca922e6b8b3ce659a379e6a04cb84": [
+"Unity.VisualScripting.UnityOnMoveMessageListener",
+"com.unity.visualscripting"
+],
+"5681109e39f5d9b3046868454132cdc9": [
+"Unity.VisualScripting.GraphsExceptionUtility",
+"com.unity.visualscripting"
+],
+"e7fc365303e3aa2edc009c6963b642e2": [
+"Unity.VisualScripting.UnityOnScrollbarValueChangedMessageListener",
+"com.unity.visualscripting"
+],
+"029145d6e63408608d7936589791dd52": [
+"Unity.VisualScripting.ObjectVariables",
+"com.unity.visualscripting"
+],
+"f8790b66b9ab27c5295ad07d1f6195fc": [
+"Unity.VisualScripting.GraphDebugData",
+"com.unity.visualscripting"
+],
+"38d4ee29cfe30a3f0aace7af344c0774": [
+"Unity.VisualScripting.UnityObjectOwnershipUtility",
+"com.unity.visualscripting"
+],
+"274e09901bb4433236ae08fc02d3f5e9": [
+"Unity.VisualScripting.ReferenceEqualityComparer",
+"com.unity.visualscripting"
+],
+"a9314586fd1e7fd60faecf5ecaef6910": [
+"Unity.VisualScripting.InspectorRangeAttribute",
+"com.unity.visualscripting"
+],
+"06e4f3930d0a26829ed4e6e5cf98114c": [
+"Unity.VisualScripting.LudiqScriptableObject",
+"com.unity.visualscripting"
+],
+"69334fd08e0741d9014dff7a9f6e1403": [
+"Unity.VisualScripting.UnityOnCollisionStayMessageListener",
+"com.unity.visualscripting"
+],
+"3aed13ff4e811c93feb211e0b0acdddd": [
+"Unity.VisualScripting.ValueAttribute",
+"com.unity.visualscripting"
+],
+"0b69c267be9b1e528776e89243b0818a": [
+"Unity.VisualScripting.SerializeAttribute",
+"com.unity.visualscripting"
+],
+"5a8005c062c6fa02c48d747f29319876": [
+"Unity.VisualScripting.LogicalNegationHandler",
+"com.unity.visualscripting"
+],
+"ee43743939a6953f04386d93d85caae3": [
+"Unity.VisualScripting.TypeIconAttribute",
+"com.unity.visualscripting"
+],
+"f25b381131b34c3f3481fbd5d18acbbd": [
+"Unity.VisualScripting.SavedVariables",
+"com.unity.visualscripting"
+],
+"eec1dfdb6e4b4fa522f8c16f6293ea77": [
+"Unity.VisualScripting.ExpectedTypeAttribute",
+"com.unity.visualscripting"
+],
+"6ad4fe5803b70b595d85d45ce22b43ba": [
+"Unity.VisualScripting.PlatformUtility",
+"com.unity.visualscripting"
+],
+"4d346cdf91bad26a49b52d964b8c9e29": [
+"Unity.VisualScripting.InspectorLabelAttribute",
+"com.unity.visualscripting"
+],
+"1e89a9bf480bc7a822fae82c1133e51e": [
+"Unity.VisualScripting.MessageListener",
+"com.unity.visualscripting"
+],
+"63e7331904d4c130026d09feaeb80225": [
+"Unity.VisualScripting.XString",
+"com.unity.visualscripting"
+],
+"0bea81a847c472d5be043bdfa2ab198a": [
+"Unity.VisualScripting.UnaryOperatorHandler",
+"com.unity.visualscripting"
+],
+"80c3540f993f87a453b63e0af7aac58f": [
+"Unity.VisualScripting.InequalityHandler",
+"com.unity.visualscripting"
+],
+"8460da0d2a0c9ab481cdb752e91651e2": [
+"Unity.VisualScripting.InspectorToggleLeftAttribute",
+"com.unity.visualscripting"
+],
+"db53f916e369b1e5ebc01104e7c056ff": [
+"Unity.VisualScripting.UnityOnMouseExitMessageListener",
+"com.unity.visualscripting"
+],
+"d5f0a9b3a37e7dea6c8943e3279b3c54": [
+"Unity.VisualScripting.TypeFilter",
+"com.unity.visualscripting"
+],
+"7a26b20eb196b929bd180292a669564e": [
+"Unity.VisualScripting.Variables",
+"com.unity.visualscripting"
+],
+"1a764ecd516532e506aa936ee0583990": [
+"Unity.VisualScripting.GlobalMessageListener",
+"com.unity.visualscripting"
+],
+"c3e6a6a0cf511ed1d3ccb27813be93d5": [
+"Unity.VisualScripting.LudiqBehaviour",
+"com.unity.visualscripting"
+],
+"02339bbdea6d11c8cafceacdc032e936": [
+"Unity.VisualScripting.EnumerableCloner",
+"com.unity.visualscripting"
+],
+"1678667425af5ee024411d30d37993e7": [
+"Unity.VisualScripting.UnityOnPointerUpMessageListener",
+"com.unity.visualscripting"
+],
+"ceffbe83fa32c0c125f4c66af0431670": [
+"Unity.VisualScripting.InvalidImplementationException",
+"com.unity.visualscripting"
+],
+"e2698717643cfe93c37799d9e099cb01": [
+"Unity.VisualScripting.UnityMessageListener",
+"com.unity.visualscripting"
+],
+"c2bf9fc86743275b5eab57d9c0a10271": [
+"Unity.VisualScripting.IncrementHandler",
+"com.unity.visualscripting"
+],
+"79693943a827b0190205abd4b99557a7": [
+"Unity.VisualScripting.MemberFilter",
+"com.unity.visualscripting"
+],
+"a588204273bb89c7cf970376eb74b1e0": [
+"Unity.VisualScripting.HashUtility",
+"com.unity.visualscripting"
+],
+"0a8076af3caaa33bf6f84637df30d802": [
+"Unity.VisualScripting.UnityOnTriggerEnterMessageListener",
+"com.unity.visualscripting"
+],
+"d52894de57c799b7c02c401ad438e0db": [
+"Unity.VisualScripting.UnityOnToggleValueChangedMessageListener",
+"com.unity.visualscripting"
+],
+"362b4bfa0197e1fcd83961f323d85025": [
+"Unity.VisualScripting.TypeName",
+"com.unity.visualscripting"
+],
+"b614bfe93aa0e70be6d9e89cb9b94e6b": [
+"Unity.VisualScripting.EventHooks",
+"com.unity.visualscripting"
+],
+"9599718374f48410e4286743817df170": [
+"Unity.VisualScripting.CSharpNameUtility",
+"com.unity.visualscripting"
+],
+"37d9c8bea00c203e7e3cae2a9f9a7fab": [
+"Unity.VisualScripting.SingletonAttribute",
+"com.unity.visualscripting"
+],
+"10c83b65715594dace6c2462dbf225ae": [
+"Unity.VisualScripting.AotDictionary",
+"com.unity.visualscripting"
+],
+"9fce2dc7eeb1d50eac880082e26059cd": [
+"Unity.VisualScripting.UnityOnBecameVisibleMessageListener",
+"com.unity.visualscripting"
+],
+"335031562c3356942b085f4d44a896ca": [
+"Unity.VisualScripting.DecrementHandler",
+"com.unity.visualscripting"
+],
+"d61514bed91eb66c58f4df3d89f60be0": [
+"Unity.VisualScripting.AnimationCurveCloner",
+"com.unity.visualscripting"
+],
+"1dd60dd2c5c2c52d1a7904e45a7dcd54": [
+"Unity.VisualScripting.VariableDeclaration",
+"com.unity.visualscripting"
+],
+"77cc8413fdd45094600b0fc4f5b6e1c1": [
+"Unity.VisualScripting.AotList",
+"com.unity.visualscripting"
+],
+"5e728f573e31877ec1ae6401f65ffdf2": [
+"Unity.VisualScripting.EnumUtility",
+"com.unity.visualscripting"
+],
+"efd29d8af9ee5b0667acc776ead4d89f": [
+"Unity.VisualScripting.UnityOnCollisionEnter2DMessageListener",
+"com.unity.visualscripting"
+],
+"3ce0beec49330add369214bd1917c54b": [
+"Unity.VisualScripting.GreaterThanOrEqualHandler",
+"com.unity.visualscripting"
+],
+"d15bfa1f8c7e15479299b568b579b5e1": [
+"Unity.VisualScripting.UnityOnBeginDragMessageListener",
+"com.unity.visualscripting"
+],
+"fcece9bdbf7f253ae608ef0b823e3211": [
+"Unity.VisualScripting.Namespace",
+"com.unity.visualscripting"
+],
+"91364bedebd0f5cfd7d3461955a5ea35": [
+"Unity.VisualScripting.ReferenceCollector",
+"com.unity.visualscripting"
+],
+"8d5013ff305fa7d0f7e741121e3f05c9": [
+"Unity.VisualScripting.UnityOnMouseEnterMessageListener",
+"com.unity.visualscripting"
+],
+"87de0e437dbbbcf35faa402273be2dfa": [
+"Unity.VisualScripting.InvalidConversionException",
+"com.unity.visualscripting"
+],
+"031953095367be8ecbfdc1f3203008a6": [
+"Unity.VisualScripting.UnityOnScrollMessageListener",
+"com.unity.visualscripting"
+],
+"9bd2d94561ea099f1e5ad8685849a0c5": [
+"Unity.VisualScripting.EditorTimeBinding",
+"com.unity.visualscripting"
+],
+"55c2a3648281bccfac2254c984ded3f4": [
+"Unity.VisualScripting.DoNotSerializeAttribute",
+"com.unity.visualscripting"
+],
+"8754f66014cd4bd4f34a598ae11cbd1a": [
+"Unity.VisualScripting.TypeSetAttribute",
+"com.unity.visualscripting"
+],
+"435bbf19325360018b96044f8f7403af": [
+"Unity.VisualScripting.UnityOnScrollRectValueChangedMessageListener",
+"com.unity.visualscripting"
+],
+"29248d498773a3540c09779adf6bb89d": [
+"Unity.VisualScripting.Member",
+"com.unity.visualscripting"
+],
+"356bf571944f5789c18e43df81710818": [
+"Unity.VisualScripting.Cloning",
+"com.unity.visualscripting"
+],
+"f76c47d86db3781d96466122cdd257d7": [
+"Unity.VisualScripting.UnityOnJointBreak2DMessageListener",
+"com.unity.visualscripting"
+],
+"a93a6fa54b1591c138e4d2e63b740e02": [
+"Unity.VisualScripting.ListCloner",
+"com.unity.visualscripting"
+],
+"e8bce1beef4014c3fd949457db64c6f5": [
+"Unity.VisualScripting.RayConverter",
+"com.unity.visualscripting"
+],
+"03b6da8bb27f9252ac25da3859676894": [
+"Unity.VisualScripting.AllowsNullAttribute",
+"com.unity.visualscripting"
+],
+"811cc132c245cdddea922ba55e595152": [
+"Unity.VisualScripting.UnityOnCollisionExit2DMessageListener",
+"com.unity.visualscripting"
+],
+"75158b3d9f98b89c27babbe640745fe1": [
+"Unity.VisualScripting.UnityOnControllerColliderHitMessageListener",
+"com.unity.visualscripting"
+],
+"16b8202bc306b61b733291688abbf6e8": [
+"Unity.VisualScripting.AotIncompatibleAttribute",
+"com.unity.visualscripting"
+],
+"4f4bd4948ecd69a014073ec23d323e9d": [
+"Unity.VisualScripting.InspectableIfAttribute",
+"com.unity.visualscripting"
+],
+"470f3d49b779df1d1d10b9bb4b996f1b": [
+"Unity.VisualScripting.UnityOnEndDragMessageListener",
+"com.unity.visualscripting"
+],
+"37d9fedcbc0203cceddd26bfe4293819": [
+"Unity.VisualScripting.CloningContext",
+"com.unity.visualscripting"
+],
+"250582151fe3b628e1578b6fc6a388e1": [
+"Unity.VisualScripting.ExceptionMessages",
+"com.unity.visualscripting"
+],
+"fd2578aacbba08ede52d1d60ac62e45e": [
+"Unity.VisualScripting.UnityObjectConverter",
+"com.unity.visualscripting"
+],
+"b5f1b5b961249a534767ea5eacfa36f8": [
+"Unity.VisualScripting.VariableDeclarations",
+"com.unity.visualscripting"
+],
+"90e5b8fa0c8baeb015a206245d4206ea": [
+"Unity.VisualScripting.UnityOnSelectMessageListener",
+"com.unity.visualscripting"
+],
+"13d11bd8f93bf79016468271fdeceaab": [
+"Unity.VisualScripting.RequiresUnityAPIAttribute",
+"com.unity.visualscripting"
+],
+"1d099c143729dca9a890034e4e18b445": [
+"Unity.VisualScripting.UnityOnSliderValueChangedMessageListener",
+"com.unity.visualscripting"
+],
+"0aaa57d2cee92292a5ed3649d296d447": [
+"Unity.VisualScripting.PlusHandler",
+"com.unity.visualscripting"
+],
+"e314e7a831d4e3d3d7aa418fa30b6cf1": [
+"Unity.VisualScripting.UnityOnParticleCollisionMessageListener",
+"com.unity.visualscripting"
+],
+"7fb409b0e5c821a1599daafa7b82e0dd": [
+"Unity.VisualScripting.RuntimeVSUsageUtility",
+"com.unity.visualscripting"
+],
+"2de36cf9e7d1f770b4d7f05a72afc3a8": [
+"Unity.VisualScripting.InvalidConnectionException",
+"com.unity.visualscripting"
+],
+"59f1f5fb2c4c13935ec36333761a9bc8": [
+"Unity.VisualScripting.UnityOnCollisionExitMessageListener",
+"com.unity.visualscripting"
+],
+"55dce0439dcde02be22c7d1a3a231c9d": [
+"Unity.VisualScripting.UnityOnMouseDragMessageListener",
+"com.unity.visualscripting"
+],
+"19419652d3df93b04297d2e5715b5619": [
+"Unity.VisualScripting.FieldsCloner",
+"com.unity.visualscripting"
+],
+"58f2bab543810f96616d040d3f5ab016": [
+"Unity.VisualScripting.OperatorUtility",
+"com.unity.visualscripting"
+],
+"46d7dfa3d25bfc49a60a04dad6952583": [
+"Unity.VisualScripting.InspectViaImplementationsAttribute",
+"com.unity.visualscripting"
+],
+"6501c48758b86015f1e716bbc91d06f0": [
+"Unity.VisualScripting.Ensure",
+"com.unity.visualscripting"
+],
+"8a3c8fc9dad211cec5f0cba4498f7664": [
+"Unity.VisualScripting.GenericClosingException",
+"com.unity.visualscripting"
+],
+"8ab7d020baa03242be372a0ecffe6053": [
+"Unity.VisualScripting.EventBus",
+"com.unity.visualscripting"
+],
+"9770694f1ab04885859204b7c8e6f5c2": [
+"Unity.VisualScripting.ProfilingUtility",
+"com.unity.visualscripting"
+],
+"f56724f50670a25868560b2ef5bb0e91": [
+"Unity.VisualScripting.FakeSerializationCloner",
+"com.unity.visualscripting"
+],
+"f435b4da71314f3ab09275b79447ca28": [
+"Unity.VisualScripting.GraphInstances",
+"com.unity.visualscripting"
+],
+"cd3134c886ad6a9bb032856c49a17e24": [
+"Unity.VisualScripting.UnityOnCollisionEnterMessageListener",
+"com.unity.visualscripting"
+],
+"ecbfcf8402d9697068f304872b9c1a1a": [
+"Unity.VisualScripting.InspectableAttribute",
+"com.unity.visualscripting"
+],
+"7eb9211591c3f8b5ce5235f2eb8911d8": [
+"Unity.VisualScripting.Graph",
+"com.unity.visualscripting"
+],
+"0e14fb96af6c2b12480ff41849cf536a": [
+"Unity.VisualScripting.UnityOnPointerEnterMessageListener",
+"com.unity.visualscripting"
+],
+"f2f805a1d14caf3ee059d1c58192e5c8": [
+"Unity.VisualScripting.MemberUtility",
+"com.unity.visualscripting"
+],
+"1b4e41aca9f4a20993c75868d7ffe9e2": [
+"Unity.VisualScripting.UnityOnDropdownValueChangedMessageListener",
+"com.unity.visualscripting"
+],
+"bd249b4b49662368c518d7b7e6d1a3c9": [
+"Unity.VisualScripting.InspectorWideAttribute",
+"com.unity.visualscripting"
+],
+"a678ba0ebfc190778e97fa57b72e3647": [
+"Unity.VisualScripting.TypeIconPriorityAttribute",
+"com.unity.visualscripting"
+],
+"921a8bcd64d5c6309280e9ae8c8aafbd": [
+"Unity.VisualScripting.NamespaceConverter",
+"com.unity.visualscripting"
+],
+"51d7bb4978856d8222e27de70353b850": [
+"Unity.VisualScripting.TypeUtility",
+"com.unity.visualscripting"
+],
+"fd2531a1aacafdcda9b637f5d770d751": [
+"Unity.VisualScripting.GraphReference",
+"com.unity.visualscripting"
+],
+"6c52765f05376c9fe157481a58cf4ebe": [
+"Unity.VisualScripting.NumericNegationHandler",
+"com.unity.visualscripting"
+],
+"5a5d17318bfff4728b3ae6593bf336ef": [
+"Unity.VisualScripting.WarnBeforeEditingAttribute",
+"com.unity.visualscripting"
+],
+"af2c6827aeaa4446cae4def2126b6be5": [
+"Unity.VisualScripting.VariablesSaver",
+"com.unity.visualscripting"
+],
+"3b7d759780a89f8539181c96bb1066b2": [
+"Unity.VisualScripting.UnityOnMouseDownMessageListener",
+"com.unity.visualscripting"
+],
+"8f26d987b7eee9ce06f44168f55efe74": [
+"Unity.VisualScripting.LessThanOrEqualHandler",
+"com.unity.visualscripting"
+],
+"d8cbc0da697ac581b03790a629d78046": [
+"Unity.VisualScripting.VariableKindAttribute",
+"com.unity.visualscripting"
+],
+"4f42249d062c5d1626aaedf5d454b041": [
+"Unity.VisualScripting.UnityOnMouseUpMessageListener",
+"com.unity.visualscripting"
+],
+"0c7967a4a8791960e22f30aaba110da5": [
+"Unity.VisualScripting.PredictableAttribute",
+"com.unity.visualscripting"
+],
+"9ae5b91a49ef1e962cb2ab766bd58bdf": [
+"Unity.VisualScripting.LessThanHandler",
+"com.unity.visualscripting"
+],
+"38a037074af99ea0a82d0b30cc46cba1": [
+"Unity.VisualScripting.StaticActionInvokerBase",
+"com.unity.visualscripting"
+],
+"ee79d7cd99febe6e96c3443d884de6f8": [
+"Unity.VisualScripting.UnityThread",
+"com.unity.visualscripting"
+],
+"f62bc3525342d381294d9fca7b540b1b": [
+"Unity.VisualScripting.StringUtility",
+"com.unity.visualscripting"
+],
+"3dd051db033ee54a4072237bb2a437ce": [
+"Unity.VisualScripting.EventHookComparer",
+"com.unity.visualscripting"
+],
+"9e0a21f3d1455eb5c5e6b262e39e6e8e": [
+"Unity.VisualScripting.Recursion",
+"com.unity.visualscripting"
+],
+"e03f781ecdcac7fa1ceb8cbfb64d09b5": [
+"Unity.VisualScripting.ModuloHandler",
+"com.unity.visualscripting"
+],
+"e1ffc67ecc6a70db8a53cf92333f738f": [
+"Unity.VisualScripting.UnityOnInputFieldEndEditMessageListener",
+"com.unity.visualscripting"
+],
+"3ae8a1ba7d0bdfaf5b98e6eaf1d4a3f8": [
+"Unity.VisualScripting.EnsureThat",
+"com.unity.visualscripting"
+],
+"d37e8f1d13d2c80f521bd67a3dd34798": [
+"Unity.VisualScripting.StaticInvokerBase",
+"com.unity.visualscripting"
+],
+"8d4e098f459432febfc06b6322367588": [
+"Unity.VisualScripting.UnityOnSubmitMessageListener",
+"com.unity.visualscripting"
+],
+"c15f513a29626d8fc25cdb45efba6dc0": [
+"Unity.VisualScripting.ReflectedCloner",
+"com.unity.visualscripting"
+],
+"0588d701a487bde26d48186f3413a233": [
+"Unity.VisualScripting.InvalidOperatorException",
+"com.unity.visualscripting"
+],
+"a1c3b49a1e51bed1ce45f30c797e0b2e": [
+"Unity.VisualScripting.Ray2DConverter",
+"com.unity.visualscripting"
+],
+"f450fa118bdeaf843f723323150c7d5f": [
+"Unity.VisualScripting.UnityOnPointerClickMessageListener",
+"com.unity.visualscripting"
+],
+"4340069f28cf5cec3793e288c3886595": [
+"Unity.VisualScripting.UnityOnPointerDownMessageListener",
+"com.unity.visualscripting"
+],
+"7d209291cb539e1061ea5e80a240f26b": [
+"Unity.VisualScripting.MultiplicationHandler",
+"com.unity.visualscripting"
+],
+"a893cea297e6941943e4053c3a409da9": [
+"Unity.VisualScripting.SerializedPropertyProviderAttribute",
+"com.unity.visualscripting"
+],
+"9ac7b8a8dfca09e96c9d3c0d34332d7c": [
+"Unity.VisualScripting.LinqUtility",
+"com.unity.visualscripting"
+],
+"18b5f45d731381daa21a0a1d9f1107a8": [
+"Unity.VisualScripting.DivisionHandler",
+"com.unity.visualscripting"
+],
+"7aecc42969383dab15d229ab7d2ad748": [
+"Unity.VisualScripting.AttributeUtility",
+"com.unity.visualscripting"
+],
+"8d11a698489250985adec4dd67475084": [
+"Unity.VisualScripting.UnityOnButtonClickMessageListener",
+"com.unity.visualscripting"
+],
+"d8f398c6224f87d071a005fdfe78fd39": [
+"Unity.VisualScripting.OptimizedReflection",
+"com.unity.visualscripting"
+],
+"bf2c719fab65e1713fa0f4e2d65fe247": [
+"Unity.VisualScripting.ArrayCloner",
+"com.unity.visualscripting"
+],
+"670bacf53bead03ff8ac1aef4fcd9c54": [
+"Unity.VisualScripting.AssemblyQualifiedNameParser.ParsedAssemblyQualifiedName",
+"com.unity.visualscripting"
+],
+"6019b66c6f17846ae7743595c44a1cea": [
+"Unity.VisualScripting.FullSerializer.LayerMask_DirectConverter",
+"com.unity.visualscripting"
+],
+"04e72ec9a257677edc49371856414d97": [
+"Unity.VisualScripting.FullSerializer.fsWeakReferenceConverter",
+"com.unity.visualscripting"
+],
+"20f61c406fdf8dff60c7b9a520575970": [
+"Unity.VisualScripting.FullSerializer.fsObjectProcessor",
+"com.unity.visualscripting"
+],
+"9862e4ca2704c252abdc9ed384c49310": [
+"Unity.VisualScripting.FullSerializer.fsArrayConverter",
+"com.unity.visualscripting"
+],
+"19a09874dd0f1758b70dca9a031ef8ed": [
+"Unity.VisualScripting.FullSerializer.fsEnumConverter",
+"com.unity.visualscripting"
+],
+"acacbe92d10b3bb1c0028db19a581957": [
+"Unity.VisualScripting.FullSerializer.fsPrimitiveConverter",
+"com.unity.visualscripting"
+],
+"d4a83f74982ce13047d6890ca39407a9": [
+"Unity.VisualScripting.FullSerializer.fsDictionaryConverter",
+"com.unity.visualscripting"
+],
+"41b9b3aafd5fa20cc618b713cdf81759": [
+"Unity.VisualScripting.FullSerializer.fsDateConverter",
+"com.unity.visualscripting"
+],
+"f53c4e4fd7bff0ce5f06f76e7c5cc182": [
+"Unity.VisualScripting.FullSerializer.fsMetaType",
+"com.unity.visualscripting"
+],
+"6d4e119bc711cbd028e9bb296caf4004": [
+"Unity.VisualScripting.FullSerializer.Bounds_DirectConverter",
+"com.unity.visualscripting"
+],
+"4034cb3325493a2e98cc2ba4e92fd170": [
+"Unity.VisualScripting.FullSerializer.fsAotCompilationManager",
+"com.unity.visualscripting"
+],
+"4ecd3ec6293c67a8d787e24915867c05": [
+"Unity.VisualScripting.FullSerializer.fsTypeConverter",
+"com.unity.visualscripting"
+],
+"1e1415ec3e1adf55afa0ff01d745d6d6": [
+"Unity.VisualScripting.FullSerializer.fsSerializer",
+"com.unity.visualscripting"
+],
+"3e86ce6ccc75baf1d34c5bce7f561b3a": [
+"Unity.VisualScripting.FullSerializer.fsContext",
+"com.unity.visualscripting"
+],
+"e78caa80b86fd8c235590c1ae8bac2e0": [
+"Unity.VisualScripting.FullSerializer.fsJsonPrinter",
+"com.unity.visualscripting"
+],
+"730848c0e8f7d20c1b6cf667ddebe310": [
+"Unity.VisualScripting.FullSerializer.fsTypeCache",
+"com.unity.visualscripting"
+],
+"4e2f86400c1f1324c7e38340758090ed": [
+"Unity.VisualScripting.FullSerializer.fsIEnumerableConverter",
+"com.unity.visualscripting"
+],
+"9abd6747ca2f2b0f5bf42ceb07e87edb": [
+"Unity.VisualScripting.FullSerializer.InputAction_DirectConverter",
+"com.unity.visualscripting"
+],
+"adc84b166996e349d6305d980329dccf": [
+"Unity.VisualScripting.FullSerializer.Gradient_DirectConverter",
+"com.unity.visualscripting"
+],
+"8d4de6a14fed0aa1c979d87630acf109": [
+"Unity.VisualScripting.FullSerializer.fsData",
+"com.unity.visualscripting"
+],
+"f45cbad1752079785ea8ec82608de55f": [
+"Unity.VisualScripting.FullSerializer.fsKeyValuePairConverter",
+"com.unity.visualscripting"
+],
+"bbe26578b7f1551285d6c9ab2925e551": [
+"Unity.VisualScripting.FullSerializer.fsConverter",
+"com.unity.visualscripting"
+],
+"ab5cf01a7c71b23dbf8232967236e306": [
+"Unity.VisualScripting.FullSerializer.fsBaseConverter",
+"com.unity.visualscripting"
+],
+"5463f89fdc803c3712d50dc3aa1d07a2": [
+"Unity.VisualScripting.FullSerializer.fsMetaProperty",
+"com.unity.visualscripting"
+],
+"b7d451b2fe458eaa65a1dba0e6138d8f": [
+"Unity.VisualScripting.FullSerializer.fsGuidConverter",
+"com.unity.visualscripting"
+],
+"1651f77ff7563d4eb9a4bca63c5b0635": [
+"Unity.VisualScripting.FullSerializer.GUIStyleState_DirectConverter",
+"com.unity.visualscripting"
+],
+"481406d130fe934bb42fb97318986057": [
+"Unity.VisualScripting.FullSerializer.GUIStyle_DirectConverter",
+"com.unity.visualscripting"
+],
+"773ca7f1dd56a225bd92cccac2090122": [
+"Unity.VisualScripting.FullSerializer.fsConfig",
+"com.unity.visualscripting"
+],
+"6ce88d003939e34ccfbfbbaf7937080b": [
+"Unity.VisualScripting.FullSerializer.fsJsonParser",
+"com.unity.visualscripting"
+],
+"69f0026ac70c6a1c85caa1965a807679": [
+"Unity.VisualScripting.FullSerializer.Keyframe_DirectConverter",
+"com.unity.visualscripting"
+],
+"feb2f641b7fa1551a8756b319e61e2e2": [
+"Unity.VisualScripting.FullSerializer.fsForwardConverter",
+"com.unity.visualscripting"
+],
+"54de64219317e3dc6ab77cc3ffa48042": [
+"Unity.VisualScripting.FullSerializer.AnimationCurve_DirectConverter",
+"com.unity.visualscripting"
+],
+"e3b318b5c35327c73c25ac097f0d4fdd": [
+"Unity.VisualScripting.FullSerializer.fsPropertyAttribute",
+"com.unity.visualscripting"
+],
+"33bcf4dd523e55bf9bef4f6ce5992fa7": [
+"Unity.VisualScripting.FullSerializer.fsConverterRegistrar",
+"com.unity.visualscripting"
+],
+"c4b3d64d090bfde508f3c29f3c365bfe": [
+"Unity.VisualScripting.FullSerializer.fsDirectConverter",
+"com.unity.visualscripting"
+],
+"6099f6cc469009c9cc0ff6a8a2a32137": [
+"Unity.VisualScripting.FullSerializer.fsReflectedConverter",
+"com.unity.visualscripting"
+],
+"770d7d97be3d3e60e5de0dee46f4c559": [
+"Unity.VisualScripting.FullSerializer.fsIgnoreAttribute",
+"com.unity.visualscripting"
+],
+"1e5db760618766385c3867c9cf26a4f8": [
+"Unity.VisualScripting.FullSerializer.Rect_DirectConverter",
+"com.unity.visualscripting"
+],
+"d3621c4e7b18b93bd4f950df7773ead4": [
+"Unity.VisualScripting.FullSerializer.fsReflectionUtility",
+"com.unity.visualscripting"
+],
+"79053e57d3732a0ba8463c8c8a5f7b12": [
+"Unity.VisualScripting.FullSerializer.fsObjectAttribute",
+"com.unity.visualscripting"
+],
+"5d304d9e47817a9e0ef7898412eceda5": [
+"Unity.VisualScripting.FullSerializer.RectOffset_DirectConverter",
+"com.unity.visualscripting"
+],
+"aaf7db72df39abe94fc24a8dd2133204": [
+"Unity.VisualScripting.FullSerializer.fsNullableConverter",
+"com.unity.visualscripting"
+],
+"e9381e56e0096d5a2197b04418ea34fd": [
+"Unity.VisualScripting.FullSerializer.Internal.fsPortableReflection",
+"com.unity.visualscripting"
+],
+"543323fcd8e50ffd3e66d5aedb520a57": [
+"Unity.VisualScripting.FullSerializer.Internal.fsVersionManager",
+"com.unity.visualscripting"
+],
+"f985a44f54fec1ac44b5c1e7f072b501": [
+"Unity.VisualScripting.FullSerializer.Internal.fsTypeExtensions",
+"com.unity.visualscripting"
+],
+"6de032b1e8067ce4f8ff0bc94c356bb5": [
+"Unity.VisualScripting.FullSerializer.Internal.fsCyclicReferenceManager",
+"com.unity.visualscripting"
+],
+"0fe1df9e4a053f1fcb5a356b4c11ef7e": [
+"Unity.VisualScripting.FullSerializer.Internal.fsOption",
+"com.unity.visualscripting"
+],
+"6a7a8a9e76b0d94d596129f667ea1a7e": [
+"Unity.VisualScripting.FullSerializer.Internal.Converters.UnityEvent_Converter",
+"com.unity.visualscripting"
+],
+"e6a1f182b12d5dce5def82fc02b36db6": [
+"Unity.VisualScripting.IsGraphVariableDefined",
+"com.unity.visualscripting"
+],
+"63003b3f3b9d7528bd104246f341526b": [
+"Unity.VisualScripting.RemoveDictionaryItem",
+"com.unity.visualscripting"
+],
+"1816b77fddcf59f4852a2b48710f988d": [
+"Unity.VisualScripting.OnTriggerStay",
+"com.unity.visualscripting"
+],
+"f0c18c7246dc7795990c234a06db8dad": [
+"Unity.VisualScripting.SwitchOnInteger",
+"com.unity.visualscripting"
+],
+"f0b798ac837adfee66b1542d7fb9a7f3": [
+"Unity.VisualScripting.ExclusiveOr",
+"com.unity.visualscripting"
+],
+"33c8f0dfffa165098b2bc27643d18279": [
+"Unity.VisualScripting.OnEndDrag",
+"com.unity.visualscripting"
+],
+"5148cbfbea2d897017f3467fd1aabfb6": [
+"Unity.VisualScripting.WaitForFlow",
+"com.unity.visualscripting"
+],
+"db8035b4643c4401c0f8689c98c9adce": [
+"Unity.VisualScripting.OnTransformParentChanged",
+"com.unity.visualscripting"
+],
+"6da8c209519fe2758e167e6ad0cdba18": [
+"Unity.VisualScripting.UnitSubtitleAttribute",
+"com.unity.visualscripting"
+],
+"be9a37192df91875ac046fe7f282731b": [
+"Unity.VisualScripting.Or",
+"com.unity.visualscripting"
+],
+"87e29d00babee7812fe7a241f9c84e25": [
+"Unity.VisualScripting.ControlOutputDefinition",
+"com.unity.visualscripting"
+],
+"eefe8d28cc129ec1f7aa6a5c56ce7116": [
+"Unity.VisualScripting.Vector2Maximum",
+"com.unity.visualscripting"
+],
+"ab7a4905c75abe54cc1ea6e9f09478ca": [
+"Unity.VisualScripting.Vector3Absolute",
+"com.unity.visualscripting"
+],
+"fae976ba44890a75fb7e8f31c5ca5391": [
+"Unity.VisualScripting.For",
+"com.unity.visualscripting"
+],
+"2a2cba4a04abf848da480987a3b2409c": [
+"Unity.VisualScripting.IsApplicationVariableDefined",
+"com.unity.visualscripting"
+],
+"8a06e338ac23011dc2eb1bfdd5dda48b": [
+"Unity.VisualScripting.TriggerEventUnit",
+"com.unity.visualscripting"
+],
+"1446166540df21a6c0be3b581cca56f3": [
+"Unity.VisualScripting.OnCollisionExit",
+"com.unity.visualscripting"
+],
+"05870f65ce89c01d258c2eeee1aa485c": [
+"Unity.VisualScripting.OnDisable",
+"com.unity.visualscripting"
+],
+"1f9bec2124aba1234f6087dc73fe3a79": [
+"Unity.VisualScripting.SpecialUnitAttribute",
+"com.unity.visualscripting"
+],
+"15ce5b26ee92def1f9f72a4fdb5fbcc2": [
+"Unity.VisualScripting.SelectOnString",
+"com.unity.visualscripting"
+],
+"b954c14031dea67e8ee84cfe8b54d8cc": [
+"Unity.VisualScripting.HasScriptGraph",
+"com.unity.visualscripting"
+],
+"f06967f46ed087cc76576e9abad23977": [
+"Unity.VisualScripting.Vector2Modulo",
+"com.unity.visualscripting"
+],
+"bbfc8d86efd9525f4b04ea7f0408f397": [
+"Unity.VisualScripting.OnPointerEnter",
+"com.unity.visualscripting"
+],
+"a258c7bacc175b0a7f418a1dafd4b058": [
+"Unity.VisualScripting.Less",
+"com.unity.visualscripting"
+],
+"4ffd966d5e7af880f39e4e9f87cf3e2a": [
+"Unity.VisualScripting.ScalarSum",
+"com.unity.visualscripting"
+],
+"cdc327ca2a2a2e53cd831e6f6f2148f4": [
+"Unity.VisualScripting.NotApproximatelyEqual",
+"com.unity.visualscripting"
+],
+"e99b89cdf85d1bc20a4b3af70ff11b6f": [
+"Unity.VisualScripting.Vector4Normalize",
+"com.unity.visualscripting"
+],
+"dd39cd5d94e3de397f7b1fa8db40a489": [
+"Unity.VisualScripting.Vector3Modulo",
+"com.unity.visualscripting"
+],
+"b21adf44a8c6fe3f8b299a0a1907f75a": [
+"Unity.VisualScripting.NumericComparison",
+"com.unity.visualscripting"
+],
+"1e767fbc43474b1f47fa7e934ae29935": [
+"Unity.VisualScripting.IsVariableDefined",
+"com.unity.visualscripting"
+],
+"ae5cae803df86cb06fecda7ed4ad047d": [
+"Unity.VisualScripting.UnitShortTitleAttribute",
+"com.unity.visualscripting"
+],
+"f0f3ddf6938fdf7b0b70e5aba9ce6b9a": [
+"Unity.VisualScripting.OnCollisionStay2D",
+"com.unity.visualscripting"
+],
+"3ba53494e8b3a434734d052c97ece95e": [
+"Unity.VisualScripting.RemoveListItem",
+"com.unity.visualscripting"
+],
+"398a28cceafb25c0f63fe50838b0ac70": [
+"Unity.VisualScripting.OnMouseInput",
+"com.unity.visualscripting"
+],
+"a09613507590666e1c1902ed6c382634": [
+"Unity.VisualScripting.Vector4Minimum",
+"com.unity.visualscripting"
+],
+"2b32dbd30501cef207c54ccd96339724": [
+"Unity.VisualScripting.ScalarPerSecond",
+"com.unity.visualscripting"
+],
+"54d2824841a34ab5600de6874cbbfd8f": [
+"Unity.VisualScripting.FixedUpdate",
+"com.unity.visualscripting"
+],
+"ab470c5e99ec0814edb5f078f7fb2b91": [
+"Unity.VisualScripting.Vector2Average",
+"com.unity.visualscripting"
+],
+"b9a2254053373c60156804c0fb872c7b": [
+"Unity.VisualScripting.OnCollisionStay",
+"com.unity.visualscripting"
+],
+"1d417efabebd5e36ae5187b3af2d0673": [
+"Unity.VisualScripting.OnGUI",
+"com.unity.visualscripting"
+],
+"ead9db6315dcc2881e2d48f727dfdd54": [
+"Unity.VisualScripting.ValueInputDefinition",
+"com.unity.visualscripting"
+],
+"d5d12f9f6665d2209593e2be5e780224": [
+"Unity.VisualScripting.Vector3DotProduct",
+"com.unity.visualscripting"
+],
+"70fe07585f8b1e7483b709c35db8ad40": [
+"Unity.VisualScripting.Expose",
+"com.unity.visualscripting"
+],
+"3ce10b98706b7f5d0919fe748997b50f": [
+"Unity.VisualScripting.LateUpdate",
+"com.unity.visualscripting"
+],
+"fe3176608fc867ba40bacac0e88d1126": [
+"Unity.VisualScripting.NullCoalesce",
+"com.unity.visualscripting"
+],
+"10dcff7ee9d3977ae0a77b1370cc7405": [
+"Unity.VisualScripting.ControlPortDefinition",
+"com.unity.visualscripting"
+],
+"a563150bd2ed2705ffc5bd97f623ce94": [
+"Unity.VisualScripting.Break",
+"com.unity.visualscripting"
+],
+"36784118ff3c6f3b82427c658334891d": [
+"Unity.VisualScripting.InvalidOutput",
+"com.unity.visualscripting"
+],
+"352a1558e92e7b807d94abf4ae128b93": [
+"Unity.VisualScripting.OnTriggerExit2D",
+"com.unity.visualscripting"
+],
+"85ba778f50b9e10efa8459d423db51b2": [
+"Unity.VisualScripting.ScalarSubtract",
+"com.unity.visualscripting"
+],
+"259fffa542cdd47a8e033e06060ece8f": [
+"Unity.VisualScripting.ToggleFlow",
+"com.unity.visualscripting"
+],
+"b7ad0bdb42d9a90896ba07aa68235533": [
+"Unity.VisualScripting.OnApplicationFocus",
+"com.unity.visualscripting"
+],
+"13bfb8f5c3d391f87bf18ffc31b31329": [
+"Unity.VisualScripting.Start",
+"com.unity.visualscripting"
+],
+"79038d66320cea299137deeeb136796a": [
+"Unity.VisualScripting.SwitchOnString",
+"com.unity.visualscripting"
+],
+"aa25f3c5ccb75c52fc4c6f25a2a211be": [
+"Unity.VisualScripting.GenericSum",
+"com.unity.visualscripting"
+],
+"d6171c330a93cb0c7f16d5c19a9b46c4": [
+"Unity.VisualScripting.OnControllerColliderHit",
+"com.unity.visualscripting"
+],
+"3214b00eaca4f6de2f9020726dfdb2fc": [
+"Unity.VisualScripting.GenericModulo",
+"com.unity.visualscripting"
+],
+"db15711d762f004926aac5a4dd16de9a": [
+"Unity.VisualScripting.Vector4Modulo",
+"com.unity.visualscripting"
+],
+"7bc91cf6c92361a675cd91bf57bd2ff4": [
+"Unity.VisualScripting.ScalarModulo",
+"com.unity.visualscripting"
+],
+"b10fc688e84d38049cc90470c861123e": [
+"Unity.VisualScripting.OnTriggerExit",
+"com.unity.visualscripting"
+],
+"dc4b52103585d47425556895ca3570cb": [
+"Unity.VisualScripting.OnSubmit",
+"com.unity.visualscripting"
+],
+"cab3e83ed4088427505b3b8b5c2fecf2": [
+"Unity.VisualScripting.OnBeginDrag",
+"com.unity.visualscripting"
+],
+"9e6a7e2beba3d34d8d819cc9fe71d2df": [
+"Unity.VisualScripting.Vector2Sum",
+"com.unity.visualscripting"
+],
+"b10e846dae96d553527a4a0674685d15": [
+"Unity.VisualScripting.SetSavedVariable",
+"com.unity.visualscripting"
+],
+"fc05857bece8cf009bbdfd0756a96f87": [
+"Unity.VisualScripting.TryCatch",
+"com.unity.visualscripting"
+],
+"c22e37fd355aa412c1ebdc218762b684": [
+"Unity.VisualScripting.UnitTitleAttribute",
+"com.unity.visualscripting"
+],
+"56dc913d31b225e16c02ea0d2057a5da": [
+"Unity.VisualScripting.OnCollisionEnter",
+"com.unity.visualscripting"
+],
+"b27eda261d4cdf37df437c8321293341": [
+"Unity.VisualScripting.Vector3Average",
+"com.unity.visualscripting"
+],
+"b80da5d243952289e6f3998e281c64e8": [
+"Unity.VisualScripting.Vector3PerSecond",
+"com.unity.visualscripting"
+],
+"d7f15dfc39e323fe1fd10421d86f47b6": [
+"Unity.VisualScripting.DeprecatedVector4Add",
+"com.unity.visualscripting"
+],
+"c75feb55021608735c8e7bd863c777df": [
+"Unity.VisualScripting.VariableUnit",
+"com.unity.visualscripting"
+],
+"fe9f80a36b0462a5b835269de2154d5f": [
+"Unity.VisualScripting.DeprecatedScalarAdd",
+"com.unity.visualscripting"
+],
+"5a69699aeea2000597905a76b265862c": [
+"Unity.VisualScripting.ValuePortDefinition",
+"com.unity.visualscripting"
+],
+"a8f7557fb381ba03e7e576819a602a12": [
+"Unity.VisualScripting.ScalarRound",
+"com.unity.visualscripting"
+],
+"93ba618e1c2b1bda0bae32d0b7b7051d": [
+"Unity.VisualScripting.Vector3Angle",
+"com.unity.visualscripting"
+],
+"90f2ef16609d0c8ed50a8e7c664b6051": [
+"Unity.VisualScripting.Vector2Minimum",
+"com.unity.visualscripting"
+],
+"c1b4bccd19bcb917a2fc649b7eca6440": [
+"Unity.VisualScripting.DictionaryContainsKey",
+"com.unity.visualscripting"
+],
+"bbffcdf3895aa9895c068edf303f5a52": [
+"Unity.VisualScripting.Vector3Project",
+"com.unity.visualscripting"
+],
+"8f1e06c6a926f4db1493b708b94c11e7": [
+"Unity.VisualScripting.Vector4Round",
+"com.unity.visualscripting"
+],
+"898b342322ba75062cfbc621b429d34b": [
+"Unity.VisualScripting.OnSliderValueChanged",
+"com.unity.visualscripting"
+],
+"6ba4df5e720280107cb2cd27973e2f1e": [
+"Unity.VisualScripting.OnPointerDown",
+"com.unity.visualscripting"
+],
+"a437bc7e895b64ddfefe43c36702adb9": [
+"Unity.VisualScripting.OnApplicationResume",
+"com.unity.visualscripting"
+],
+"fa195c7db5b384aec9717384f31359c6": [
+"Unity.VisualScripting.PortLabelAttribute",
+"com.unity.visualscripting"
+],
+"52919bf53dc7358183e8c3d56ecbc727": [
+"Unity.VisualScripting.OnMouseUpAsButton",
+"com.unity.visualscripting"
+],
+"b8a9065a4c9a6f9b5d5015398bb96e89": [
+"Unity.VisualScripting.Comparison",
+"com.unity.visualscripting"
+],
+"413e793d4118f0c60e7ea4709d4bac91": [
+"Unity.VisualScripting.Vector4Multiply",
+"com.unity.visualscripting"
+],
+"0e15dedfe55af2a4bdea9c3221596331": [
+"Unity.VisualScripting.GetSceneVariable",
+"com.unity.visualscripting"
+],
+"629c797184866a74272d9df14ba8d54b": [
+"Unity.VisualScripting.ScalarNormalize",
+"com.unity.visualscripting"
+],
+"d50ddc0026a4ca07138b4a4792ed2ae2": [
+"Unity.VisualScripting.IsObjectVariableDefined",
+"com.unity.visualscripting"
+],
+"94708849d65dae854d81c8ed0d2b1fb5": [
+"Unity.VisualScripting.Vector2Round",
+"com.unity.visualscripting"
+],
+"80fee4b7e481cc5ff4db9663e5824829": [
+"Unity.VisualScripting.ScalarAbsolute",
+"com.unity.visualscripting"
+],
+"0d5df0b5ead3a6473b9dac93d015c90e": [
+"Unity.VisualScripting.GetGraphVariable",
+"com.unity.visualscripting"
+],
+"15028c6dcf27fc9bd837e71123e66280": [
+"Unity.VisualScripting.OnTriggerStay2D",
+"com.unity.visualscripting"
+],
+"5c140ed5632674f6a12dd5469d4384e7": [
+"Unity.VisualScripting.SetApplicationVariable",
+"com.unity.visualscripting"
+],
+"c01cfe6622f4efbe93574e57c805fa00": [
+"Unity.VisualScripting.Vector3Minimum",
+"com.unity.visualscripting"
+],
+"5952de7cbf5fddcecc049d364cf98ee4": [
+"Unity.VisualScripting.GetVariableUnit",
+"com.unity.visualscripting"
+],
+"fd1780ef37525d107f418d41c0bead68": [
+"Unity.VisualScripting.Vector4MoveTowards",
+"com.unity.visualscripting"
+],
+"f8bc81c67863ba24ac2ca9005c56d8a6": [
+"Unity.VisualScripting.Vector3Subtract",
+"com.unity.visualscripting"
+],
+"5eea6a6266061d4877ff27530dfce716": [
+"Unity.VisualScripting.DeprecatedVector3Add",
+"com.unity.visualscripting"
+],
+"4745697b15bdab9b7522c5a100bcaeb5": [
+"Unity.VisualScripting.UnitPreservation",
+"com.unity.visualscripting"
+],
+"9d90fb21eaaed689b4fc29507587b22d": [
+"Unity.VisualScripting.EqualityComparison",
+"com.unity.visualscripting"
+],
+"a2eec20a1542b70797367ea4bc62fc4d": [
+"Unity.VisualScripting.ScalarMultiply",
+"com.unity.visualscripting"
+],
+"f8b348b21b66486981ed381e88319c3f": [
+"Unity.VisualScripting.OnTriggerEnter",
+"com.unity.visualscripting"
+],
+"7676235c59ae078f35580423cdb969d9": [
+"Unity.VisualScripting.OnDeselect",
+"com.unity.visualscripting"
+],
+"a4f5a3bd24d8d880f7c2da5c9e4041c3": [
+"Unity.VisualScripting.IsSceneVariableDefined",
+"com.unity.visualscripting"
+],
+"5910127b5632bca4cc5317ede32db726": [
+"Unity.VisualScripting.NotEqual",
+"com.unity.visualscripting"
+],
+"8f53050ef6b0716b5c9b221771a7dd53": [
+"Unity.VisualScripting.Vector3Maximum",
+"com.unity.visualscripting"
+],
+"2bc1596c68ce9021e2b3d8d776b2b022": [
+"Unity.VisualScripting.SetVariableUnit",
+"com.unity.visualscripting"
+],
+"7e8f5c35405fe52a2064991e8d541aad": [
+"Unity.VisualScripting.OnParticleCollision",
+"com.unity.visualscripting"
+],
+"fcf7bfb351430a64b2f227f8dc86073f": [
+"Unity.VisualScripting.Vector2Divide",
+"com.unity.visualscripting"
+],
+"f562980947630b7961f8c513fc8a9cb0": [
+"Unity.VisualScripting.Vector2Distance",
+"com.unity.visualscripting"
+],
+"9f1ec90520854e845362f398e4eda665": [
+"Unity.VisualScripting.Throw",
+"com.unity.visualscripting"
+],
+"0a02ce668f8ffd2f4ca7994a7c7d3a43": [
+"Unity.VisualScripting.CreateDictionary",
+"com.unity.visualscripting"
+],
+"6088cebb5ea4a2665d550b07679f9810": [
+"Unity.VisualScripting.SetObjectVariable",
+"com.unity.visualscripting"
+],
+"e35a8d51385569c2eb1860cb5da80bd6": [
+"Unity.VisualScripting.IsSavedVariableDefined",
+"com.unity.visualscripting"
+],
+"1b552cfb7c9cbff950c8377032a410cf": [
+"Unity.VisualScripting.InvokeMember",
+"com.unity.visualscripting"
+],
+"a6f6bc9d0ba29a9616ad7401973644e8": [
+"Unity.VisualScripting.SetVariable",
+"com.unity.visualscripting"
+],
+"a58c7b2aaad4f926bf56bd0cc4c63ccb": [
+"Unity.VisualScripting.Vector4Sum",
+"com.unity.visualscripting"
+],
+"13a153507866cede015938c70299c743": [
+"Unity.VisualScripting.Vector4Lerp",
+"com.unity.visualscripting"
+],
+"ea781040e3bdc75c941ac0b7a42c266f": [
+"Unity.VisualScripting.LoopUnit",
+"com.unity.visualscripting"
+],
+"431820713cc89c54230987fbe88b2f83": [
+"Unity.VisualScripting.BoltNamedAnimationEvent",
+"com.unity.visualscripting"
+],
+"98f1f681067f32124b93d54b7fba61ca": [
+"Unity.VisualScripting.Vector4Absolute",
+"com.unity.visualscripting"
+],
+"f986ebbe093bbe951777066f843100d6": [
+"Unity.VisualScripting.Vector2PerSecond",
+"com.unity.visualscripting"
+],
+"e553cede01ad6e268ca0d30063af5b8b": [
+"Unity.VisualScripting.GetApplicationVariable",
+"com.unity.visualscripting"
+],
+"795b46998e3dcd39d85b9fe5d6fceeec": [
+"Unity.VisualScripting.ValueConnection",
+"com.unity.visualscripting"
+],
+"83c3e6e1794a50804668958ca5b70a23": [
+"Unity.VisualScripting.LastItem",
+"com.unity.visualscripting"
+],
+"55c32f476ed2131bf1c0d61187c7fc3a": [
+"Unity.VisualScripting.ControlConnection",
+"com.unity.visualscripting"
+],
+"b768984d4070b6dfa07039784e82f642": [
+"Unity.VisualScripting.WaitForSecondsUnit",
+"com.unity.visualscripting"
+],
+"3de5c8f5eed838e6244039ea51941a27": [
+"Unity.VisualScripting.OnJointBreak",
+"com.unity.visualscripting"
+],
+"38444992cdf841446d9968e247f2f35c": [
+"Unity.VisualScripting.OnDrawGizmosSelected",
+"com.unity.visualscripting"
+],
+"2f6d6f739e02a5d9134a778d8c768b1a": [
+"Unity.VisualScripting.Vector3Distance",
+"com.unity.visualscripting"
+],
+"b19f110af3b0a8ba57f03f34d2bab412": [
+"Unity.VisualScripting.NullCheck",
+"com.unity.visualscripting"
+],
+"cf814ee9e1e8b813b5a0cbbce0c580b9": [
+"Unity.VisualScripting.ValueInput",
+"com.unity.visualscripting"
+],
+"eb209d63dd7a772681794dbc3bbf207f": [
+"Unity.VisualScripting.Timer",
+"com.unity.visualscripting"
+],
+"d6982f0adf20c31b113fb04c71bc54b5": [
+"Unity.VisualScripting.GenericSubtract",
+"com.unity.visualscripting"
+],
+"6b3076326c104d436b05a76e2b4f3e62": [
+"Unity.VisualScripting.GenericGuiEventUnit",
+"com.unity.visualscripting"
+],
+"62a2b729b536af44b5e1f5f5bb7e9bfc": [
+"Unity.VisualScripting.Vector2Angle",
+"com.unity.visualscripting"
+],
+"e6632350cd0816768322e9b3f85e98e3": [
+"Unity.VisualScripting.Formula",
+"com.unity.visualscripting"
+],
+"be0e3931dc3285e15b911ec5b587ea01": [
+"Unity.VisualScripting.ValueOutput",
+"com.unity.visualscripting"
+],
+"5cd76b2e34d6d3d6544926dc4a7e2bbc": [
+"Unity.VisualScripting.And",
+"com.unity.visualscripting"
+],
+"ff43a87324b2d347eb3d03524e2e1295": [
+"Unity.VisualScripting.UnifiedVariableUnit",
+"com.unity.visualscripting"
+],
+"9b225c5fa7fec68ced452807b63e6d29": [
+"Unity.VisualScripting.IsVariableDefinedUnit",
+"com.unity.visualscripting"
+],
+"91c2a76745c501d3d83dd64c95916b69": [
+"Unity.VisualScripting.Vector4Divide",
+"com.unity.visualscripting"
+],
+"1a5929b2ca987ffd4b9723f89dad655a": [
+"Unity.VisualScripting.ScalarRoot",
+"com.unity.visualscripting"
+],
+"8f0960b871e5e9396ebb8affaea35dc2": [
+"Unity.VisualScripting.OnScrollRectValueChanged",
+"com.unity.visualscripting"
+],
+"0ce0df48eb0f7fc548d90f34a66a193a": [
+"Unity.VisualScripting.ScalarAverage",
+"com.unity.visualscripting"
+],
+"6aecb9581f295380ee2b70ad4ed7a071": [
+"Unity.VisualScripting.OnCollisionExit2D",
+"com.unity.visualscripting"
+],
+"9a874426b4b39d8894dde47c509ae6d6": [
+"Unity.VisualScripting.FlowGraphData",
+"com.unity.visualscripting"
+],
+"43a0ffe8914ad2de341875721db58bdc": [
+"Unity.VisualScripting.WaitForNextFrameUnit",
+"com.unity.visualscripting"
+],
+"a540d1e5a99b0a9332e63638e46deb5e": [
+"Unity.VisualScripting.Equal",
+"com.unity.visualscripting"
+],
+"4676e49993dbaefda19670a03362c37a": [
+"Unity.VisualScripting.GetScriptGraph",
+"com.unity.visualscripting"
+],
+"c224a06aab085bcdf65ed5316203883f": [
+"Unity.VisualScripting.GetListItem",
+"com.unity.visualscripting"
+],
+"db13e6a39054fffbc3816b85352a44f0": [
+"Unity.VisualScripting.GetVariable",
+"com.unity.visualscripting"
+],
+"b13683836bf2243bac8d588e838999de": [
+"Unity.VisualScripting.ControlInput",
+"com.unity.visualscripting"
+],
+"2c6514b7bcc0a4a5cb94c32844c5a867": [
+"Unity.VisualScripting.OnCollisionEnter2D",
+"com.unity.visualscripting"
+],
+"ec940458ef8de346edd7c82c716248a0": [
+"Unity.VisualScripting.SelectUnit",
+"com.unity.visualscripting"
+],
+"efe99483721e260453049819e99542c6": [
+"Unity.VisualScripting.Vector4PerSecond",
+"com.unity.visualscripting"
+],
+"81f6f8272dd6b2e1022a7d6d02fb47d2": [
+"Unity.VisualScripting.Vector4Subtract",
+"com.unity.visualscripting"
+],
+"5b6356c4c1852f20a6688b062b0c6eed": [
+"Unity.VisualScripting.InvalidConnection",
+"com.unity.visualscripting"
+],
+"cb0f5f6f3467e33ad2e2b2b772abcbb1": [
+"Unity.VisualScripting.OnAnimatorMove",
+"com.unity.visualscripting"
+],
+"9d0dd37ca261c8078cb8a8e5c58ef3e1": [
+"Unity.VisualScripting.SetMember",
+"com.unity.visualscripting"
+],
+"3e608d1c2be0a9dea4918e79a4c9e65d": [
+"Unity.VisualScripting.WaitWhileUnit",
+"com.unity.visualscripting"
+],
+"ba778106929e4f87fe3bfe887361b057": [
+"Unity.VisualScripting.OnMove",
+"com.unity.visualscripting"
+],
+"b974ad687c54085f8e37d67bb027eba8": [
+"Unity.VisualScripting.GenericDivide",
+"com.unity.visualscripting"
+],
+"72ca6712a91fb5e419b3357b491c7cdf": [
+"Unity.VisualScripting.OnMouseEnter",
+"com.unity.visualscripting"
+],
+"5008d8cc1fe66cb5febdb09a1bf786b6": [
+"Unity.VisualScripting.Vector2Lerp",
+"com.unity.visualscripting"
+],
+"1d3b6f52cce210e6692d7316638d8f39": [
+"Unity.VisualScripting.OnAnimatorIK",
+"com.unity.visualscripting"
+],
+"0ca08e52dc5b8d3d364e860dbf572ff0": [
+"Unity.VisualScripting.OnDrop",
+"com.unity.visualscripting"
+],
+"007d8023499c38391894a34c74d1cd7f": [
+"Unity.VisualScripting.AddListItem",
+"com.unity.visualscripting"
+],
+"51e885008da85833db253d9bbce53125": [
+"Unity.VisualScripting.OnInputFieldEndEdit",
+"com.unity.visualscripting"
+],
+"55c302f815c499494cad37eab7988370": [
+"Unity.VisualScripting.SelectOnEnum",
+"com.unity.visualscripting"
+],
+"4dac69fed454ed5c94c652ffc7ceec04": [
+"Unity.VisualScripting.OnTimerElapsed",
+"com.unity.visualscripting"
+],
+"5ca7c105f7f5b684ce7c33585b30003c": [
+"Unity.VisualScripting.SubgraphUnit",
+"com.unity.visualscripting"
+],
+"e54fa769df81cbd4e20574429d459b1d": [
+"Unity.VisualScripting.RemoveListItemAt",
+"com.unity.visualscripting"
+],
+"cc76d87b0b24ff34eb43986283c6c352": [
+"Unity.VisualScripting.ControlOutput",
+"com.unity.visualscripting"
+],
+"09ea53807c359e4dcda01d3a23626676": [
+"Unity.VisualScripting.OnKeyboardInput",
+"com.unity.visualscripting"
+],
+"3df24536dbb2029410e0049b16ba7798": [
+"Unity.VisualScripting.SetDictionaryItem",
+"com.unity.visualscripting"
+],
+"febf655ce2b896641a65b76ef5626657": [
+"Unity.VisualScripting.CreateStruct",
+"com.unity.visualscripting"
+],
+"1720c4804301608570f3f043ab37b58e": [
+"Unity.VisualScripting.CreateList",
+"com.unity.visualscripting"
+],
+"a25060bf598318efafd0eefe97bfec5c": [
+"Unity.VisualScripting.OnTransformChildrenChanged",
+"com.unity.visualscripting"
+],
+"86c8101275ba183abbf6e26866e8bb54": [
+"Unity.VisualScripting.GenericMultiply",
+"com.unity.visualscripting"
+],
+"7c32d8aff5d170c210487962d6803eae": [
+"Unity.VisualScripting.Unit",
+"com.unity.visualscripting"
+],
+"7e10e90e2bcf337d1184449b7282a7fd": [
+"Unity.VisualScripting.SelectOnInteger",
+"com.unity.visualscripting"
+],
+"fa5469bac2db0d2ebcba2a31cf60ce6f": [
+"Unity.VisualScripting.OnApplicationQuit",
+"com.unity.visualscripting"
+],
+"99f59c6b76dfdf21031e293e940dca8b": [
+"Unity.VisualScripting.UnitSurtitleAttribute",
+"com.unity.visualscripting"
+],
+"5dd7a3893a0dce091cf097fafc93eb75": [
+"Unity.VisualScripting.Negate",
+"com.unity.visualscripting"
+],
+"a97f390cca055ba2912de7d999fac714": [
+"Unity.VisualScripting.UnitPortDefinition",
+"com.unity.visualscripting"
+],
+"0129359c22329447b7ffb2be5c65304e": [
+"Unity.VisualScripting.ScalarMaximum",
+"com.unity.visualscripting"
+],
+"cfefc4b6b813a1d233658ee90433325c": [
+"Unity.VisualScripting.CountItems",
+"com.unity.visualscripting"
+],
+"97d78d30d791476cae4e889418248aaf": [
+"Unity.VisualScripting.Vector4Average",
+"com.unity.visualscripting"
+],
+"23472bafc10035bc8e1774eb2c070286": [
+"Unity.VisualScripting.Vector2Subtract",
+"com.unity.visualscripting"
+],
+"dbb760e0985cd8fc78b88081248f9b52": [
+"Unity.VisualScripting.FlowGraph",
+"com.unity.visualscripting"
+],
+"3b769e7d0453f882b8cc754d1646ef4d": [
+"Unity.VisualScripting.ScriptGraphAsset",
+"com.unity.visualscripting"
+],
+"c5acd06f297bd9ab99e41ffdbf9d9658": [
+"Unity.VisualScripting.LessOrEqual",
+"com.unity.visualscripting"
+],
+"d9999aeeaef6e4974ae38c8addebcd42": [
+"Unity.VisualScripting.Vector2Absolute",
+"com.unity.visualscripting"
+],
+"3d0d6b425ea8a839951f1ffb4747781f": [
+"Unity.VisualScripting.Vector3Normalize",
+"com.unity.visualscripting"
+],
+"f07bd8743123c0352726c43e0f31d182": [
+"Unity.VisualScripting.UnitOrderAttribute",
+"com.unity.visualscripting"
+],
+"c2b923427fe16bb196e8766d6f2db929": [
+"Unity.VisualScripting.Vector3Round",
+"com.unity.visualscripting"
+],
+"b57a5953a713b79f111f8940ef0a00f3": [
+"Unity.VisualScripting.GetSavedVariable",
+"com.unity.visualscripting"
+],
+"a342bf28301a800a7613edc817a8d7e7": [
+"Unity.VisualScripting.DeprecatedGenericAdd",
+"com.unity.visualscripting"
+],
+"ae3e6b2809a2c9dad0a2a37e9edde372": [
+"Unity.VisualScripting.CollisionEvent2DUnit",
+"com.unity.visualscripting"
+],
+"367fe003296ef6a512652bd4cc5cd56c": [
+"Unity.VisualScripting.Once",
+"com.unity.visualscripting"
+],
+"cdc253f9a99a0786ac65ab6224e6fc34": [
+"Unity.VisualScripting.InsertListItem",
+"com.unity.visualscripting"
+],
+"0feaba5d604021023a14cd04b3ecc56a": [
+"Unity.VisualScripting.ScalarMoveTowards",
+"com.unity.visualscripting"
+],
+"a05108f243cddd209ba2e3674493c6be": [
+"Unity.VisualScripting.OnApplicationPause",
+"com.unity.visualscripting"
+],
+"d4108a74436398ecb9253964f009fd85": [
+"Unity.VisualScripting.OnCancel",
+"com.unity.visualscripting"
+],
+"7c6d83f8bb2b6d0ccbf7c58a5c7cccd8": [
+"Unity.VisualScripting.OnInputFieldValueChanged",
+"com.unity.visualscripting"
+],
+"1ed798dc78d07bd4fe15967d0403f219": [
+"Unity.VisualScripting.ControlInputDefinition",
+"com.unity.visualscripting"
+],
+"4bf007f795ed7f8b8900691de2eb0d68": [
+"Unity.VisualScripting.OnSelect",
+"com.unity.visualscripting"
+],
+"2c14b6500df2efdb6f39163bcd7b828f": [
+"Unity.VisualScripting.OnScrollbarValueChanged",
+"com.unity.visualscripting"
+],
+"5ed32f736c503bb005a7c3de3e8ca45b": [
+"Unity.VisualScripting.SetScriptGraph",
+"com.unity.visualscripting"
+],
+"c215785cda14cc29c3b7dde6765fea3d": [
+"Unity.VisualScripting.ClearList",
+"com.unity.visualscripting"
+],
+"7b3971a1184b447df68135bac2ecdf85": [
+"Unity.VisualScripting.GraphInput",
+"com.unity.visualscripting"
+],
+"a5a83e9cd2fa69c8d84cc9f5a5213c60": [
+"Unity.VisualScripting.WaitUnit",
+"com.unity.visualscripting"
+],
+"f7210a8061c1fcaae253e5c28b7f9596": [
+"Unity.VisualScripting.OnPointerClick",
+"com.unity.visualscripting"
+],
+"e7e1d2dbd16454ac55bdefd963a1638c": [
+"Unity.VisualScripting.Vector3Lerp",
+"com.unity.visualscripting"
+],
+"8383e9f59b13a1e3b4a9feea966ce6c6": [
+"Unity.VisualScripting.Literal",
+"com.unity.visualscripting"
+],
+"66b2abd8ba72684c5b6b1bc7b9da87a5": [
+"Unity.VisualScripting.SetSceneVariable",
+"com.unity.visualscripting"
+],
+"ce201d35692c351e57fadc29b59f258c": [
+"Unity.VisualScripting.UnitRelation",
+"com.unity.visualscripting"
+],
+"cb7d4078cd1ad268e32ce7c0d1bb766f": [
+"Unity.VisualScripting.GetObjectVariable",
+"com.unity.visualscripting"
+],
+"85483c913c31dbc28051605a0c6dfc3d": [
+"Unity.VisualScripting.OnPointerUp",
+"com.unity.visualscripting"
+],
+"ae31ddee03590eaaa3d1537a5a419efb": [
+"Unity.VisualScripting.BoltUnityEvent",
+"com.unity.visualscripting"
+],
+"b12ba2db92c3a6bde5c9e89ffd8a6bf6": [
+"Unity.VisualScripting.SaveVariables",
+"com.unity.visualscripting"
+],
+"8f36f09e5f79e30dcf0415a9518dec6a": [
+"Unity.VisualScripting.BoltAnimationEvent",
+"com.unity.visualscripting"
+],
+"6b3dca19742d5bb4bcffbb7c53d67788": [
+"Unity.VisualScripting.ListContainsItem",
+"com.unity.visualscripting"
+],
+"e48f5ca56c6b9324a60f8b5e8eb184f3": [
+"Unity.VisualScripting.Vector2DotProduct",
+"com.unity.visualscripting"
+],
+"32e5f721ef5606b58e8b08deca2c8ce9": [
+"Unity.VisualScripting.ToggleValue",
+"com.unity.visualscripting"
+],
+"68d177416bf648b82f9cb10675a86a85": [
+"Unity.VisualScripting.OnMouseDown",
+"com.unity.visualscripting"
+],
+"c77ca085c601bcbfd8d46ab45cc8c1ed": [
+"Unity.VisualScripting.ScriptMachine",
+"com.unity.visualscripting"
+],
+"8292172242bfd3c4c3c12168603c3ff2": [
+"Unity.VisualScripting.PointerEventUnit",
+"com.unity.visualscripting"
+],
+"6719b3f6e2d667a1f0e4ba65a115a932": [
+"Unity.VisualScripting.Flow",
+"com.unity.visualscripting"
+],
+"9e5c40f80fbbf651c82030a73f6911d8": [
+"Unity.VisualScripting.OnButtonClick",
+"com.unity.visualscripting"
+],
+"ded25f5c83f4a0696bfd9e8fa5fca76d": [
+"Unity.VisualScripting.OnEnable",
+"com.unity.visualscripting"
+],
+"b7d1b5558066218e95ea66ea939e96cd": [
+"Unity.VisualScripting.OnTriggerEnter2D",
+"com.unity.visualscripting"
+],
+"9444392cce48cef6baa78edd23670093": [
+"Unity.VisualScripting.InvalidInput",
+"com.unity.visualscripting"
+],
+"a886baddf38e7d0fd0667e4ad7ea4ef3": [
+"Unity.VisualScripting.ClearDictionary",
+"com.unity.visualscripting"
+],
+"b2ed80c8c9c3403d8e21625c7e1a045e": [
+"Unity.VisualScripting.Vector4Maximum",
+"com.unity.visualscripting"
+],
+"2e49db9676d3b63fcbd614c498e3d38d": [
+"Unity.VisualScripting.Cache",
+"com.unity.visualscripting"
+],
+"4465bd008609814f4ed47b23b1791b4c": [
+"Unity.VisualScripting.Vector2Project",
+"com.unity.visualscripting"
+],
+"4bf0ea26ec0c17a4e574b44441b12014": [
+"Unity.VisualScripting.OnDestroy",
+"com.unity.visualscripting"
+],
+"e07c1e33815c35476f269e074b8e7dc3": [
+"Unity.VisualScripting.OnDrag",
+"com.unity.visualscripting"
+],
+"d4a8d945dcd18adb4da4014fed6a8fa7": [
+"Unity.VisualScripting.PortLabelHiddenAttribute",
+"com.unity.visualscripting"
+],
+"2a19567cb5faa934332a4e3c5f72856d": [
+"Unity.VisualScripting.UnitHeaderInspectableAttribute",
+"com.unity.visualscripting"
+],
+"5da41064b5fb511016a9f1287f0a4af0": [
+"Unity.VisualScripting.FirstItem",
+"com.unity.visualscripting"
+],
+"9da8db7849a7e3c858ed3513daaf24a0": [
+"Unity.VisualScripting.MissingValuePortInputException",
+"com.unity.visualscripting"
+],
+"416acf5210dfc1f0cab2104857def7eb": [
+"Unity.VisualScripting.CollisionEventUnit",
+"com.unity.visualscripting"
+],
+"110c5dc31e5262b0cca727af2e363d01": [
+"Unity.VisualScripting.Null",
+"com.unity.visualscripting"
+],
+"3b9cde41cccbeaa0b7ccc865d05c4a92": [
+"Unity.VisualScripting.Cooldown",
+"com.unity.visualscripting"
+],
+"b9f75d2653a5158991476c351e93485b": [
+"Unity.VisualScripting.ForEach",
+"com.unity.visualscripting"
+],
+"7dde1acb09316f5869755dd5a9e35bd1": [
+"Unity.VisualScripting.OnButtonInput",
+"com.unity.visualscripting"
+],
+"d1f8166a9136be816ad685e8780276d8": [
+"Unity.VisualScripting.ScalarMinimum",
+"com.unity.visualscripting"
+],
+"92a1c707d5c008eb05bf502aaa98f8b5": [
+"Unity.VisualScripting.UnitFooterPortsAttribute",
+"com.unity.visualscripting"
+],
+"40ccbb7db3655864780a382996dc5547": [
+"Unity.VisualScripting.UnitCategory",
+"com.unity.visualscripting"
+],
+"48813a41c6ee311b6510f2a316b2699a": [
+"Unity.VisualScripting.MergeDictionaries",
+"com.unity.visualscripting"
+],
+"ed777fdc3be9b1f57aa8653dc9032175": [
+"Unity.VisualScripting.Vector3CrossProduct",
+"com.unity.visualscripting"
+],
+"4376f68cae0471d3df2395124cdee803": [
+"Unity.VisualScripting.OnBecameInvisible",
+"com.unity.visualscripting"
+],
+"15dc95446e250b2ec2eb6a552c858f21": [
+"Unity.VisualScripting.Vector4Distance",
+"com.unity.visualscripting"
+],
+"fb506d9862060b6a51294d61262a7246": [
+"Unity.VisualScripting.Greater",
+"com.unity.visualscripting"
+],
+"a8bccea41e5b8a6a57a1a1f3a725d6c4": [
+"Unity.VisualScripting.GetDictionaryItem",
+"com.unity.visualscripting"
+],
+"4b1e01f88bdc97219a32f152720a58b0": [
+"Unity.VisualScripting.OnMouseOver",
+"com.unity.visualscripting"
+],
+"0405aa763bd55f4323224567b121c642": [
+"Unity.VisualScripting.MemberUnit",
+"com.unity.visualscripting"
+],
+"54492f70149411d0c4067b58672d1461": [
+"Unity.VisualScripting.Vector3Divide",
+"com.unity.visualscripting"
+],
+"6b0af6619df878f7c07099857764686f": [
+"Unity.VisualScripting.ValueOutputDefinition",
+"com.unity.visualscripting"
+],
+"5b39d46c6f9793a848f6ec2ccfee8084": [
+"Unity.VisualScripting.OnBecameVisible",
+"com.unity.visualscripting"
+],
+"c93b40d0b69f8113e8c3633b23ddcc7c": [
+"Unity.VisualScripting.Sequence",
+"com.unity.visualscripting"
+],
+"5e2217e46e4844cee12deccbd9ea018b": [
+"Unity.VisualScripting.MergeLists",
+"com.unity.visualscripting"
+],
+"7bb44b7868bc4316fbd10365624472f2": [
+"Unity.VisualScripting.ScalarLerp",
+"com.unity.visualscripting"
+],
+"334fcb504583568e3c866c72233874ac": [
+"Unity.VisualScripting.GetMember",
+"com.unity.visualscripting"
+],
+"573a214b88a9757f8e54e6b8ff28de89": [
+"Unity.VisualScripting.UnitCategoryConverter",
+"com.unity.visualscripting"
+],
+"ce123f5fa0d47c7f3c5686dea2b8a5eb": [
+"Unity.VisualScripting.OnMouseDrag",
+"com.unity.visualscripting"
+],
+"acb930cacd3a5d58ea5c028e301d9b93": [
+"Unity.VisualScripting.Vector3Multiply",
+"com.unity.visualscripting"
+],
+"a8cbac995dbb5f0781f5ad5a9c948271": [
+"Unity.VisualScripting.OnDrawGizmos",
+"com.unity.visualscripting"
+],
+"33ce70105c66f787ca111859b17388ef": [
+"Unity.VisualScripting.Vector3Sum",
+"com.unity.visualscripting"
+],
+"e737553f32407cc39c4cec92e03843c5": [
+"Unity.VisualScripting.OnMouseUp",
+"com.unity.visualscripting"
+],
+"bcb2c1bf3db2fda98a9095d3f355bbe8": [
+"Unity.VisualScripting.OnMouseExit",
+"com.unity.visualscripting"
+],
+"ae2fca9a403aa707912768ae4891c97a": [
+"Unity.VisualScripting.Vector4DotProduct",
+"com.unity.visualscripting"
+],
+"45beeb18b3a6dc5ba3e4f408deaf5424": [
+"Unity.VisualScripting.While",
+"com.unity.visualscripting"
+],
+"75cefaf60bcfda7f2be00aa8a88d5a8e": [
+"Unity.VisualScripting.OnDestinationReached",
+"com.unity.visualscripting"
+],
+"4a240f281d536548fbc88894376a31fd": [
+"Unity.VisualScripting.DeprecatedVector2Add",
+"com.unity.visualscripting"
+],
+"f494075b95e5bbc588e0c69ce840b218": [
+"Unity.VisualScripting.OnApplicationLostFocus",
+"com.unity.visualscripting"
+],
+"f7f27df9911e68065600933cac8fb6a3": [
+"Unity.VisualScripting.BinaryComparisonUnit",
+"com.unity.visualscripting"
+],
+"c0cc553cef3f8c84b7863d38b91cd084": [
+"Unity.VisualScripting.OnPointerExit",
+"com.unity.visualscripting"
+],
+"e2e3c84d63f9d3a05ff4cd410deada55": [
+"Unity.VisualScripting.PortKeyAttribute",
+"com.unity.visualscripting"
+],
+"8d30e67494e62a7a7ac30d7cb4f7972f": [
+"Unity.VisualScripting.SetGraphVariable",
+"com.unity.visualscripting"
+],
+"9e49568b05c8a1a0f8c5ec702167cc54": [
+"Unity.VisualScripting.TriggerEvent2DUnit",
+"com.unity.visualscripting"
+],
+"2909d99888c50e6ef45af697dea76e48": [
+"Unity.VisualScripting.Vector2MoveTowards",
+"com.unity.visualscripting"
+],
+"3bf51c1e524dc83a7a0ec33d547bc765": [
+"Unity.VisualScripting.ApproximatelyEqual",
+"com.unity.visualscripting"
+],
+"d12be2a38d740e1fcf4f02e2c2f8f3fd": [
+"Unity.VisualScripting.SwitchOnEnum",
+"com.unity.visualscripting"
+],
+"cd17f7077e541eb0998643bbeb178564": [
+"Unity.VisualScripting.Update",
+"com.unity.visualscripting"
+],
+"3e41f0ce70ef685415c42b9727edb980": [
+"Unity.VisualScripting.GetScriptGraphs",
+"com.unity.visualscripting"
+],
+"eac60111dda5eafdacad2ae5e108f853": [
+"Unity.VisualScripting.OnJointBreak2D",
+"com.unity.visualscripting"
+],
+"7303e300071913e2ad34178f24d2e38c": [
+"Unity.VisualScripting.This",
+"com.unity.visualscripting"
+],
+"b725c6870681ac5b4ebe9c9a6cf7c5ec": [
+"Unity.VisualScripting.ScalarDivide",
+"com.unity.visualscripting"
+],
+"a56bde7b018aa09092a23440710b565c": [
+"Unity.VisualScripting.SelectOnFlow",
+"com.unity.visualscripting"
+],
+"a44780665d846a719cd7b068bc87af6e": [
+"Unity.VisualScripting.ScalarExponentiate",
+"com.unity.visualscripting"
+],
+"010c80ad702f9bb88598b4eccb150cc6": [
+"Unity.VisualScripting.TriggerCustomEvent",
+"com.unity.visualscripting"
+],
+"4b1b00e5a55ce9baf0b60060816b0b3c": [
+"Unity.VisualScripting.OnDropdownValueChanged",
+"com.unity.visualscripting"
+],
+"261d4a0ba234735a1be89182b19eb3d9": [
+"Unity.VisualScripting.Vector2Multiply",
+"com.unity.visualscripting"
+],
+"cbd3266e09c2bca9c6d791e784b0b742": [
+"Unity.VisualScripting.SetListItem",
+"com.unity.visualscripting"
+],
+"6647889e1acefeb965dce0b46fb02a89": [
+"Unity.VisualScripting.AddDictionaryItem",
+"com.unity.visualscripting"
+],
+"156bebdcc9135c95affe8d9ad0c3190b": [
+"Unity.VisualScripting.OnScroll",
+"com.unity.visualscripting"
+],
+"3ab93d9130d236acae311d5130e1e3d1": [
+"Unity.VisualScripting.GraphOutput",
+"com.unity.visualscripting"
+],
+"838234e5bf9d84ab24fcfc559aef7dee": [
+"Unity.VisualScripting.WaitUntilUnit",
+"com.unity.visualscripting"
+],
+"1b0080cb45bd75f2a509931bc7e3c5e9": [
+"Unity.VisualScripting.Vector3MoveTowards",
+"com.unity.visualscripting"
+],
+"a9a99aac859e20ca929ffe2ad80c6c84": [
+"Unity.VisualScripting.If",
+"com.unity.visualscripting"
+],
+"68cb3bfc87209c1c437fade37df668a9": [
+"Unity.VisualScripting.UnitConnectionDebugData",
+"com.unity.visualscripting"
+],
+"0450c0500daf3b6fa4d49ff80c8a3cc8": [
+"Unity.VisualScripting.OnToggleValueChanged",
+"com.unity.visualscripting"
+],
+"e87871b74952892d9e46ac0a3500f81b": [
+"Unity.VisualScripting.WaitForEndOfFrameUnit",
+"com.unity.visualscripting"
+],
+"ef01f7be9c7d824bcee340c06a8e2fc3": [
+"Unity.VisualScripting.GreaterOrEqual",
+"com.unity.visualscripting"
+],
+"0194a85302e3003fc45afed1af8b2ca8": [
+"Unity.VisualScripting.CustomEvent",
+"com.unity.visualscripting"
+],
+"96cf9d9d0740bbd52a694dfe11906b0f": [
+"Unity.VisualScripting.Vector2Normalize",
+"com.unity.visualscripting"
+],
+"6cb0be052d10981dbc01e0f1cc2f52e6": [
+"Unity.VisualScripting.InputSystem.OnInputSystemEvent",
+"com.unity.visualscripting"
+],
+"681a022f279dd0b5d9f77da08bf7ca58": [
+"Unity.VisualScripting.Dependencies.NCalc.FunctionExpression",
+"com.unity.visualscripting"
+],
+"88df9c2afff9cd16f0ee705a9dee194a": [
+"Unity.VisualScripting.Dependencies.NCalc.UnaryExpression",
+"com.unity.visualscripting"
+],
+"921f788622cb624fc270a49e64a31b0c": [
+"Unity.VisualScripting.Dependencies.NCalc.IdentifierExpression",
+"com.unity.visualscripting"
+],
+"50e0b46c7e31d9aeedbafbcf1deeab91": [
+"Unity.VisualScripting.Dependencies.NCalc.BinaryExpression",
+"com.unity.visualscripting"
+],
+"0b9489dbf0cbf139d8c671600b57b294": [
+"Unity.VisualScripting.Dependencies.NCalc.SerializationVisitor",
+"com.unity.visualscripting"
+],
+"953d8e9608a2394ac5b59daf9926df92": [
+"Unity.VisualScripting.Dependencies.NCalc.NCalcLexer",
+"com.unity.visualscripting"
+],
+"712cd43e26615e987a62140c3ae8f2da": [
+"Unity.VisualScripting.Dependencies.NCalc.Expression",
+"com.unity.visualscripting"
+],
+"f98a9baa77184337563469a8b18ee4ff": [
+"Unity.VisualScripting.Dependencies.NCalc.ParameterArgs",
+"com.unity.visualscripting"
+],
+"117a492d1db9f28f30670f6ca1d23c7b": [
+"Unity.VisualScripting.Dependencies.NCalc.FunctionArgs",
+"com.unity.visualscripting"
+],
+"47063243db701b7f6ff472c80b11c392": [
+"Unity.VisualScripting.Dependencies.NCalc.EvaluationVisitor",
+"com.unity.visualscripting"
+],
+"8fa7a2594db828d2c46c80dadd49e9f6": [
+"Unity.VisualScripting.Dependencies.NCalc.ValueExpression",
+"com.unity.visualscripting"
+],
+"d177771fbb2217b070bedd3675ff00f1": [
+"Unity.VisualScripting.Dependencies.NCalc.NCalcParser",
+"com.unity.visualscripting"
+],
+"e289958b27a8a972ff5b5c61da37f5d0": [
+"Unity.VisualScripting.Dependencies.NCalc.EvaluationException",
+"com.unity.visualscripting"
+],
+"bd7ff34cc99000b7bc78e035cbf84dc7": [
+"Unity.VisualScripting.Dependencies.NCalc.LogicalExpressionVisitor",
+"com.unity.visualscripting"
+],
+"735c13ccbd7cffd8c84e9a8b724f66e4": [
+"Unity.VisualScripting.Dependencies.NCalc.TernaryExpression",
+"com.unity.visualscripting"
+],
+"e8133de0af6e6ae3f20808554704bfa6": [
+"Unity.VisualScripting.Dependencies.NCalc.LogicalExpression",
+"com.unity.visualscripting"
+],
+"6d69a3705411938f9f55c2b893145b6e": [
+"Unity.VisualScripting.GetStateGraphs",
+"com.unity.visualscripting"
+],
+"3ee5c7d4a5f7b0187f143f1416e2d7ca": [
+"Unity.VisualScripting.StateTransition",
+"com.unity.visualscripting"
+],
+"28f2a43df23519b315b1d3f22888f9d1": [
+"Unity.VisualScripting.StateUnit",
+"com.unity.visualscripting"
+],
+"79b02497014117b555d4add88e8277ed": [
+"Unity.VisualScripting.StateGraphAsset",
+"com.unity.visualscripting"
+],
+"459280ba22fa471b0d5a14f715c89b0c": [
+"Unity.VisualScripting.FlowStateTransition",
+"com.unity.visualscripting"
+],
+"794059b952509d120656c09e60040c78": [
+"Unity.VisualScripting.StateGraph",
+"com.unity.visualscripting"
+],
+"65a06ba3389ed4844c0a80bead3a9b1b": [
+"Unity.VisualScripting.GetStateGraph",
+"com.unity.visualscripting"
+],
+"c40a759b125befc9375f5e81f8655c20": [
+"Unity.VisualScripting.OnEnterState",
+"com.unity.visualscripting"
+],
+"25a6110fcb382c5241b1fd6b0af9dffe": [
+"Unity.VisualScripting.StateMachine",
+"com.unity.visualscripting"
+],
+"78d64b27cc65b49b26646af1f08766c1": [
+"Unity.VisualScripting.OnExitState",
+"com.unity.visualscripting"
+],
+"e71accc62982a71949878ce6e71501e8": [
+"Unity.VisualScripting.StateGraphData",
+"com.unity.visualscripting"
+],
+"6f4f218867673d60885c94f19730951f": [
+"Unity.VisualScripting.TriggerStateTransition",
+"com.unity.visualscripting"
+],
+"e4fcd8e260404a405407e09ecd0cf766": [
+"Unity.VisualScripting.State",
+"com.unity.visualscripting"
+],
+"911ee409d0e9244cadf437e0f0053d19": [
+"Unity.VisualScripting.StateEventHooks",
+"com.unity.visualscripting"
+],
+"4d70c098cb59848eff9ab613d9eb2ff1": [
+"Unity.VisualScripting.SuperState",
+"com.unity.visualscripting"
+],
+"72c39d1efa65066333515a0a265cbcf1": [
+"Unity.VisualScripting.AnyState",
+"com.unity.visualscripting"
+],
+"83a5ccf45c6e175d897ac8460cbcc88d": [
+"Unity.VisualScripting.SetStateGraph",
+"com.unity.visualscripting"
+],
+"2670cb98b2913024e889f86180a05e02": [
+"Unity.VisualScripting.HasStateGraph",
+"com.unity.visualscripting"
+],
+"0a25e0b390f3538433712531d75a468e": [
+"Unity.VisualScripting.FlowState",
+"com.unity.visualscripting"
+],
+"d712afdd35b5081173f7a08067937062": [
+"UnityEngine.EventSystems.PhysicsRaycaster",
+"com.unity.ugui"
+],
+"785406a457493edcfba1be0e34b2c534": [
+"UnityEngine.EventSystems.PointerInputModule",
+"com.unity.ugui"
+],
+"b50e5dabcb1ccb39609935c92b6b5521": [
+"UnityEngine.EventSystems.TouchInputModule",
+"com.unity.ugui"
+],
+"40c5ef6c9fba63ce40dacff1ad0f4f70": [
+"UnityEngine.EventSystems.UIBehaviour",
+"com.unity.ugui"
+],
+"2a84a6bd90c7eb594e110c389d93f072": [
+"UnityEngine.EventSystems.StandaloneInputModule",
+"com.unity.ugui"
+],
+"95de5fdc19eb531350f290fd43b9840b": [
+"UnityEngine.EventSystems.RaycasterManager",
+"com.unity.ugui"
+],
+"18ede0699d555f958dc2d10a14d3aa98": [
+"UnityEngine.EventSystems.BaseInput",
+"com.unity.ugui"
+],
+"ad46b554853b2ba993817833c41c1986": [
+"UnityEngine.EventSystems.PointerEventData",
+"com.unity.ugui"
+],
+"8aaef3e9449775789aa490bd1fd76166": [
+"UnityEngine.EventSystems.ExecuteEvents",
+"com.unity.ugui"
+],
+"c01b41a7888bc0cac2d1158b4fc9d047": [
+"UnityEngine.EventSystems.BaseEventData",
+"com.unity.ugui"
+],
+"3058873699f579ca51f62795332a5bf1": [
+"UnityEngine.EventSystems.BaseInputModule",
+"com.unity.ugui"
+],
+"ce516089e71b344673076fd5bdb99f9f": [
+"UnityEngine.EventSystems.AxisEventData",
+"com.unity.ugui"
+],
+"f3f93bf78008e17093a6a1d9f65bd01c": [
+"UnityEngine.EventSystems.EventTrigger",
+"com.unity.ugui"
+],
+"58c4ee398627ffdfdec7be37d4eeaea2": [
+"UnityEngine.EventSystems.Physics2DRaycaster",
+"com.unity.ugui"
+],
+"15b0d9bb91b8dda73b3c36c61ce71801": [
+"UnityEngine.EventSystems.BaseRaycaster",
+"com.unity.ugui"
+],
+"ba2c49586942b2c63eaf5232b4e93bc3": [
+"UnityEngine.EventSystems.EventSystem",
+"com.unity.ugui"
+],
+"598ca59b26b303be9752bcc87e36626e": [
+"UnityEngine.UI.Outline",
+"com.unity.ugui"
+],
+"60ee46d5dd38a32615ba9bd06818cfc9": [
+"UnityEngine.UI.StencilMaterial",
+"com.unity.ugui"
+],
+"abc65ce59ac92e07f2e977ee7ec9e514": [
+"UnityEngine.UI.ClipperRegistry",
+"com.unity.ugui"
+],
+"7fdbd6ed1d07ad3f72997232fb47c3f8": [
+"UnityEngine.UI.DefaultControls",
+"com.unity.ugui"
+],
+"1522d51f2e596a7eb84e5007260f43ac": [
+"UnityEngine.UI.Slider",
+"com.unity.ugui"
+],
+"42a249b5d66a276231949a531ffba72d": [
+"UnityEngine.UI.LayoutRebuilder",
+"com.unity.ugui"
+],
+"69dacd7a039c12e90cde90bbae65247a": [
+"UnityEngine.UI.RectMask2D",
+"com.unity.ugui"
+],
+"4293fd42559bc8bb1c81715179adf536": [
+"UnityEngine.UI.LayoutElement",
+"com.unity.ugui"
+],
+"3cf5a44414476512e00c3e7a2569a919": [
+"UnityEngine.UI.Image",
+"com.unity.ugui"
+],
+"2cbaf7f938a676aaf8fab3181b92a517": [
+"UnityEngine.UI.ScrollRect",
+"com.unity.ugui"
+],
+"31e3e441723fa9c614ef27b5f552039d": [
+"UnityEngine.UI.AnimationTriggers",
+"com.unity.ugui"
+],
+"ddd9b864caa40c9247d3dd144e9da4ed": [
+"UnityEngine.UI.SetPropertyUtility",
+"com.unity.ugui"
+],
+"74695e9ed60b6e8fac91198cb18002f2": [
+"UnityEngine.UI.BaseMeshEffect",
+"com.unity.ugui"
+],
+"04f84fc2003509a5e7e068ec1271cc40": [
+"UnityEngine.UI.Text",
+"com.unity.ugui"
+],
+"6dfc8ec6aebac6665d9781d273993f23": [
+"UnityEngine.UI.CanvasScaler",
+"com.unity.ugui"
+],
+"05c016d84c14605a3609d3fbdec01c12": [
+"UnityEngine.UI.HorizontalOrVerticalLayoutGroup",
+"com.unity.ugui"
+],
+"339a1b5fbf58430287f6f8394827f7dc": [
+"UnityEngine.UI.CanvasUpdateRegistry",
+"com.unity.ugui"
+],
+"8ffc7d923b31b10e81b381e1325ae677": [
+"UnityEngine.UI.GridLayoutGroup",
+"com.unity.ugui"
+],
+"1e953cc61451ee356db3f38ec28ac3df": [
+"UnityEngine.UI.InputField",
+"com.unity.ugui"
+],
+"2384515c9ae30711e42325494eda7f99": [
+"UnityEngine.UI.MultipleDisplayUtilities",
+"com.unity.ugui"
+],
+"dde8f8201029b4e86aaf139ccff2784c": [
+"UnityEngine.UI.Dropdown",
+"com.unity.ugui"
+],
+"86fe8f3fc59dc06ea6b45a1bbee64682": [
+"UnityEngine.UI.GraphicRaycaster",
+"com.unity.ugui"
+],
+"8b6b0933debec03db3ed40115224c1a8": [
+"UnityEngine.UI.RawImage",
+"com.unity.ugui"
+],
+"4a02f8bcc1d46623c3727ffc4a6dd034": [
+"UnityEngine.UI.GraphicRegistry",
+"com.unity.ugui"
+],
+"1789c8c21b2723845f9cf137f61b472e": [
+"UnityEngine.UI.LayoutUtility",
+"com.unity.ugui"
+],
+"f18f2cc2fe71a3a6d76a570588d5047c": [
+"UnityEngine.UI.VerticalLayoutGroup",
+"com.unity.ugui"
+],
+"ebd2e29daf7173be598bde7aa4276f64": [
+"UnityEngine.UI.Toggle",
+"com.unity.ugui"
+],
+"66511f268d0bb548c6c3db4c692e9f14": [
+"UnityEngine.UI.Clipping",
+"com.unity.ugui"
+],
+"18d0a90695249463551c00f45766e642": [
+"UnityEngine.UI.Button",
+"com.unity.ugui"
+],
+"21c7954052da7655d96bff866c2b7662": [
+"UnityEngine.UI.ContentSizeFitter",
+"com.unity.ugui"
+],
+"5b896f1b0f94b4e244daed0592093ede": [
+"UnityEngine.UI.PositionAsUV1",
+"com.unity.ugui"
+],
+"80799e7ff80be9e14a961be2a3154b38": [
+"UnityEngine.UI.AspectRatioFitter",
+"com.unity.ugui"
+],
+"d5fe8fb84cc8130f8d4b20bc63663f8c": [
+"UnityEngine.UI.ReflectionMethodsCache",
+"com.unity.ugui"
+],
+"16c0ec1e295995dd9a2d2df2d7b6cc7e": [
+"UnityEngine.UI.Mask",
+"com.unity.ugui"
+],
+"fa7d9dd370623840f2f729b626984e7b": [
+"UnityEngine.UI.MaskUtilities",
+"com.unity.ugui"
+],
+"599b67b4b6c2b256d9e168494898a2f8": [
+"UnityEngine.UI.Misc",
+"com.unity.ugui"
+],
+"b396737915a223daeea441b269bea1e8": [
+"UnityEngine.UI.Scrollbar",
+"com.unity.ugui"
+],
+"fd15dcd248d61aa7b5dbf8f46b1ba63c": [
+"UnityEngine.UI.ToggleGroup",
+"com.unity.ugui"
+],
+"19fbb4a32b59286cd89b624f52ff7943": [
+"UnityEngine.UI.HorizontalLayoutGroup",
+"com.unity.ugui"
+],
+"4c1650bb209ee26214d4b33859da2eba": [
+"UnityEngine.UI.FontUpdateTracker",
+"com.unity.ugui"
+],
+"6742ece1c05fab02f4ac9a27637ba78c": [
+"UnityEngine.UI.LayoutGroup",
+"com.unity.ugui"
+],
+"10855e1c796e234652732bb098565409": [
+"UnityEngine.UI.Selectable",
+"com.unity.ugui"
+],
+"153af51a5348d544217b3bc1635eeae7": [
+"UnityEngine.UI.RectangularVertexClipper",
+"com.unity.ugui"
+],
+"263dfddf700b8365d946f2304e8a0dac": [
+"UnityEngine.UI.Graphic",
+"com.unity.ugui"
+],
+"3e19c5e95a634b4e8e3485c7b3beda07": [
+"UnityEngine.UI.FontData",
+"com.unity.ugui"
+],
+"57c958f291d8e7aa4aae665c8cf53052": [
+"UnityEngine.UI.VertexHelper",
+"com.unity.ugui"
+],
+"38949104fd622b3a4e7c0138151d0867": [
+"UnityEngine.UI.MaskableGraphic",
+"com.unity.ugui"
+],
+"76ccfb4bfe5eebba5766d6f50f76ae37": [
+"UnityEngine.UI.Shadow",
+"com.unity.ugui"
+],
+"71cfb5a4dcca644da3c7ac051e9ecf5d": [
+"UnityEngine.UIElements.PanelRaycaster",
+"com.unity.ugui"
+],
+"e445825d2994b38fc046b4e6182ba87c": [
+"UnityEngine.UIElements.PanelEventHandler",
+"com.unity.ugui"
+]
+}

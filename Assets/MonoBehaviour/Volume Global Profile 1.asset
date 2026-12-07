@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
+  m_Name: Volume Global Profile 1
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 8f320ea83a0af284c87647a4df120daa, type: 2}
+  - {fileID: 11400000, guid: f2650c0881f06c1439903b229dc5d18e, type: 2}
+  - {fileID: 11400000, guid: c612b58e8f7698a4dac5bb5e322cc2d0, type: 2}
+  - {fileID: 11400000, guid: 30169b08f4d35364b8eded9db14562be, type: 2}
+  - {fileID: 11400000, guid: dd965dd79f32f034c982f3364a68fe0b, type: 2}
+  - {fileID: 11400000, guid: 956fd9ca9913c7b43b8020d702ffc40f, type: 2}
+  - {fileID: 11400000, guid: f9b683e8e77072c459cc7fac4c129a87, type: 2}
+  - {fileID: 11400000, guid: 33bd0cb176f6585448e8e2b867a4ea6a, type: 2}
