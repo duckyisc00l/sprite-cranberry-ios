@@ -1,0 +1,69 @@
+name: recover
+# Skill step U7 for a PC Unity (Mono) build: fetch the game archive from the private
+# `data` release, recover the Unity project with AssetRipper, clean it up for iOS and
+# push it to its own branch (project-sprite). Only reports go to branch r-recover.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: recover
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ github.token }}
+  BUNDLE_ID: com.duckyisc00l.spritecranberry
+  PRODUCT: "Thirstiest Time Of The Year Reimagined"
+  UNITY_VERSION: 2021.3.6f1
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the game from the data release
+        run: |
+          sudo apt-get install -y -q unrar >/dev/null
+          mkdir -p dl out && gh release download data -R "${{ github.repository }}" -D dl
+          mkdir -p game && unrar x -idq -o+ dl/*.rar game/
+          root=$(dirname "$(find game -maxdepth 3 -type d -name '*_Data' | head -1)")
+          echo "game root: $root" | tee out/root.txt
+          python3 -c "import json,sys; json.dump([{'engine':'Unity','game':'sprite','root':sys.argv[1],'backend':'Mono','unity_version':'${UNITY_VERSION}'}], open('out/detect.json','w'))" "$root"
+      - name: Recover with AssetRipper
+        run: bash ci/ripper.sh
+      - name: Clean up for iOS
+        run: |
+          proj="export/sprite/ExportedProject"; echo "PROJ=$proj" >> $GITHUB_ENV
+          python3 ci/recover/cleanup.py "$proj" "$UNITY_VERSION" "$BUNDLE_ID" "$PRODUCT" | tee out/cleanup.md
+          echo "files after cleanup: $(find "$proj" -type f | wc -l), size: $(du -sh "$proj" | cut -f1)" | tee -a out/cleanup.md
+          {
+            echo "## Project survey"
+            echo "scenes:"; find "$proj/Assets" -name '*.unity' | sed "s#$proj/##"
+            echo "render pipeline assets:"; grep -rl "m_RenderPipelineSettings\|HDRenderPipelineAsset" "$proj/Assets" --include=*.asset | sed "s#$proj/##" | head -20
+            echo "materials: $(find "$proj/Assets" -name '*.mat' | wc -l)"
+            echo "shaders: $(find "$proj/Assets" -name '*.shader' | wc -l), dummy shaders: $(grep -rl DummyShaderTextExporter "$proj/Assets" --include=*.shader | wc -l)"
+            echo "shader graphs: $(find "$proj/Assets" -name '*.shadergraph' | wc -l)"
+            echo "visual scripting graphs: $(grep -rl 'Unity.VisualScripting' "$proj/Assets" --include=*.asset | wc -l)"
+            echo "game scripts:"; find "$proj/Assets/Scripts/Assembly-CSharp" "$proj/Assets/Scripts/Assembly-CSharp-firstpass" -name '*.cs' 2>/dev/null | sed "s#$proj/Assets/Scripts/##"
+            echo "packages:"; cat "$proj/Packages/manifest.json"
+          } > out/survey.md
+      - name: Commit the cleaned project to branch project-sprite (never overwrite)
+        run: |
+          br=project-sprite
+          cp -r "$PROJ" /tmp/project
+          cd /tmp/project && git init -q -b "$br" && git config user.name lab-bot && git config user.email lab-bot@users.noreply.github.com
+          printf 'Library/\nTemp/\nObj/\nBuild/\nbuild/\nLogs/\nUserSettings/\n*.csproj\n*.sln\n' > .gitignore
+          find . -type f -size +95M -printf '%P\n' > /tmp/big.txt
+          if [ -s /tmp/big.txt ]; then git lfs install --local >/dev/null; while read -r f; do git lfs track "$f"; done < /tmp/big.txt; fi
+          git add -A && git commit -qm "Recovered project (AssetRipper + cleanup)"
+          if git ls-remote --exit-code "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" "refs/heads/$br" >/dev/null; then
+            br="$br-${{ github.run_number }}"; git branch -m "$br"
+          fi
+          git push -q "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" "$br"
+          echo "project branch: $br" | tee -a "$GITHUB_WORKSPACE/out/cleanup.md"
+      - name: Publish reports to branch r-recover
+        if: always()
+        run: |
+          mkdir -p /tmp/r && cp out/*.md out/*.txt /tmp/r/ 2>/dev/null || true
+          git config user.name lab-bot && git config user.email lab-bot@users.noreply.github.com
+          git checkout --orphan r-recover && git rm -rfq . && rm -rf ci dl game export tools out
+          cp -r /tmp/r/. . && git add -A && git commit -qm "recover ${{ github.run_number }}" && git push -f origin r-recover
