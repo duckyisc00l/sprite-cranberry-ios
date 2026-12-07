@@ -7,7 +7,7 @@ on:
     inputs:
       branch: { description: "Branch holding the Unity project (e.g. project-Play)", default: "" }
       recover_run: { description: "Or: run id of a recover run (artifact recovered-project)", default: "" }
-      mode: { description: "compile, ipa, or sim (build for the iPhone Simulator and run it there)", default: "compile" }
+      mode: { description: "compile, ipa, sim, or both (IPA + Simulator run from ONE Unity export, two Macs at once)", default: "compile" }
       name: { description: "Short name for the IPA", default: "Game" }
       bundle_id: { default: "com.duckyisc00l.game" }
       unity_version: { description: "Blank = the project's own. Use 2022.3.x when Xcode crashes in System.ConsolePal (IL2CPP) on 2021/2022.1-2022.2", default: "" }
@@ -89,6 +89,7 @@ jobs:
           set +e
           method=CI.Build.Compile; [ "${{ inputs.mode }}" != compile ] && method=CI.Build.iOS
           [ "${{ inputs.mode }}" = sim ] && export CI_SIMULATOR=1
+          [ "${{ inputs.mode }}" = both ] && method=CI.Build.iOSBoth   # phone + Simulator projects, one editor session (shaders compiled once)
           # heartbeat: every 2 minutes, what Unity is doing (shader compiles, CI lines), so a slow step shows where the time goes
           ( while sleep 120; do echo "--- $(date +%H:%M) $(grep -c 'Compiling shader' out/unity.log 2>/dev/null) shader compiles; $(tail -1 out/unity.log 2>/dev/null | cut -c1-160)"; done ) &
           beat=$!
@@ -99,7 +100,7 @@ jobs:
           grep -E "error CS[0-9]+" out/unity.log | sed 's#.*/proj/##' | sort -u > out/cs-errors.txt
           echo "C# errors: $(wc -l < out/cs-errors.txt)" | tee -a out/summary.txt
           grep -oE "error CS[0-9]+" out/cs-errors.txt | sort | uniq -c | sort -rn | head -20 | tee -a out/summary.txt
-          grep -E "CI (BUILD|COMPILE) RESULT|Scripts have compiler errors|No valid Unity Editor license" out/unity.log | head -5 | tee -a out/summary.txt
+          grep -E "CI (BUILD|COMPILE) RESULT|Scripts have compiler errors|No valid Unity Editor license" out/unity.log | head -6 | tee -a out/summary.txt
           # Unity exits 0 when scripts don't compile (the build method never runs): fail the job then
           if grep -q "Scripts have compiler errors" out/unity.log; then code=1; echo "failing: scripts have compiler errors" | tee -a out/summary.txt; fi
           grep -E "^CI |CI URP|lab:" out/unity.log | head -60 > out/ci-lines.txt || true
@@ -116,6 +117,10 @@ jobs:
         if: inputs.mode != 'compile'
         uses: actions/upload-artifact@v4
         with: { name: xcode-project, path: proj/build/iOS }
+      - name: Keep the Simulator Xcode project
+        if: inputs.mode == 'both'
+        uses: actions/upload-artifact@v4
+        with: { name: xcode-project-sim, path: proj/build/iOS-sim }
       - name: Keep logs
         if: always()
         uses: actions/upload-artifact@v4
@@ -142,7 +147,7 @@ jobs:
           app=$(find dd/Build/Products -maxdepth 2 -name '*.app' | head -1); cd ..
           lab/ci/sim/run.sh "ios/$app" out/sim 40
       - name: Build unsigned IPA
-        if: inputs.mode == 'ipa'
+        if: inputs.mode == 'ipa' || inputs.mode == 'both'
         run: |
           mkdir -p out; xcodebuild -version | tee out/log.txt
           cd ios
@@ -158,20 +163,51 @@ jobs:
           mkdir -p Payload && cp -R "$app" Payload/ && zip -qry "../${{ inputs.name }}.ipa" Payload
           cd .. && ls -la *.ipa | tee -a out/log.txt
       - name: Publish the IPA as a release
-        if: inputs.mode == 'ipa'
+        if: inputs.mode == 'ipa' || inputs.mode == 'both'
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh release create "${{ inputs.name }}-${{ github.run_number }}" "${{ inputs.name }}.ipa" -R "${{ github.repository }}" --notes "Unsigned IPA (lab test build)." --prerelease
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: ipa-logs, path: out }
+  simbuild:
+    # mode both: the Simulator project builds on a second Mac while the ipa job builds the phone one
+    needs: export
+    if: inputs.mode == 'both'
+    runs-on: macos-15-intel
+    timeout-minutes: 90
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: xcode-project-sim, path: ios }
+      - name: Build for the iPhone Simulator (x86_64; Apple-chip Macs run it through Rosetta)
+        run: |
+          mkdir -p out; cd ios; set +e
+          TERM=dumb xcodebuild -project Unity-iPhone.xcodeproj -scheme Unity-iPhone -configuration Release -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath dd ARCHS=x86_64 ONLY_ACTIVE_ARCH=NO EXCLUDED_ARCHS="" \
+            DEBUG_INFORMATION_FORMAT=dwarf COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO build > ../out/xcodebuild-sim.log 2>&1
+          xc=$?; echo "xcodebuild (simulator) exit $xc" | tee ../out/sim-build.txt; grep -E "error:|\*\* BUILD" ../out/xcodebuild-sim.log | head -30 | tee -a ../out/sim-build.txt
+          [ "$xc" = 0 ] || exit 1
+          app=$(find dd/Build/Products -maxdepth 2 -name '*.app' | head -1)
+          mkdir -p ../sim/Payload && cp -R "$app" ../sim/Payload/ && (cd ../sim && zip -qry app.zip Payload)
+      - uses: actions/upload-artifact@v4
+        with: { name: unity-sim-app, path: sim/app.zip }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: simbuild-logs, path: out }
+  sim:
+    needs: simbuild
+    if: inputs.mode == 'both'
+    uses: ./.github/workflows/fast-sim.yml
+    with:
+      app_artifact: unity-sim-app
+      wait: 60
   publish:
-    needs: [export, ipa]
+    needs: [export, ipa, simbuild, sim]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: { path: art, pattern: "*-logs" }
+        with: { path: art, pattern: "*logs*" }
       - name: Publish logs to branch r-build-${{ inputs.name }}
         run: |
           mkdir -p /tmp/r

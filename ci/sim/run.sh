@@ -15,30 +15,47 @@ command -v timeout > /dev/null || timeout() { local s="$1"; shift; perl -e 'alar
 HERE="$(cd "$(dirname "$0")" && pwd)"
 APP="$1"; OUT="$2"; WAIT="${3:-25}"; STEPS="${4:-}"
 mkdir -p "$OUT"; OUT=$(cd "$OUT" && pwd)   # absolute: the simulator opens --stdout paths from its own folder
+T0=$(date +%s); : > "$OUT/sim-timing.txt"
+PH() { echo "+$(( $(date +%s) - T0 ))s $*" >> "$OUT/sim-timing.txt"; }   # where the time goes (summary at the end)
+PREP=/tmp/simprep   # ci/sim/prep.sh, started in the background at the top of the job, has these ready
+WAITFOR() { [ -d "$PREP" ] || return 1; local i; for i in $(seq 1 "$2"); do [ -f "$PREP/$1" ] && return 0; sleep 1; done; return 1; }
+PH "start"
 BID=$(/usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$APP/Info.plist")
 EXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$APP/Info.plist")
-# newest iOS runtime, first iPhone on it
+# newest iOS runtime, first iPhone on it (or the one ci/sim/prep.sh is booting)
+if [ -f "$PREP/boot.wanted" ] && [ "$(cat "$PREP/boot.wanted" 2>/dev/null)" = "${SIM_DEVICE:-}" ] && WAITFOR boot.done 900; then UDID=$(cat "$PREP/udid"); PH "simulator booted by prep.sh"; PREPBOOT=1; else PREPBOOT=0
 UDID=$(xcrun simctl list devices available -j | SIM_DEVICE="${SIM_DEVICE:-}" python3 -c "
 import json,os,sys,re
 d=json.load(sys.stdin)['devices']; want=os.environ['SIM_DEVICE']
 rts=sorted([k for k in d if 'iOS' in k], key=lambda k:[int(x) for x in re.findall(r'\d+',k)])
-for rt in reversed(rts):
+# Intel Macs boot an older iOS faster (lab: iOS 18.5 in 221 s, iOS 26.2 in 363 s); Apple-chip Macs the newest
+# (56 s vs 67 s). SIM_RUNTIME=newest|oldest overrides.
+order=os.environ.get('SIM_RUNTIME') or ('oldest' if os.uname().machine=='x86_64' else 'newest')
+for rt in (rts if order=='oldest' else list(reversed(rts))):
     ph=[x for x in d[rt] if x['name'].startswith('iPhone') and want in x['name']]
     if ph: print(ph[-1]['udid']); break")
+fi
 NAME=$(xcrun simctl list devices | grep "$UDID" | head -1 | sed 's/ (.*//' | xargs)
 { echo "app: $BID ($EXE)"; echo "simulator: $NAME $UDID"; file "$APP/$EXE" | sed 's/.*: //'; } | tee "$OUT/sim.md"
 # The simulator refuses to open a completely unsigned app ("denied by service delegate (SBMainWorkspace)"):
 # give it a free local ad-hoc signature (frameworks first, then the app). This changes nothing on a phone build.
 find "$APP" -depth \( -name '*.framework' -o -name '*.dylib' -o -name '*.appex' \) -exec codesign --force --sign - --timestamp=none {} \; 2>/dev/null
 codesign --force --sign - --timestamp=none "$APP" 2>&1 | tail -1
+PH "signed"
+if [ "$PREPBOOT" = 0 ]; then
 xcrun simctl boot "$UDID" 2>/dev/null; xcrun simctl bootstatus "$UDID" -b > /dev/null
 # skip iOS's one-time "slide to type" keyboard tip: it covers the keyboard and AXe can't tap it (another process)
 for dom in com.apple.keyboard.ContinuousPath com.apple.Preferences; do
   xcrun simctl spawn "$UDID" defaults write "$dom" DidShowContinuousPathIntroduction -bool true 2>/dev/null
   xcrun simctl spawn "$UDID" defaults write "$dom" KeyboardContinuousPathEnabled -bool false 2>/dev/null; done
+fi
 export SIMCTL_CHILD_NSUnbufferedIO=YES   # passed to the app: Foundation output not held back
-sleep 15   # let the home screen finish starting, or the first launch is refused too
+# let the home screen finish starting, or the first launch is refused too (not needed if it booted long ago)
+since=15; [ "$PREPBOOT" = 1 ] && since=$(( $(date +%s) - $(cat "$PREP/boot.done") ))
+[ "$since" -lt 15 ] && sleep $(( 15 - since ))
+PH "booted, home screen up"
 xcrun simctl install "$UDID" "$APP" || { echo "INSTALL FAILED" | tee -a "$OUT/sim.md"; exit 1; }
+PH "installed"
 before=$(date +%s)
 for try in 1 2 3; do
   if [ "$try" = 1 ]; then args=(--terminate-running-process --stdout="$OUT/sim-console.log" --stderr="$OUT/sim-console.log")
@@ -57,22 +74,30 @@ for try in 1 2 3; do
       --predicate "eventMessage CONTAINS[c] '$BID' OR eventMessage CONTAINS[c] '$EXE'" 2>/dev/null | grep -viE "^Timestamp" | tail -40 >> "$OUT/sim.md"
   fi
 done
+PH "launched"
 prev=0   # screenshots at 5 s, halfway and at the end
 for t in 5 $(( WAIT / 2 )) $WAIT; do
   [ "$t" -gt "$prev" ] || continue; sleep $(( t - prev )); prev=$t
   xcrun simctl io "$UDID" screenshot "$OUT/sim-${t}s.png" > /dev/null 2>&1
 done
+PH "watched ${WAIT}s"
 SN=0; SF=0; EP=0; EF=0   # steps done / failed, expects passed / failed
 if [ -n "$STEPS" ] && [ -f "$STEPS" ]; then
   # input: AXe (cameroncooke/AXe, one ready-built program). Meta's idb is not used: no build for older Macs.
   # SIM_AXE_VERSION=v1.6.0: a landscape-only game is drawn turned on the portrait screen, and AXe 1.7+ then fails
   # ("screenshot probing failed for a landscape accessibility frame") or moves the point. 1.6.0 taps the raw
   # portrait screen points, and % steps are then of the portrait screen.
-  if [ -n "${SIM_AXE_VERSION:-}" ]; then
+  if WAITFOR axe.done 300 && [ -s "$PREP/axe.path" ] && [ "$(cat "$PREP/axe.version" 2>/dev/null)" = "${SIM_AXE_VERSION:-latest}" ]; then
+    export PATH="$(dirname "$(cat "$PREP/axe.path")"):$PATH"   # downloaded by prep.sh while the app was building
+  elif [ -n "${SIM_AXE_VERSION:-}" ]; then
     mkdir -p /tmp/axe1 && ( cd /tmp/axe1 && gh release download "$SIM_AXE_VERSION" -R cameroncooke/AXe -p '*.tar.gz' --clobber \
       && for t in *.tar.gz; do tar xzf "$t"; done ) > "$OUT/input-install.log" 2>&1
     ab=$(find /tmp/axe1 -type f -name axe -perm -u+x | head -1)
     if [ -n "$ab" ]; then export PATH="$(dirname "$ab"):$PATH"; else echo "AXe $SIM_AXE_VERSION not found; using the newest" >> "$OUT/sim.md"; fi
+  fi
+  if ! command -v axe > /dev/null; then   # the newest release: a ready-built program, seconds instead of Homebrew's minutes
+    mkdir -p /tmp/axe2 && ( cd /tmp/axe2 && gh release download -R cameroncooke/AXe -p '*.tar.gz' --clobber && for t in *.tar.gz; do tar xzf "$t"; done ) >> "$OUT/input-install.log" 2>&1
+    ab=$(find /tmp/axe2 -type f -name axe -perm -u+x | head -1); [ -n "$ab" ] && "$ab" --version > /dev/null 2>&1 && export PATH="$(dirname "$ab"):$PATH"
   fi
   if ! command -v axe > /dev/null; then
     # no brew self-update (it can take minutes); one retry: a busy runner sometimes stalls the first install
@@ -80,6 +105,7 @@ if [ -n "$STEPS" ] && [ -f "$STEPS" ]; then
       HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_CLEANUP=1 timeout 480 bash -c 'brew tap cameroncooke/axe && { brew trust cameroncooke/axe 2>/dev/null || true; } && brew install cameroncooke/axe/axe' >> "$OUT/input-install.log" 2>&1
     done
   fi
+  PH "input tool ready"
   echo "## input steps" >> "$OUT/sim.md"
   if ! command -v axe > /dev/null; then
     echo "AXe didn't install (see input-install.log): steps skipped" >> "$OUT/sim.md"; SF=1
@@ -178,14 +204,17 @@ if [ -n "$STEPS" ] && [ -f "$STEPS" ]; then
       esac
     done 3< "$STEPS"
     sleep 1; kill -INT $REC 2>/dev/null; wait $REC 2>/dev/null; rm -f "$OUT/ui-now.json"
+    PH "steps done"
     # recording -> frames (AVFoundation, through a small Swift script: no ffmpeg on GitHub's Macs) -> GIF + contact sheet.
     # The full-size .mov is too big to keep (180 MB for a few minutes): a small .mp4 copy is kept instead.
     rm -rf /tmp/simframes; mkdir -p /tmp/simframes
-    [ -s "$OUT/sim-steps.mov" ] && timeout 240 swift "$HERE/frames.swift" "$OUT/sim-steps.mov" /tmp/simframes 24 >> "$OUT/record.log" 2>&1
+    if WAITFOR frames.done 120 && [ -x "$PREP/frames" ]; then FR=("$PREP/frames"); else FR=(swift "$HERE/frames.swift"); fi   # compiled by prep.sh
+    [ -s "$OUT/sim-steps.mov" ] && timeout 240 "${FR[@]}" "$OUT/sim-steps.mov" /tmp/simframes 24 >> "$OUT/record.log" 2>&1
     [ -s "$OUT/sim-steps.mov" ] && timeout 240 avconvert --preset PresetLowQuality --source "$OUT/sim-steps.mov" --output "$OUT/sim-steps.mp4" >> "$OUT/record.log" 2>&1
     rm -f "$OUT/sim-steps.mov"
-    python3 -m venv /tmp/pilv > /dev/null 2>&1 && timeout 180 /tmp/pilv/bin/pip install -q pillow > /dev/null 2>&1
-    /tmp/pilv/bin/python - "$OUT" /tmp/simframes <<'PY' >> "$OUT/record.log" 2>&1
+    if WAITFOR pil.done 120 && [ -x "$PREP/pil/bin/python" ]; then PY="$PREP/pil/bin/python"   # set up by prep.sh
+    else python3 -m venv /tmp/pilv > /dev/null 2>&1 && timeout 180 /tmp/pilv/bin/pip install -q pillow > /dev/null 2>&1; PY=/tmp/pilv/bin/python; fi
+    "$PY" - "$OUT" /tmp/simframes <<'PY' >> "$OUT/record.log" 2>&1
 import glob, os, sys
 from PIL import Image
 out, fr = sys.argv[1], sys.argv[2]
@@ -202,6 +231,7 @@ if ims:
     sheet.save(out + "/sim-sheet.png")
     print("frames:", len(fs), "from", "recording" if fs[0].startswith(fr) else "screenshots")
 PY
+    PH "recording turned into GIF and contact sheet"
     [ -s "$OUT/sim-sheet.png" ] && echo "recording: sim-steps.mp4, sim-steps.gif, sim-sheet.png (contact sheet; $(tail -1 "$OUT/record.log"))" >> "$OUT/sim.md"
   fi
   [ "$SF" -gt 0 ] && { echo "## input errors (last lines)" >> "$OUT/sim.md"; tail -8 "$OUT/input.log" >> "$OUT/sim.md" 2>/dev/null; }
@@ -238,6 +268,8 @@ python3 "$HERE/ui.py" errors "$OUT/sim-console.log" "$OUT/sim-applog.log" >> "$O
 echo "## last lines of the app's output" >> "$OUT/sim.md"
 tail -40 "$OUT/sim-console.log" >> "$OUT/sim.md" 2>/dev/null
 echo "## app's system log (last lines, full in sim-applog.log)" >> "$OUT/sim.md"; tail -25 "$OUT/sim-applog.log" >> "$OUT/sim.md"
+PH "logs read, done"
+{ echo "## where the time went"; cat "$OUT/sim-timing.txt"; [ -f "$PREP/prep.log" ] && { echo "### prep.sh (background, from job start)"; cat "$PREP/prep.log"; }; } >> "$OUT/sim.md"
 # one summary line at the top of sim.md
 crashes=$(grep -c '^## crash report' "$OUT/sim.md")
 running=$( [ "$ok" = 0 ] && echo 'still running' || echo 'NOT running')
