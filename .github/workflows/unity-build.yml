@@ -21,7 +21,7 @@ jobs:
   export:
     # Unity 2022 needs libxml2.so.2, which ubuntu-latest (26.04) dropped.
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 330   # first import ~1 h, shaders, IL2CPP conversion; GitHub's limit is 360
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -49,11 +49,12 @@ jobs:
           if [ -n "${{ inputs.unity_version }}" ]; then echo "upgrading $v -> ${{ inputs.unity_version }}"; v="${{ inputs.unity_version }}"; fi
           echo "UNITY_VERSION=$v" >> $GITHUB_ENV; echo "Unity $v"
           mkdir -p proj/Assets/Editor/CI out && cp ci/unity/Build.cs proj/Assets/Editor/CI/ && cp ci/urp/UrpSetup.cs proj/Assets/Editor/CI/
-      - name: Cache Unity's import cache (Library)
-        uses: actions/cache@v4
+      - name: Restore Unity's import cache (Library)
+        id: libcache
+        uses: actions/cache/restore@v4
         with:
           path: proj/Library
-          key: library-${{ inputs.name }}-${{ env.UNITY_VERSION }}-${{ hashFiles('proj/Packages/manifest.json') }}
+          key: library-${{ inputs.name }}-${{ env.UNITY_VERSION }}-${{ github.sha }}
           restore-keys: library-${{ inputs.name }}-${{ env.UNITY_VERSION }}-
       - name: Install Unity (first try; Hub often crashes on its first start)
         continue-on-error: true
@@ -66,6 +67,21 @@ jobs:
       - name: Activate Unity Personal license
         uses: RageAgainstThePixel/activate-unity-license@v2
         with: { license: personal, username: "${{ secrets.UNITY_EMAIL }}", password: "${{ secrets.UNITY_PASSWORD }}" }
+      - name: Import and compile (saves the import cache even if the build later fails or times out)
+        if: inputs.mode != 'compile'
+        timeout-minutes: 150
+        run: |
+          set +e
+          "$UNITY_EDITOR_PATH" -batchmode -nographics -projectPath "$PWD/proj" -buildTarget iOS \
+            -executeMethod CI.Build.Compile -logFile out/import.log
+          echo "import exit $?"; grep -E "CI COMPILE RESULT|CI URP" out/import.log | head -20
+          exit 0
+      - name: Save Unity's import cache
+        if: inputs.mode != 'compile' && always()
+        uses: actions/cache/save@v4
+        with:
+          path: proj/Library
+          key: library-${{ inputs.name }}-${{ env.UNITY_VERSION }}-${{ github.sha }}-${{ github.run_id }}
       - name: Unity (${{ inputs.mode }})
         env:
           CI_BUNDLE_ID: ${{ inputs.bundle_id }}

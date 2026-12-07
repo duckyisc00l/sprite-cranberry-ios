@@ -41,6 +41,10 @@ namespace CI
             var bundle = System.Environment.GetEnvironmentVariable("CI_BUNDLE_ID");
             if (!string.IsNullOrEmpty(bundle)) PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.iOS, bundle);
             PlayerSettings.iOS.targetOSVersionString = "15.0";
+            // IL2CPP "Faster (smaller) builds": shares generic code, so the C++ conversion and
+            // the Xcode compile take much less time (property exists from 2021.2; set it by name)
+            var cg = typeof(EditorUserBuildSettings).GetProperty("il2CppCodeGeneration");
+            if (cg != null) { cg.SetValue(null, System.Enum.Parse(cg.PropertyType, "OptimizeSize")); Debug.Log("CI: IL2CPP code generation OptimizeSize"); }
             PlayerSettings.iOS.appleEnableAutomaticSigning = false;
             if (System.Environment.GetEnvironmentVariable("CI_SIMULATOR") == "1")
             {
