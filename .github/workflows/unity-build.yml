@@ -26,6 +26,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL; df -h / | tail -1
+      - name: libssl 1.1 for Unity 2021's script compiler (.NET 5 aborts with "No usable version of libssl was found" on Ubuntu 24.04)
+        run: |
+          curl -fsSL -o /tmp/libssl1.1.deb http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb \
+            || curl -fsSL -o /tmp/libssl1.1.deb http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.24_amd64.deb
+          sudo dpkg -i /tmp/libssl1.1.deb && ls /usr/lib/x86_64-linux-gnu/libssl.so.1.1
       - name: Get the project (branch)
         if: inputs.branch != ''
         uses: actions/checkout@v4
