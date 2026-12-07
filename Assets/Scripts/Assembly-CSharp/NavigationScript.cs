@@ -552,7 +552,7 @@ public class NavigationScript : MonoBehaviour
 
 	private void Update()
 	{
-		if (Input.GetKeyDown(KeyCode.F) && appExtras.dontMenu)
+		if (TInput.GetKeyDown(KeyCode.F) && appExtras.dontMenu)
 		{
 			PlayerPrefs.SetInt("waitFor", 1);
 		}

@@ -201,30 +201,30 @@ public class Adjustments : MonoBehaviour
 		sensLable.GetComponent<TextMeshProUGUI>().text = sens.ToString();
 		bool over = up.GetComponent<PublicHover>().over;
 		bool over2 = down.GetComponent<PublicHover>().over;
-		if ((Input.GetMouseButtonDown(0) & over) || (buttonA & over))
+		if ((TInput.GetMouseButtonDown(0) & over) || (buttonA & over))
 		{
 			UseSensUp();
 		}
-		if ((Input.GetMouseButtonDown(0) & over2) || (buttonA & over2))
+		if ((TInput.GetMouseButtonDown(0) & over2) || (buttonA & over2))
 		{
 			UseSensDown();
 		}
 		lockLable.GetComponent<TextMeshProUGUI>().text = (fpsLocked ? "ON" : "OFF");
 		bool over3 = lockBtn.GetComponent<PublicHover>().over;
-		if ((Input.GetMouseButtonDown(0) & over3) || (buttonA & over3))
+		if ((TInput.GetMouseButtonDown(0) & over3) || (buttonA & over3))
 		{
 			UseFpsLock();
 		}
 		modeLable.GetComponent<TextMeshProUGUI>().text = ((modeIndex == 0) ? "EASY" : ((modeIndex == 1) ? "MEDIUM" : "HARD"));
 		bool over4 = modeBtn.GetComponent<PublicHover>().over;
-		if ((Input.GetMouseButtonDown(0) & over4) || (buttonA & over4))
+		if ((TInput.GetMouseButtonDown(0) & over4) || (buttonA & over4))
 		{
 			UseMode();
 		}
 		forestName = (forestUnlocked ? "FOREST" : "FOREST (LOCKED)");
 		levelLable.GetComponent<TextMeshProUGUI>().text = ((levelIndex == 1) ? "HOME" : forestName);
 		bool over5 = levelBtn.GetComponent<PublicHover>().over;
-		if ((Input.GetMouseButtonDown(0) & over5) || (buttonA & over5))
+		if ((TInput.GetMouseButtonDown(0) & over5) || (buttonA & over5))
 		{
 			UseLevel();
 		}

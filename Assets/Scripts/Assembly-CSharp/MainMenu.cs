@@ -132,12 +132,12 @@ public class MainMenu : MonoBehaviour
 	private void Update()
 	{
 		levelIndex = PlayerPrefs.GetInt("levelIndex", 1);
-		cameraMain.transform.localPosition = Vector3.Lerp(cameraMain.transform.localPosition, Vector3.forward * (Input.mousePosition.x - (float)(Screen.width / 2)) / 1875f + Vector3.left * (Input.mousePosition.y - (float)(Screen.width / 2)) / 1250f, 0.1f);
+		cameraMain.transform.localPosition = Vector3.Lerp(cameraMain.transform.localPosition, Vector3.forward * (TInput.mousePosition.x - (float)(Screen.width / 2)) / 1875f + Vector3.left * (TInput.mousePosition.y - (float)(Screen.width / 2)) / 1250f, 0.1f);
 		if (notAllow)
 		{
 			return;
 		}
-		if (Physics.Raycast(cameraMain.ScreenPointToRay(Input.mousePosition), out var hitInfo, (int)layer) && hitInfo.collider.CompareTag("FantaButton"))
+		if (Physics.Raycast(cameraMain.ScreenPointToRay(TInput.mousePosition), out var hitInfo, (int)layer) && hitInfo.collider.CompareTag("FantaButton"))
 		{
 			soda = hitInfo.collider.gameObject;
 			DoSound();
@@ -164,7 +164,7 @@ public class MainMenu : MonoBehaviour
 			{
 				buttons[buttonIndex].transform.localPosition = Vector3.Lerp(buttons[buttonIndex].transform.localPosition, base.transform.up * valueTo, smooth);
 			}
-			if (Input.GetMouseButtonDown(0) && soda == buttons[i])
+			if (TInput.GetMouseButtonDown(0) && soda == buttons[i])
 			{
 				StartCoroutine(FireButton(buttons[i]));
 			}

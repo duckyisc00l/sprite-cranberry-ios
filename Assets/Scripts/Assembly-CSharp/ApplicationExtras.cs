@@ -47,11 +47,11 @@ public class ApplicationExtras : MonoBehaviour
 
 	private void Update()
 	{
-		if (Input.GetKeyDown(KeyCode.Escape) && !dontMenu)
+		if (TInput.GetKeyDown(KeyCode.Escape) && !dontMenu)
 		{
 			SceneManager.LoadScene(0);
 		}
-		if (ctrlDown && shiftDown && Input.GetKeyDown(KeyCode.R))
+		if (ctrlDown && shiftDown && TInput.GetKeyDown(KeyCode.R))
 		{
 			if (dontMenu)
 			{
@@ -66,19 +66,19 @@ public class ApplicationExtras : MonoBehaviour
 				PlayerPrefs.DeleteAll();
 			}
 		}
-		if (Input.GetKeyDown(KeyCode.LeftControl))
+		if (TInput.GetKeyDown(KeyCode.LeftControl))
 		{
 			ctrlDown = true;
 		}
-		if (Input.GetKeyUp(KeyCode.LeftControl))
+		if (TInput.GetKeyUp(KeyCode.LeftControl))
 		{
 			ctrlDown = false;
 		}
-		if (Input.GetKeyDown(KeyCode.LeftShift))
+		if (TInput.GetKeyDown(KeyCode.LeftShift))
 		{
 			shiftDown = true;
 		}
-		if (Input.GetKeyUp(KeyCode.LeftShift))
+		if (TInput.GetKeyUp(KeyCode.LeftShift))
 		{
 			shiftDown = false;
 		}

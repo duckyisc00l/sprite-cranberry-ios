@@ -61,7 +61,7 @@ public class FantaGun : MonoBehaviour
 
 	private void Update()
 	{
-		if ((Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0) || buttonRT) && !deb)
+		if ((TInput.GetKeyDown(KeyCode.Space) || TInput.GetMouseButtonDown(0) || buttonRT) && !deb)
 		{
 			StartCoroutine(FireAnim());
 		}

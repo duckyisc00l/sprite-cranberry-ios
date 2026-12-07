@@ -97,7 +97,7 @@ public class Fanta : MonoBehaviour
 		{
 			shaken = true;
 		}
-		if (Input.GetMouseButtonDown(1) || buttonY)
+		if (TInput.GetMouseButtonDown(1) || buttonY)
 		{
 			if (shaken)
 			{
@@ -107,7 +107,7 @@ public class Fanta : MonoBehaviour
 			countShake++;
 			shaken = countShake > Random.Range(5, 11);
 		}
-		if (Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0) || buttonRT)
+		if (TInput.GetKeyDown(KeyCode.Space) || TInput.GetMouseButtonDown(0) || buttonRT)
 		{
 			StartCoroutine(ThrowFanta());
 		}

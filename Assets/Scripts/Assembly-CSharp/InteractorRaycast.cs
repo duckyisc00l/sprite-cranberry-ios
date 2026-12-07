@@ -53,7 +53,7 @@ public class InteractorRaycast : MonoBehaviour
 			if ((bool)hitInfo.collider.GetComponent<InteractEvent>())
 			{
 				pointer.SetActive(value: false);
-				if (Input.GetKeyDown(keyAction) || buttonX || (clickAction && Input.GetMouseButtonDown(0)))
+				if (TInput.GetKeyDown(keyAction) || buttonX || (clickAction && TInput.GetMouseButtonDown(0)))
 				{
 					hitInfo.collider.GetComponent<InteractEvent>().Event.Invoke();
 				}

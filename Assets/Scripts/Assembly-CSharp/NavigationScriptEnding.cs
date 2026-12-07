@@ -544,7 +544,7 @@ public class NavigationScriptEnding : MonoBehaviour
 
 	private void Update()
 	{
-		if (Input.GetKeyDown(KeyCode.F) && appExtras.dontMenu)
+		if (TInput.GetKeyDown(KeyCode.F) && appExtras.dontMenu)
 		{
 			skinnedMesh.enabled = true;
 			PlayerPrefs.SetInt("diedGun", 0);

@@ -43,7 +43,7 @@ public class Flashlight : MonoBehaviour
 
 	private void Update()
 	{
-		if (Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0) || buttonRT)
+		if (TInput.GetKeyDown(KeyCode.Space) || TInput.GetMouseButtonDown(0) || buttonRT)
 		{
 			audioSrc.clip = toggleSounds[Random.Range(0, toggleSounds.Count)];
 			audioSrc.Play();

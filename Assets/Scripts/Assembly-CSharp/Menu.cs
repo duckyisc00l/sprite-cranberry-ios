@@ -57,7 +57,7 @@ public class Menu : MonoBehaviour
 
 	private void Update()
 	{
-		if ((Input.GetKeyDown(KeyCode.Space) || buttonA) && death)
+		if ((TInput.GetKeyDown(KeyCode.Space) || buttonA) && death)
 		{
 			SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
 		}

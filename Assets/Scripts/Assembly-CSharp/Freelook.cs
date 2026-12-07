@@ -56,7 +56,7 @@ public class Freelook : MonoBehaviour
 		{
 			if (!usingGamepad)
 			{
-				mouseDelta += new Vector2(Input.GetAxis("Mouse X"), Input.GetAxis("Mouse Y")) * sens;
+				mouseDelta += new Vector2(TInput.GetAxis("Mouse X"), TInput.GetAxis("Mouse Y")) * sens;
 				mouseDelta.y = Mathf.Clamp(mouseDelta.y, -75f, 75f);
 				Vector2 vector = new Vector2(Mathf.LerpAngle(base.transform.localEulerAngles.x, 0f - mouseDelta.y, smooth), Mathf.LerpAngle(body.transform.localEulerAngles.y, mouseDelta.x, smooth));
 				base.transform.localRotation = Quaternion.AngleAxis(vector.x, Vector2.right);

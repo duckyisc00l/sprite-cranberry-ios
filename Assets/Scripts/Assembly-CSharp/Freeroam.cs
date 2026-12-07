@@ -91,7 +91,7 @@ public class Freeroam : MonoBehaviour
 		if (!(Time.timeScale < 1f))
 		{
 			Sprint();
-			move = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
+			move = new Vector2(TInput.GetAxisRaw("Horizontal"), TInput.GetAxisRaw("Vertical"));
 			moving = move.magnitude > 0f;
 			Vector3 normalized = (base.transform.forward * move.y + base.transform.right * move.x).normalized;
 			controller.Move(normalized * speed * Time.deltaTime);
@@ -110,7 +110,7 @@ public class Freeroam : MonoBehaviour
 
 	private void sprint()
 	{
-		if (Input.GetKeyDown(KeyCode.LeftShift) || buttonLTDown)
+		if (TInput.GetKeyDown(KeyCode.LeftShift) || buttonLTDown)
 		{
 			if (!moving || move.y < 0f)
 			{
@@ -119,7 +119,7 @@ public class Freeroam : MonoBehaviour
 			shiftDown = true;
 			DoSprint(true);
 		}
-		if (Input.GetKeyUp(KeyCode.LeftShift) || buttonLTUp)
+		if (TInput.GetKeyUp(KeyCode.LeftShift) || buttonLTUp)
 		{
 			shiftDown = false;
 			DoSprint(false);

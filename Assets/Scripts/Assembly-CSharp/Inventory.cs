@@ -112,15 +112,15 @@ public class Inventory : MonoBehaviour
 			}
 		}
 		CheckNull();
-		if (Input.GetKeyDown(KeyCode.Alpha1))
+		if (TInput.GetKeyDown(KeyCode.Alpha1))
 		{
 			SetSlot(0);
 		}
-		if (Input.GetKeyDown(KeyCode.Alpha2))
+		if (TInput.GetKeyDown(KeyCode.Alpha2))
 		{
 			SetSlot(1);
 		}
-		if (Input.mouseScrollDelta.y > 0f || buttonUp)
+		if (TInput.mouseScrollDelta.y > 0f || buttonUp)
 		{
 			scrollIndex++;
 			if (scrollIndex > max)
@@ -129,7 +129,7 @@ public class Inventory : MonoBehaviour
 			}
 			SetSlot(scrollIndex);
 		}
-		if (Input.mouseScrollDelta.y < 0f || buttonDown)
+		if (TInput.mouseScrollDelta.y < 0f || buttonDown)
 		{
 			if (scrollIndex == max)
 			{
@@ -145,7 +145,7 @@ public class Inventory : MonoBehaviour
 			}
 			SetSlot(scrollIndex);
 		}
-		if (Input.GetMouseButtonDown(2) || buttonB)
+		if (TInput.GetMouseButtonDown(2) || buttonB)
 		{
 			SetSlot(scrollIndex);
 		}
