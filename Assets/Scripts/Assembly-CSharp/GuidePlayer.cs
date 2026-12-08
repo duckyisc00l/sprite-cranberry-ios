@@ -23,6 +23,7 @@ public class GuidePlayer : MonoBehaviour
 
 	public void AssignNew(string str, int index)
 	{
+		str = TouchControls.Touchify(str);   // iPhone port: name the touch buttons, not PC keys
 		switch (index)
 		{
 		case 1:
