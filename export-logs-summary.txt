@@ -1,0 +1,37 @@
+unity exit 0
+C# errors: 0
+CI BUILD RESULT: Succeeded errors=1 (phone, 118 s)
+CI BUILD RESULT: Succeeded errors=1 (Simulator, 80 s)
+CI BUILD ERROR [Preprocess Player]: MissingReferenceException: The variable m_AtlasTextures of TMP_FontAsset doesn't exist anymore.
+You probably need to reassign the m_AtlasTextures variable of the 'TMP_FontAsset' script in the inspector.
+CI.Build:Export (bool,string) (at Assets/Editor/CI/Build.cs:148)
+CI.Build:iOSBoth () (at Assets/Editor/CI/Build.cs:110)
+
+(Filename: Assets/Editor/CI/Build.cs Line: 148)
+
+CI BUILD RESULT: Succeeded errors=1 (phone, 118 s)
+CI.Build:Export (bool,string) (at Assets/Editor/CI/Build.cs:149)
+CI.Build:iOSBoth () (at Assets/Editor/CI/Build.cs:110)
+
+(Filename: Assets/Editor/CI/Build.cs Line: 149)
+
+EditorUserBuildSettings.il2CppCodeGeneration is obsolete. Please use PlayerSettings.SetIl2CppCodeGeneration and PlayerSettings.GetIl2CppCodeGeneration instead.
+--
+CI BUILD ERROR [Preprocess Player]: MissingReferenceException: The variable m_AtlasTextures of TMP_FontAsset doesn't exist anymore.
+You probably need to reassign the m_AtlasTextures variable of the 'TMP_FontAsset' script in the inspector.
+CI.Build:Export (bool,string) (at Assets/Editor/CI/Build.cs:148)
+CI.Build:iOSBoth () (at Assets/Editor/CI/Build.cs:111)
+
+(Filename: Assets/Editor/CI/Build.cs Line: 148)
+
+CI BUILD RESULT: Succeeded errors=1 (Simulator, 80 s)
+CI.Build:Export (bool,string) (at Assets/Editor/CI/Build.cs:149)
+CI.Build:iOSBoth () (at Assets/Editor/CI/Build.cs:111)
+
+(Filename: Assets/Editor/CI/Build.cs Line: 149)
+
+[PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-runner-notifications channel disconnected successfully.

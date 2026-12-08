@@ -1,0 +1,150 @@
+24:[Licensing::Module] Error: Access token is unavailable; failed to update
+25-[Licensing::Client] Successfully updated license
+26-[Licensing::Client] Successfully resolved entitlement details
+27-[Licensing::Module] Serial number assigned to: "F4-JH8B-XEFD-84YN-M5Q4-XXXX"
+143:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+144:ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+145:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+146:ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+147:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+148:ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+149-ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+150:FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+151-Forced to initialize FMOD to to the device driver's system output rate 48000, this may impact performance and/or give inconsistent experiences compared to selected sample rate 48000
+152-ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+153:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+154:ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+155:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+156:ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+157:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+158:ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+159-ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+160:FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+161-FMOD initialized on nosound output
+162-[Subsystems] No new subsystems found in resolved package list.
+163-Package Manager log level set to [2]
+2087:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(11,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+2088:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(13,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+2089:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+2090:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,55): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+2091:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(7,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+2092-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Converters/XDocumentTypeWrapper.cs(17,25): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+2093-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Linq/JContainer.cs(420,33): warning CS0436: The type 'NotNullWhenAttribute' in '/home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Assets/Scripts/Newtonsoft.Json/System/Diagnostics/CodeAnalysis/NotNullWhenAttribute.cs' conflicts with the imported type 'NotNullWhenAttribute' in 'mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089'. Using the type defined in '/home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Assets/Scripts/Newtonsoft.Json/System/Diagnostics/CodeAnalysis/NotNullWhenAttribute.cs'.
+2094:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(11,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+2095-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataGetter.cs(5,59): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+2096-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataSetter.cs(3,71): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+2097-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Converters/XDocumentWrapper.cs(37,21): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3812:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(11,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3813:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(13,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3814:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3815:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,55): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3816:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(7,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3817-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Converters/XDocumentTypeWrapper.cs(17,25): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3818-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Linq/JContainer.cs(420,33): warning CS0436: The type 'NotNullWhenAttribute' in '/home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Assets/Scripts/Newtonsoft.Json/System/Diagnostics/CodeAnalysis/NotNullWhenAttribute.cs' conflicts with the imported type 'NotNullWhenAttribute' in 'mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089'. Using the type defined in '/home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Assets/Scripts/Newtonsoft.Json/System/Diagnostics/CodeAnalysis/NotNullWhenAttribute.cs'.
+3819:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(11,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3820-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataGetter.cs(5,59): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3821-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataSetter.cs(3,71): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3822-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Converters/XDocumentWrapper.cs(37,21): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+5409:UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+5410:UnityEngine.DebugLogHandler:LogException(Exception, Object)
+5411:UnityEngine.Logger:LogException(Exception, Object)
+5412:UnityEngine.Debug:LogException(Exception)
+5413-UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair(List`1, Action`1, List`1, Action`1, Boolean) (at /home/bokken/build/output/unity/unity/Editor/Mono/BuildPipeline/BuildPipelineInterfaces.cs:478)
+5414-UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess(BuildReport) (at /home/bokken/build/output/unity/unity/Editor/Mono/BuildPipeline/BuildPipelineInterfaces.cs:497)
+5415-UnityEditor.BuildPipeline:BuildPlayerInternalNoCheck(String[], String, String, BuildTargetGroup, BuildTarget, Int32, BuildOptions, String[], Boolean)
+7583:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(11,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+7584:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(13,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+7585:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+7586:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,55): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+7587:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(7,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+7588:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(11,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+7589-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataGetter.cs(5,59): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+7590-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataSetter.cs(3,71): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+7591-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Utilities/StringUtils.cs(51,87): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+8730:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(11,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+8731:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(13,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+8732:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+8733:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,55): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+8734:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(7,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+8735:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(11,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+8736-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataGetter.cs(5,59): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+8737-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataSetter.cs(3,71): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+8738-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Utilities/StringUtils.cs(51,87): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+18072:[  93/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/WindowsGames/Include/C/Baselib_ErrorState.inl.h
+18073:[  94/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Android/Include/C/Baselib_ErrorState.inl.h
+18074-[  95/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/bdwgc/extra/pcr_interface.c
+18075-[  96/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Include/C/Internal/Baselib_Semaphore_FutexBased.inl.h
+18076-[  97/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Windows/Include/C/Baselib_FileIO.inl.h
+18077:[  98/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Windows/Include/C/Baselib_ErrorState.inl.h
+18078-[  99/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Windows/Include/C/Baselib_DynamicLibrary.inl.h
+18079-[ 100/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Windows/Include/BaselibPlatformSpecificEnvironment.h
+18080-[ 101/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/WebGL/Include/C/Baselib_ThreadLocalStorage.inl.h
+18082:[ 103/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/WebGL/Include/C/Baselib_ErrorState.inl.h
+18083-[ 104/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/WindowsGames/Include/C/Baselib_DynamicLibrary.inl.h
+18084-[ 105/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/WindowsGames/Include/BaselibPlatformSpecificEnvironment.h
+18085-[ 106/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Windows/Include/C/Baselib_ThreadLocalStorage.inl.h
+18106:[ 127/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Linux/Include/C/Baselib_ErrorState.inl.h
+18107-[ 128/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Linux/Include/C/Baselib_DynamicLibrary.inl.h
+18108-[ 129/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Linux/Include/BaselibPlatformSpecificEnvironment.h
+18109-[ 130/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/IOS/Include/C/Baselib_ThreadLocalStorage.inl.h
+18111:[ 132/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/IOS/Include/C/Baselib_ErrorState.inl.h
+18112-[ 133/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/IOS/Include/C/Baselib_DynamicLibrary.inl.h
+18113-[ 134/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/WebGL/Include/C/Baselib_DynamicLibrary.inl.h
+18114-[ 135/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/WebGL/Include/BaselibPlatformSpecificEnvironment.h
+18116:[ 137/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/EmbeddedLinux/Include/C/Baselib_ErrorState.inl.h
+18117-[ 138/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/EmbeddedLinux/Include/C/Baselib_DynamicLibrary.inl.h
+18118-[ 139/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/EmbeddedLinux/Include/BaselibPlatformSpecificEnvironment.h
+18119-[ 140/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Android/Include/C/Baselib_ThreadLocalStorage.inl.h
+18127:[ 148/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/VisionOS/Include/C/Baselib_ErrorState.inl.h
+18128-[ 149/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/VisionOS/Include/C/Baselib_DynamicLibrary.inl.h
+18129-[ 150/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/VisionOS/Include/BaselibPlatformSpecificEnvironment.h
+18130-[ 151/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/UniversalWindows/Include/C/Baselib_ThreadLocalStorage.inl.h
+18132:[ 153/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/UniversalWindows/Include/C/Baselib_ErrorState.inl.h
+18133-[ 154/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/OSX/Include/BaselibPlatformSpecificEnvironment.h
+18134-[ 155/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Linux/Include/C/Baselib_ThreadLocalStorage.inl.h
+18135-[ 156/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Linux/Include/C/Baselib_FileIO.inl.h
+18137:[ 158/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Tvos/Include/C/Baselib_ErrorState.inl.h
+18138-[ 159/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Tvos/Include/C/Baselib_DynamicLibrary.inl.h
+18139-[ 160/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Tvos/Include/BaselibPlatformSpecificEnvironment.h
+18140-[ 161/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/OSX/Include/C/Baselib_ThreadLocalStorage.inl.h
+18142:[ 163/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/OSX/Include/C/Baselib_ErrorState.inl.h
+18143-[ 164/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/OSX/Include/C/Baselib_DynamicLibrary.inl.h
+18144-[ 165/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/UniversalWindows/Include/BaselibPlatformSpecificEnvironment.h
+18145-[ 166/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/external/baselib/Platforms/Tvos/Include/C/Baselib_ThreadLocalStorage.inl.h
+18229:[ 250/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/c-api/Error.cpp
+18230:[ 251/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/c-api/Error-c-api.h
+18231-[ 252/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/c-api/Environment.cpp
+18232-[ 253/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/c-api/Environment-c-api.h
+18233-[ 254/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/c-api/Directory.cpp
+18384:[ 405/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/utils/ExceptionSupportStack.h
+18385-[ 406/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/utils/Logging.cpp
+18386-[ 407/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/utils/KeyWrapper.h
+18387-[ 408/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/utils/InitOnce.h
+18501:[ 522/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/utils/Exception.h
+18502:[ 523/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/utils/Exception.cpp
+18503-[ 524/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/utils/Environment.h
+18504-[ 525/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/utils/Environment.cpp
+18505-[ 526/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/utils/DirectoryUtils.h
+18595:[ 616/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/Posix/Error.cpp
+18596-[ 617/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/Posix/Locale.cpp
+18597-[ 618/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/Posix/LibraryLoader.cpp
+18598-[ 619/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/Posix/LastError.cpp
+18641:[ 662/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/Posix/Error.h
+18642-[ 663/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/mono-structs.h
+18643-[ 664/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/metadata/Il2CppTypeHash.h
+18644-[ 665/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/metadata/Il2CppTypeCompare.cpp
+18716:[ 737/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/vm/Exception.h
+18717-[ 738/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/vm/ClassLibraryPAL.cpp
+18718-[ 739/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/vm/Event.h
+18719-[ 740/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/vm/Event.cpp
+18726:[ 747/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/vm/Exception.cpp
+18727-[ 748/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/vm/ClassLibraryPAL.h
+18728-[ 749/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/ClassLibraryPAL/brotli/dec/bit_reader.c
+18729-[ 750/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/os/ClassLibraryPAL/brotli/common/version.h
+18819:[ 840/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/icalls/mscorlib/System/Exception.cpp
+18820-[ 841/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/icalls/mscorlib/System/ValueType.h
+18821-[ 842/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/icalls/mscorlib/System/ValueType.cpp
+18822-[ 843/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/icalls/mscorlib/System/TypedReference.h
+18924:[ 945/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/icalls/mscorlib/System/Exception.h
+18925-[ 946/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/il2cpp-api.h
+18926-[ 947/2594  0s] CopyFiles build/iOS/Il2CppOutputProject/IL2CPP/libil2cpp/il2cpp-api.cpp

@@ -1,0 +1,364 @@
+2026-12-08 18:49:01.111 ThirstiestTimeOfTheYearReimagined[10222:34684] Built from '2022.3/respin/2022.3.62f2-4af31df585-v2' branch, Version '2022.3.62f3 (96770f904ca7)', Build type 'Development', Scripting Backend 'il2cpp'
+2026-12-08 18:49:01.115 ThirstiestTimeOfTheYearReimagined[10222:34684] MemoryManager: Using 'Dynamic Heap' Allocator.
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+-> applicationDidFinishLaunching()
+Found 1 interfaces on host : 0) 192.168.64.6
+Player connection [4780167680]  Target information:
+
+Player connection [4780167680]  * "[IP] 192.168.64.6 [Port] 55000 [Flags] 2 [Guid] 2412129767 [EditorId] 0 [Version] 1048832 [Id] iPhonePlayer(8,sjc20-cw753-920beed9-3153-4996-b920-9440408ac30b-5AF7F9192653.local):56000 [Debug] 0 [PackageName] iPhonePlayer [ProjectName] <no name>" 
+
+Player connection [4780167680] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+[Subsystems] Discovering subsystems at path /Users/runner/Library/Developer/CoreSimulator/Devices/8D5449CF-92D0-4211-A0C8-55CFF17BD35E/data/Containers/Bundle/Application/136147E2-7422-491D-B226-09169B6BC6F6/ThirstiestTimeOfTheYearReimagined.app/Data/UnitySubsystems
+Initializing Metal device caps: Apple iOS simulator GPU
+Initialize engine version: 2022.3.62f3 (96770f904ca7)
+WARNING: RGBA Compressed ASTC6X6 UNorm format is not supported, decompressing texture
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+The referenced script on this Behaviour (Game Object 'Sun') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light Top (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light Top') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light Top (2)') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light Top (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+The referenced script on this Behaviour (Game Object 'Camera Main') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light Top (3)') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light Top (4)') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+The referenced script on this Behaviour (Game Object 'StaticLightingSky') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light Top (2)') is missing!
+The referenced script on this Behaviour (Game Object 'Point Light') is missing!
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 UNorm format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 UNorm format is not supported, decompressing texture
+-> applicationDidBecomeActive()
+[PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+UnloadTime: 21.505356 ms
+BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "    SCENE/Decor/Stand (1)"
+WARNING: RGBA Compressed ASTC4X4 sRGB format is not supported, decompressing texture
+WARNING: RGBA Compressed ASTC4X4 UNorm format is not supported, decompressing texture
+CLOSE APPLICATION
+<DoQuitGameRaw>d__30:MoveNext()
+UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+PlayerConnection::CleanupMemory Statistics:
+[ALLOC_TEMP_TLS] TLS Allocator
+  StackAllocators : 
+    [ALLOC_TEMP_MAIN_THREAD]
+      Peak usage frame count: [64.0 KB-128.0 KB]: 2504 frames, [4.0 MB-8.0 MB]: 1 frames
+      Initial Block Size 4.0 MB
+      Current Block Size 4.0 MB
+      Peak Allocated Bytes 4.0 MB
+      Overflow Count 8
+    [ALLOC_TEMP_Background Job.Worker 8]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 10]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 6]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_AUDIO_FMOD mixer thread]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 1]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 11]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 3]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_BatchDeleteObjects]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_AUDIO_FMOD stream thread]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 2]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 7]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 15]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 1]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 13.8 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.PreloadManager]
+      Initial Block Size 256.0 KB
+      Current Block Size 372.0 KB
+      Peak Allocated Bytes 359.5 KB
+      Overflow Count 4
+    [ALLOC_TEMP_Profiler.Dispatcher]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 456 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 12]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_AssetGarbageCollectorHelper] x 3
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 28 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 5]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 13]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 2]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 384 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 0]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 4]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 0]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 94.1 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 9]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 14]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_EnlightenWorker]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.AsyncRead]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 454 B
+      Overflow Count 0
+[ALLOC_MEMORYPROFILER]
+  Peak usage frame count: [128.0 KB-256.0 KB]: 2505 frames
+  Requested Block Size 1.0 MB
+  Peak Block count 1
+  Peak Allocated memory 153.1 KB
+  Peak Large allocation bytes 0 B
+[ALLOC_DEFAULT] Dual Thread Allocator
+  Peak main deferred allocation count 118
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.2 MB
+    [ALLOC_DEFAULT_MAIN]
+      Peak usage frame count: [32.0 MB-64.0 MB]: 2504 frames, [64.0 MB-128.0 MB]: 1 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 3
+      Peak Allocated memory 68.4 MB
+      Peak Large allocation bytes 32.0 MB
+    [ALLOC_DEFAULT_THREAD]
+      Peak usage frame count: [8.0 MB-16.0 MB]: 2505 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 1
+      Peak Allocated memory 14.8 MB
+      Peak Large allocation bytes 0 B
+[ALLOC_TEMP_JOB_1_FRAME]
+  Initial Block Size 2.0 MB
+  Used Block Count 0
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_2_FRAMES]
+  Initial Block Size 2.0 MB
+  Used Block Count 0
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_4_FRAMES (JobTemp)]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 7
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_ASYNC (Background)]
+  Initial Block Size 1.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[IOS new_delete]
+  Peak usage frame count: [0-1.0 KB]: 2505 frames
+[ALLOC_GFX] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.2 MB
+    [ALLOC_GFX_MAIN]
+      Peak usage frame count: [0.5 MB-1.0 MB]: 2505 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 1
+      Peak Allocated memory 0.9 MB
+      Peak Large allocation bytes 0 B
+    [ALLOC_GFX_THREAD]
+      Peak usage frame count: [64.0 KB-128.0 KB]: 2505 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 1
+      Peak Allocated memory 104.8 KB
+      Peak Large allocation bytes 0 B
+[ALLOC_CACHEOBJECTS] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.2 MB
+    [ALLOC_CACHEOBJECTS_MAIN]
+      Peak usage frame count: [4.0 MB-8.0 MB]: 2505 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 2
+      Peak Allocated memory 4.8 MB
+      Peak Large allocation bytes 0 B
+    [ALLOC_CACHEOBJECTS_THREAD]
+      Peak usage frame count: [4.0 MB-8.0 MB]: 2504 frames, [8.0 MB-16.0 MB]: 1 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 2
+      Peak Allocated memory 10.1 MB
+      Peak Large allocation bytes 4.3 MB
+[ALLOC_TYPETREE] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.2 MB
+    [ALLOC_TYPETREE_MAIN]
+      Peak usage frame count: [16.0 KB-32.0 KB]: 2505 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 24.2 KB
+      Peak Large allocation bytes 0 B
+    [ALLOC_TYPETREE_THREAD]
+      Peak usage frame count: [4.0 KB-8.0 KB]: 2505 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 7.5 KB
+      Peak Large allocation bytes 0 B
+[ALLOC_PROFILER]
+  Peak usage frame count: [256.0 KB-0.5 MB]: 2504 frames, [32.0 MB-64.0 MB]: 1 frames
+  Requested Block Size 16.0 MB
+  Peak Block count 3
+  Peak Allocated memory 33.3 MB
+  Peak Large allocation bytes 0 B
+    [ALLOC_PROFILER_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 64.7 KB
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796755904176,"processId":10222,"allocatedMemory":4724037,"memoryLabels":[{"Default":-96},{"Permanent":-56},{"NewDelete":3077600},{"Thread":288},{"Manager":8987},{"GfxDevice":560},{"Animation":896},{"Serialization":508},{"JobScheduler":47440},{"ScriptingNativeRuntime":1533920},{"Renderer":18644},{"File":56},{"DynamicArray":20912},{"HashMap":2304},{"PoolAlloc":56},{"VR":1760},{"NativeArray":9610},{"Subsystems":96},{"Baselib":16},{"EditorGui":408},{"CoreBusinessMetrics":128}]}
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed
+IL2CPP Free after allocator was destroyed

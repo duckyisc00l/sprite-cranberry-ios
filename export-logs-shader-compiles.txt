@@ -1,0 +1,40 @@
+    100 Hidden/Universal/CoreBlit
+     40 Hidden/Universal Render Pipeline/ScreenSpaceAmbientOcclusion
+     40 Hidden/Internal-ODSWorldTexture
+     40 Hidden/Internal-DepthNormalsTexture
+     32 Hidden/VideoDecode
+     28 Standard
+     24 Hidden/TerrainEngine/PaintHeight
+     20 Universal Render Pipeline/Lit
+     20 Hidden/Universal Render Pipeline/LensFlareDataDriven
+     18 Universal Render Pipeline/Terrain/Lit
+     18 Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)
+     16 Hidden/Universal Render Pipeline/StencilDeferred
+     16 Hidden/TerrainEngine/Details/UniversalPipeline/Vertexlit
+     16 Hidden/Internal-ScreenSpaceShadows
+     14 Universal Render Pipeline/Unlit
+     12 Universal Render Pipeline/Particles/Unlit
+     12 ProBuilder/Standard Vertex Color
+     12 Legacy Shaders/VertexLit
+     12 Legacy Shaders/Diffuse
+     12 Hidden/TerrainEngine/TerrainLayerUtils
+     12 Hidden/TerrainEngine/Details/UniversalPipeline/WavingDoublePass
+     12 Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass
+     12 Hidden/Internal-MotionVectors
+     12 Hidden/Internal-DebugPattern
+      8 Hidden/VoxelizeShader
+      8 Hidden/Universal/HDRDebugView
+      8 Hidden/Universal/CoreBlitColorAndDepth
+      8 Hidden/Universal Render Pipeline/XR/XRMirrorView
+      8 Hidden/Universal Render Pipeline/Terrain/Lit (Basemap Gen)
+      8 Hidden/Internal-UIRDefaultWorld
+      8 Hidden/Internal-UIRDefault
+      8 Hidden/Internal-GUITextureClipText
+      8 Hidden/Internal-GUITextureClip
+      8 Hidden/Internal-GUITextureBlit
+      8 Hidden/Internal-GUITexture
+      8 Hidden/Internal-GUIRoundedRectWithColorPerBorder
+      8 Hidden/Internal-GUIRoundedRect
+      8 Hidden/Internal-DeferredShading
+      8 Hidden/Internal-DeferredReflections
+      8 Hidden/CubeCopy

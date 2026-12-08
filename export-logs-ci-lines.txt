@@ -1,0 +1,12 @@
+CI URP: pipeline asset set for 3 quality levels
+CI URP: material keyword setup found (lit True, particles True)
+CI URP: materials set up 125 (with a base texture 46, failed 0)
+CI URP: Assets/SCENES/Menu Scene.unity: 1 cameras, fog 0
+CI URP: Assets/SCENES/Game Scene.unity: camera Camera VM (depth 0) stacked on Camera Main (depth -1)
+CI URP: Assets/SCENES/Game Scene.unity: 2 cameras, fog 0.085
+CI URP: Assets/SCENES/Secret Scene.unity: camera Camera VM (depth 0) stacked on Camera Main (depth -1)
+CI URP: Assets/SCENES/Secret Scene.unity: 2 cameras, fog 0.085
+CI BUILD ERROR [Preprocess Player]: MissingReferenceException: The variable m_AtlasTextures of TMP_FontAsset doesn't exist anymore.
+CI BUILD RESULT: Succeeded errors=1 (phone, 118 s)
+CI BUILD ERROR [Preprocess Player]: MissingReferenceException: The variable m_AtlasTextures of TMP_FontAsset doesn't exist anymore.
+CI BUILD RESULT: Succeeded errors=1 (Simulator, 80 s)
