@@ -58,9 +58,11 @@ jobs:
           restore-keys: library-${{ inputs.name }}-${{ env.UNITY_VERSION }}-
       - name: Install Unity (first try; Hub often crashes on its first start)
         continue-on-error: true
-        timeout-minutes: 8
+        timeout-minutes: 25   # Ubuntu's package mirror can stall for minutes (Dec 8: 30 s per package)
         uses: RageAgainstThePixel/unity-setup@v2
         with: { unity-version: "${{ env.UNITY_VERSION }}", build-targets: iOS, version-file: None, hub-version: 3.12.1, auto-update-hub: false, cache-installation: true }
+      - name: Let the first try's package downloads finish (else the retry can't get apt's lock)
+        run: for i in $(seq 1 90); do sudo fuser /var/lib/dpkg/lock-frontend /var/lib/apt/lists/lock > /dev/null 2>&1 || break; sleep 10; done
       - name: Install Unity (retry)
         uses: RageAgainstThePixel/unity-setup@v2
         with: { unity-version: "${{ env.UNITY_VERSION }}", build-targets: iOS, version-file: None, hub-version: 3.12.1, auto-update-hub: false, cache-installation: true }
