@@ -43,7 +43,7 @@ jobs:
         with: { name: "sim-logs-${{ inputs.app_artifact }}", path: out/sim }
   intel:
     runs-on: macos-15-intel
-    timeout-minutes: 40
+    timeout-minutes: 75
     env: { GH_TOKEN: "${{ github.token }}", SIM_AXE_VERSION: "${{ inputs.axe_version }}", ME: intel, OTHER: arm, ARM_GRACE: "${{ inputs.arm_grace }}" }
     steps:
       - uses: actions/checkout@v4
