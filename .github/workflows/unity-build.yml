@@ -172,6 +172,12 @@ jobs:
           [ "$xc" = 0 ] || exit 1
           app=$(find dd/Build/Products -maxdepth 2 -name '*.app' | head -1); cd ..
           lab/ci/sim/run.sh "ios/$app" out/sim 40
+      - name: Restore IL2CPP's C++ build cache (Bee artifacts, kept between runs)
+        uses: actions/cache/restore@v4
+        with:
+          path: ios/dd/Build/Intermediates.noindex/Unity-iPhone.build/Release-iphoneos/artifacts
+          key: bee-${{ inputs.name }}-dev-${{ github.run_id }}
+          restore-keys: bee-${{ inputs.name }}-dev-
       - name: Restore the compile cache (ccache)
         uses: actions/cache/restore@v4
         with:
@@ -206,6 +212,12 @@ jobs:
         with:
           path: ~/.ccache
           key: ccache-${{ inputs.name }}-dev-${{ github.run_id }}
+      - name: Save IL2CPP's C++ build cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ios/dd/Build/Intermediates.noindex/Unity-iPhone.build/Release-iphoneos/artifacts
+          key: bee-${{ inputs.name }}-dev-${{ github.run_id }}
       - name: Publish the IPA as a release
         if: inputs.mode == 'ipa' || inputs.mode == 'both'
         env: { GH_TOKEN: "${{ github.token }}" }
@@ -224,6 +236,12 @@ jobs:
         with: { path: lab, sparse-checkout: "ci/ccache" }
       - uses: actions/download-artifact@v4
         with: { name: xcode-project-sim, path: ios }
+      - name: Restore IL2CPP's C++ build cache (Bee artifacts, kept between runs)
+        uses: actions/cache/restore@v4
+        with:
+          path: ios/dd/Build/Intermediates.noindex/Unity-iPhone.build/Release-iphonesimulator/artifacts
+          key: bee-${{ inputs.name }}-sim-${{ github.run_id }}
+          restore-keys: bee-${{ inputs.name }}-sim-
       - name: Restore the compile cache (ccache)
         uses: actions/cache/restore@v4
         with:
@@ -254,6 +272,12 @@ jobs:
         with:
           path: ~/.ccache
           key: ccache-${{ inputs.name }}-sim-${{ github.run_id }}
+      - name: Save IL2CPP's C++ build cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ios/dd/Build/Intermediates.noindex/Unity-iPhone.build/Release-iphonesimulator/artifacts
+          key: bee-${{ inputs.name }}-sim-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: simbuild-logs, path: out }
