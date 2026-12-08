@@ -10,6 +10,7 @@ on:
       axe_version: { default: v1.6.0 }
       wait: { default: "60" }
       runner: { default: macos-15, description: "macos-15 (Apple chip) or macos-15-intel" }
+permissions: { contents: write, actions: read }
 jobs:
   sim:
     runs-on: ${{ inputs.runner }}
