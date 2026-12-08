@@ -90,13 +90,30 @@ jobs:
           method=CI.Build.Compile; [ "${{ inputs.mode }}" != compile ] && method=CI.Build.iOS
           [ "${{ inputs.mode }}" = sim ] && export CI_SIMULATOR=1
           [ "${{ inputs.mode }}" = both ] && method=CI.Build.iOSBoth   # phone + Simulator projects, one editor session (shaders compiled once)
-          # heartbeat: every 2 minutes, what Unity is doing (shader compiles, CI lines), so a slow step shows where the time goes
-          ( while sleep 120; do echo "--- $(date +%H:%M) $(grep -c 'Compiling shader' out/unity.log 2>/dev/null) shader compiles; $(tail -1 out/unity.log 2>/dev/null | cut -c1-160)"; done ) &
+          # IL2CPP sat for 5 h with no output (run 47974578098): start from an empty IL2CPP/Bee cache (a cancelled run
+          # can leave a half-written one), and give .NET's console code no terminal to wait on
+          rm -rf proj/Library/Il2cppBuildCache proj/Library/Bee
+          export TERM=dumb
+          # heartbeat every 2 min: shader compiles, il2cpp's CPU time and .cpp count, the log's last line.
+          # Watchdog: il2cpp using no CPU for 20 min is stuck; record why, then stop it so Unity fails and logs it
+          ( idle=0; lastcpu=""
+            while sleep 120; do
+              pid=$(pgrep -f 'convert-to-cpp' | head -1)
+              cpu=""; [ -n "$pid" ] && cpu=$(ps -o cputime= -p "$pid" | tr -d ' ')
+              n=$(find proj/Library/Il2cppBuildCache -name '*.cpp' 2>/dev/null | wc -l)
+              echo "--- $(date +%H:%M) $(grep -c 'Compiling shader' out/unity.log 2>/dev/null) shader compiles; il2cpp pid=${pid:-none} cpu=${cpu:-0} cpp=$n; $(grep -v '^$' out/unity.log 2>/dev/null | tail -1 | cut -c1-120)"
+              if [ -n "$pid" ] && [ "$cpu" = "$lastcpu" ]; then idle=$((idle+2)); else idle=0; fi; lastcpu=$cpu
+              if [ "$idle" -ge 20 ]; then
+                echo "il2cpp stuck: no CPU for 20 min" | tee out/il2cpp-stuck.txt
+                ps -eo pid,ppid,stat,etime,cputime,wchan:20,args --forest | cut -c1-250 >> out/il2cpp-stuck.txt
+                ls -l /proc/$pid/fd 2>/dev/null | cut -c40-220 >> out/il2cpp-stuck.txt
+                kill -9 "$pid"; idle=0
+              fi
+            done ) &
           beat=$!
           "$UNITY_EDITOR_PATH" -batchmode -nographics -projectPath "$PWD/proj" -buildTarget iOS \
-            -executeMethod $method -logFile out/unity.log
-          kill $beat 2>/dev/null
-          code=$?; echo "unity exit $code" | tee out/summary.txt
+            -executeMethod $method -logFile out/unity.log < /dev/null
+          code=$?; kill $beat 2>/dev/null; echo "unity exit $code" | tee out/summary.txt
           grep -E "error CS[0-9]+" out/unity.log | sed 's#.*/proj/##' | sort -u > out/cs-errors.txt
           echo "C# errors: $(wc -l < out/cs-errors.txt)" | tee -a out/summary.txt
           grep -oE "error CS[0-9]+" out/cs-errors.txt | sort | uniq -c | sort -rn | head -20 | tee -a out/summary.txt
