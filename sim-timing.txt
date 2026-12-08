@@ -1,0 +1,11 @@
++0s start
++158s simulator booted by prep.sh
++180s signed
++180s booted, home screen up
++222s installed
++229s launched
++403s watched 60s
++403s input tool ready
++1303s steps done
++1421s recording turned into GIF and contact sheet
++1448s logs read, done
