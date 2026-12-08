@@ -1,13 +1,13 @@
-// Touch controls for the iPhone port (skill step C6 style: simple, see-through, round).
+// Touch controls for the iPhone port: round, see-through buttons named after the game's own actions.
 // The game reads keys and the mouse through UnityEngine.Input. ci/touch/patch.py points
 // those calls in the game's own scripts at TInput, which passes the real input through
 // unchanged and adds the on-screen controls on top, so the game logic stays 1:1:
-//   joystick         -> "Horizontal" / "Vertical"
+//   joystick (appears under the thumb, left side) -> "Horizontal" / "Vertical"
 //   drag right side  -> "Mouse X" / "Mouse Y"
-//   SPACE            -> Space and the left mouse button (the game's "use", as its hints say)
-//   E                -> E (interact)           RMB   -> right mouse button (shake the soda)
-//   SHIFT (held)     -> LeftShift (run)        ITEM  -> scroll wheel up (next item)
-//   ESC              -> Escape (pause)
+//   USE   -> Space and the left mouse button     TAKE  -> E
+//   SHAKE -> right mouse button (shake the soda)  RUN   -> LeftShift while held
+//   ITEM  -> scroll wheel up (next item)          MENU  -> Escape (back to the menu, as on PC)
+// Also: the frame rate follows the screen (120 Hz on ProMotion iPhones).
 // The controls show only while the game has the cursor locked (gameplay). In menus a tap is
 // a mouse click, as Unity already does with touches. Using a controller hides them; a touch
 // brings them back.
@@ -62,45 +62,72 @@ public static class TInput
 [DefaultExecutionOrder(-10000)]
 public class TouchControls : MonoBehaviour
 {
-    class Btn { public string label; public KeyCode[] keys; public Vector2 pos; public float r; public bool hold; public RectTransform rt; public Image img; public int finger = -1; public bool scroll; }
+    class Btn { public string label; public KeyCode[] keys; public Vector2 pos; public float r; public bool hold; public RectTransform rt; public Image fill, ring; public int finger = -1; public bool scroll, on; }
+
+    // look speed: canvas units of drag -> "Mouse X" units (a PC mouse gives about 0.1 per pixel)
+    const float LookSpeed = 0.3f;
 
     readonly List<Btn> btns = new List<Btn>();
     RectTransform root, stickBase, stickKnob;
+    Image stickRing, knobFill;
     Canvas canvas;
     int stickFinger = -1, lookFinger = -1;
-    Vector2 stickCenter, lastLook;
+    Vector2 stickHome, stickCenter, lastLook;
     float stickRadius;
     bool hiddenByPad;
     readonly List<(float t, string a)> lab = new List<(float, string)>();
     readonly List<(float end, KeyCode k)> labHeld = new List<(float, KeyCode)>();
     Vector2 labMove, labLook; float labMoveEnd, labLookEnd;
 
+    static readonly Color FillIdle = new Color(0.06f, 0.07f, 0.1f, 0.38f), FillOn = new Color(0.85f, 0.15f, 0.3f, 0.55f);
+    static readonly Color RingIdle = new Color(1f, 1f, 1f, 0.55f), RingOn = new Color(1f, 1f, 1f, 0.95f);
+
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     static void Boot()
     {
+        FrameRate();
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded += (s, m) => FrameRate();
         if (!Application.isMobilePlatform && System.Array.IndexOf(System.Environment.GetCommandLineArgs(), "-labTouch") < 0) return;
         var go = new GameObject("TouchControls");
         DontDestroyOnLoad(go);
         go.AddComponent<TouchControls>();
     }
 
-    static Sprite circle;
-    static Sprite Circle()
+    // The game locks 60 fps (or none, which is 30 on a phone) in each scene's Awake; after that,
+    // run at the screen's own rate: 120 on ProMotion iPhones, 60 elsewhere.
+    static void FrameRate()
     {
-        if (circle) return circle;
-        const int n = 128;
-        var tex = new Texture2D(n, n, TextureFormat.RGBA32, false);
+        if (!Application.isMobilePlatform) return;
+#if UNITY_2022_2_OR_NEWER
+        int hz = Mathf.RoundToInt((float)Screen.currentResolution.refreshRateRatio.value);
+#else
+        int hz = Screen.currentResolution.refreshRate;
+#endif
+        QualitySettings.vSyncCount = 0;
+        Application.targetFrameRate = Mathf.Max(60, hz);
+    }
+
+    static Sprite disc, ring;
+    static Sprite Make(bool hollow)
+    {
+        const int n = 256;
+        var tex = new Texture2D(n, n, TextureFormat.RGBA32, false) { filterMode = FilterMode.Bilinear, wrapMode = TextureWrapMode.Clamp };
+        var px = new Color32[n * n];
+        float c = n / 2f, outer = n / 2f - 2f, inner = outer - 9f;
         for (int y = 0; y < n; y++)
             for (int x = 0; x < n; x++)
             {
-                float d = Vector2.Distance(new Vector2(x + 0.5f, y + 0.5f), new Vector2(n / 2f, n / 2f)) / (n / 2f);
-                float a = Mathf.Clamp01((1f - d) * n / 2f);           // soft edge
-                float ring = d > 0.9f ? 1f : 0.55f;                    // brighter rim
-                tex.SetPixel(x, y, new Color(1f, 1f, 1f, a * ring));
+                float d = Vector2.Distance(new Vector2(x + 0.5f, y + 0.5f), new Vector2(c, c));
+                float a = Mathf.Clamp01(outer - d + 0.5f);                       // anti-aliased outer edge
+                if (hollow) a *= Mathf.Clamp01(d - inner + 0.5f);                 // and inner edge
+                px[y * n + x] = new Color32(255, 255, 255, (byte)(a * 255));
             }
+        tex.SetPixels32(px);
         tex.Apply();
-        return circle = Sprite.Create(tex, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), 100f);
+        return Sprite.Create(tex, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), 100f);
     }
+    static Sprite Disc() => disc ? disc : (disc = Make(false));
+    static Sprite Ring() => ring ? ring : (ring = Make(true));
 
     void Start()
     {
@@ -113,33 +140,36 @@ public class TouchControls : MonoBehaviour
         scaler.matchWidthOrHeight = 1f;
         root = (RectTransform)transform;
 
-        stickRadius = 150f;
-        stickBase = MakeCircle("Stick", stickRadius * 2f, 0.22f);
-        stickKnob = MakeCircle("Knob", stickRadius * 0.9f, 0.45f);
+        stickRadius = 140f;
+        stickBase = MakeImage("Stick", stickRadius * 2f, Disc(), new Color(0.06f, 0.07f, 0.1f, 0.3f));
+        stickRing = MakeImage("Ring", stickRadius * 2f, Ring(), new Color(1f, 1f, 1f, 0.4f)).GetComponent<Image>();
+        stickRing.rectTransform.SetParent(stickBase, false);
+        stickKnob = MakeImage("Knob", 112f, Disc(), new Color(1f, 1f, 1f, 0.5f));
         stickKnob.SetParent(stickBase, false);
+        knobFill = stickKnob.GetComponent<Image>();
 
-        // right-hand cluster, positions in reference pixels from the bottom-right corner
-        AddButton("SPACE", new Vector2(-230, 230), 115, false, KeyCode.Space, KeyCode.Mouse0);
-        AddButton("E", new Vector2(-440, 170), 80, false, KeyCode.E);
-        AddButton("RMB", new Vector2(-170, 450), 80, false, KeyCode.Mouse1);
-        AddButton("SHIFT", new Vector2(-400, 380), 80, true, KeyCode.LeftShift);
-        var item = AddButton("ITEM", new Vector2(-620, 140), 70, false);
+        // right-hand cluster around the thumb's resting place, in canvas units from the bottom-right corner
+        AddButton("USE", new Vector2(-205, 205), 120, false, KeyCode.Space, KeyCode.Mouse0);
+        AddButton("TAKE", new Vector2(-435, 140), 80, false, KeyCode.E);
+        AddButton("RUN", new Vector2(-390, 378), 74, true, KeyCode.LeftShift);
+        AddButton("SHAKE", new Vector2(-150, 448), 74, false, KeyCode.Mouse1);
+        var item = AddButton("ITEM", new Vector2(-640, 108), 64, false);
         item.scroll = true;
-        AddButton("ESC", new Vector2(0, 0), 55, false, KeyCode.Escape);   // top-left, placed in Layout
+        AddButton("MENU", new Vector2(0, 0), 52, false, KeyCode.Escape);   // top-left, placed in Layout
 
         ParseLab();
         Layout();
     }
 
-    RectTransform MakeCircle(string name, float size, float alpha)
+    RectTransform MakeImage(string name, float size, Sprite sprite, Color color)
     {
         var go = new GameObject(name, typeof(RectTransform), typeof(Image));
         var rt = (RectTransform)go.transform;
         rt.SetParent(root, false);
         rt.sizeDelta = new Vector2(size, size);
         var img = go.GetComponent<Image>();
-        img.sprite = Circle();
-        img.color = new Color(1f, 1f, 1f, alpha);
+        img.sprite = sprite;
+        img.color = color;
         img.raycastTarget = false;
         return rt;
     }
@@ -147,18 +177,23 @@ public class TouchControls : MonoBehaviour
     Btn AddButton(string label, Vector2 pos, float r, bool hold, params KeyCode[] keys)
     {
         var b = new Btn { label = label, keys = keys, pos = pos, r = r, hold = hold };
-        b.rt = MakeCircle("Btn " + label, r * 2f, 0.28f);
-        b.img = b.rt.GetComponent<Image>();
-        var t = new GameObject("Label", typeof(RectTransform), typeof(Text)).GetComponent<Text>();
+        b.rt = MakeImage("Btn " + label, r * 2f, Disc(), FillIdle);
+        b.fill = b.rt.GetComponent<Image>();
+        b.ring = MakeImage("Ring", r * 2f, Ring(), RingIdle).GetComponent<Image>();
+        b.ring.rectTransform.SetParent(b.rt, false);
+        var t = new GameObject("Label", typeof(RectTransform), typeof(Text), typeof(Shadow)).GetComponent<Text>();
         t.rectTransform.SetParent(b.rt, false);
         t.rectTransform.sizeDelta = b.rt.sizeDelta;
         t.text = label;
         t.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-        t.fontSize = Mathf.RoundToInt(r * (label.Length > 3 ? 0.42f : 0.6f));
+        t.fontSize = Mathf.RoundToInt(r * (label.Length >= 5 ? 0.36f : label.Length == 4 ? 0.42f : 0.5f));
         t.fontStyle = FontStyle.Bold;
         t.alignment = TextAnchor.MiddleCenter;
-        t.color = new Color(1f, 1f, 1f, 0.85f);
+        t.color = new Color(1f, 1f, 1f, 0.92f);
         t.raycastTarget = false;
+        var sh = t.GetComponent<Shadow>();
+        sh.effectColor = new Color(0f, 0f, 0f, 0.6f);
+        sh.effectDistance = new Vector2(2f, -2f);
         btns.Add(b);
         return b;
     }
@@ -170,17 +205,16 @@ public class TouchControls : MonoBehaviour
         Rect safe = Screen.safeArea;
         float left = safe.xMin * k + 40f, right = (Screen.width - safe.xMax) * k + 40f, bottom = safe.yMin * k + 30f, top = (Screen.height - safe.yMax) * k + 30f;
         Vector2 size = new Vector2(Screen.width * k, 1080f);
-        stickCenter = new Vector2(left + stickRadius + 60f, bottom + stickRadius + 40f);
-        Place(stickBase, stickCenter, size);
-        stickKnob.anchoredPosition = Vector2.zero;
+        stickHome = new Vector2(left + stickRadius + 70f, bottom + stickRadius + 50f);
+        if (stickFinger < 0) { stickCenter = stickHome; Place(stickBase, stickCenter); }
         foreach (var b in btns)
         {
-            if (b.label == "ESC") Place(b.rt, new Vector2(left + b.r, size.y - top - b.r), size);
-            else Place(b.rt, new Vector2(size.x - right + b.pos.x, bottom + b.pos.y), size);
+            if (b.label == "MENU") Place(b.rt, new Vector2(left + b.r + 10f, size.y - top - b.r));
+            else Place(b.rt, new Vector2(size.x - right + b.pos.x, bottom + b.pos.y));
         }
     }
 
-    static void Place(RectTransform rt, Vector2 p, Vector2 size)
+    static void Place(RectTransform rt, Vector2 p)
     {
         rt.anchorMin = rt.anchorMax = Vector2.zero;
         rt.anchoredPosition = p;
@@ -209,29 +243,55 @@ public class TouchControls : MonoBehaviour
         {
             Layout();
             foreach (var t in Input.touches) OnTouch(t);
+            // a finger that left without an "ended" event (app switch, alert) must not leave a key held
+            foreach (var b in btns)
+                if (b.finger >= 0 && !FingerDown(b.finger)) { b.finger = -1; Press(b, false); }
+            if (stickFinger >= 0 && !FingerDown(stickFinger)) StickUp();
+            if (lookFinger >= 0 && !FingerDown(lookFinger)) lookFinger = -1;
         }
         RunLab();
+    }
+
+    static bool FingerDown(int id)
+    {
+        for (int i = 0; i < Input.touchCount; i++)
+        {
+            var t = Input.GetTouch(i);
+            if (t.fingerId == id && t.phase != TouchPhase.Ended && t.phase != TouchPhase.Canceled) return true;
+        }
+        return false;
     }
 
     void OnTouch(UnityEngine.Touch t)
     {
         Vector2 p = ToCanvas(t.position);
+        float width = Screen.width * (1080f / Screen.height);
         if (t.phase == TouchPhase.Began)
         {
             foreach (var b in btns)
-                if (b.finger < 0 && Vector2.Distance(p, b.rt.anchoredPosition) <= b.r * 1.15f)
+                if (b.finger < 0 && Vector2.Distance(p, b.rt.anchoredPosition) <= b.r * 1.2f)
                 {
                     b.finger = t.fingerId;
                     Press(b, true);
                     return;
                 }
-            if (stickFinger < 0 && p.x < Screen.width * (1080f / Screen.height) * 0.4f) { stickFinger = t.fingerId; Stick(p); return; }
-            if (lookFinger < 0 && p.x >= Screen.width * (1080f / Screen.height) * 0.4f) { lookFinger = t.fingerId; lastLook = t.position; return; }
+            if (stickFinger < 0 && p.x < width * 0.4f)
+            {
+                // the stick comes to the thumb (kept fully on screen), so it never needs aiming
+                stickFinger = t.fingerId;
+                stickCenter = new Vector2(Mathf.Max(p.x, stickRadius + 20f), Mathf.Clamp(p.y, stickRadius + 20f, 1080f - stickRadius - 20f));
+                Place(stickBase, stickCenter);
+                stickRing.color = new Color(1f, 1f, 1f, 0.75f);
+                knobFill.color = new Color(1f, 1f, 1f, 0.75f);
+                Stick(p);
+                return;
+            }
+            if (lookFinger < 0 && p.x >= width * 0.4f) { lookFinger = t.fingerId; lastLook = t.position; return; }
         }
         bool end = t.phase == TouchPhase.Ended || t.phase == TouchPhase.Canceled;
         if (t.fingerId == stickFinger)
         {
-            if (end) { stickFinger = -1; TInput.move = Vector2.zero; stickKnob.anchoredPosition = Vector2.zero; }
+            if (end) StickUp();
             else Stick(p);
         }
         else if (t.fingerId == lookFinger)
@@ -239,9 +299,7 @@ public class TouchControls : MonoBehaviour
             if (end) lookFinger = -1;
             else
             {
-                // pixels of drag -> the same scale as a PC mouse ("Mouse X" is about 0.1 per pixel)
-                Vector2 d = (t.position - lastLook) * (1080f / Screen.height) * 0.12f;
-                TInput.look += d;
+                TInput.look += (t.position - lastLook) * (1080f / Screen.height) * LookSpeed;
                 lastLook = t.position;
             }
         }
@@ -255,12 +313,26 @@ public class TouchControls : MonoBehaviour
         Vector2 d = Vector2.ClampMagnitude(p - stickCenter, stickRadius);
         stickKnob.anchoredPosition = d;
         Vector2 v = d / stickRadius;
-        TInput.move = v.magnitude < 0.15f ? Vector2.zero : v;
+        TInput.move = v.magnitude < 0.12f ? Vector2.zero : v;
+    }
+
+    void StickUp()
+    {
+        stickFinger = -1;
+        TInput.move = Vector2.zero;
+        stickKnob.anchoredPosition = Vector2.zero;
+        stickCenter = stickHome;
+        Place(stickBase, stickCenter);
+        stickRing.color = new Color(1f, 1f, 1f, 0.4f);
+        knobFill.color = new Color(1f, 1f, 1f, 0.5f);
     }
 
     void Press(Btn b, bool on)
     {
-        b.img.color = new Color(1f, 1f, 1f, on ? 0.5f : 0.28f);
+        b.on = on;
+        b.fill.color = on ? FillOn : FillIdle;
+        b.ring.color = on ? RingOn : RingIdle;
+        b.rt.localScale = Vector3.one * (on ? 0.92f : 1f);
         if (b.scroll) { if (on) TInput.scroll += 1f; return; }
         foreach (var k in b.keys)
         {
@@ -272,7 +344,8 @@ public class TouchControls : MonoBehaviour
     void ReleaseAll()
     {
         foreach (var b in btns) if (b.finger >= 0) { b.finger = -1; Press(b, false); }
-        stickFinger = lookFinger = -1;
+        lookFinger = -1;
+        if (stickFinger >= 0) StickUp();
         TInput.move = Vector2.zero;
     }
 

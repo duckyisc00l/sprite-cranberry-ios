@@ -85,6 +85,7 @@ jobs:
       - name: Unity (${{ inputs.mode }})
         env:
           CI_BUNDLE_ID: ${{ inputs.bundle_id }}
+          CI_BUILD_NUMBER: ${{ github.run_number }}
         run: |
           set +e
           method=CI.Build.Compile; [ "${{ inputs.mode }}" != compile ] && method=CI.Build.iOS
@@ -223,6 +224,8 @@ jobs:
     with:
       app_artifact: unity-sim-app
       wait: 60
+      steps_file: ci/sim/steps/SpriteCranberry.txt
+      axe_version: v1.6.0
   publish:
     needs: [export, ipa, simbuild, sim]
     if: always()

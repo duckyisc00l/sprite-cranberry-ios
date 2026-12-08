@@ -35,7 +35,67 @@ namespace CI
         {
             var t = System.Type.GetType("CI.UrpSetup, Assembly-CSharp-Editor");
             if (t != null) t.GetMethod("Run").Invoke(null, null);
+            SetIcon();
+            var bn = System.Environment.GetEnvironmentVariable("CI_BUILD_NUMBER");
+            if (!string.IsNullOrEmpty(bn)) { PlayerSettings.iOS.buildNumber = bn; Debug.Log("CI: iOS build number " + bn); }
         }
+
+        // The app icon: Assets/CI_Icon/AppIcon.png (1024x1024, no transparency), put on every iOS icon
+        // slot; Unity scales it to each size the iPhone needs.
+        static void SetIcon()
+        {
+            const string p = "Assets/CI_Icon/AppIcon.png";
+            if (!File.Exists(p)) return;
+            AssetDatabase.ImportAsset(p, ImportAssetOptions.ForceUpdate);
+            if (AssetImporter.GetAtPath(p) is TextureImporter imp)
+            {
+                imp.textureType = TextureImporterType.Default;
+                imp.isReadable = true;
+                imp.mipmapEnabled = false;
+                imp.npotScale = TextureImporterNPOTScale.None;
+                imp.textureCompression = TextureImporterCompression.Uncompressed;
+                imp.alphaSource = TextureImporterAlphaSource.None;
+                imp.SaveAndReimport();
+            }
+            var tex = AssetDatabase.LoadAssetAtPath<Texture2D>(p);
+            if (tex == null) { Debug.Log("CI: icon did not import"); return; }
+            int n = 0;
+#if UNITY_2021_2_OR_NEWER
+            var ios = UnityEditor.Build.NamedBuildTarget.iOS;
+            PlayerSettings.SetIcons(UnityEditor.Build.NamedBuildTarget.Unknown, new[] { tex }, IconKind.Any);
+            foreach (var kind in PlayerSettings.GetSupportedIconKinds(ios))
+            {
+                var icons = PlayerSettings.GetPlatformIcons(ios, kind);
+                foreach (var ic in icons) { ic.SetTextures(tex); n++; }
+                PlayerSettings.SetPlatformIcons(ios, kind, icons);
+            }
+#else
+            PlayerSettings.SetIconsForTargetGroup(BuildTargetGroup.Unknown, new[] { tex });
+            foreach (var kind in PlayerSettings.GetSupportedIconKindsForPlatform(BuildTargetGroup.iOS))
+            {
+                var icons = PlayerSettings.GetPlatformIcons(BuildTargetGroup.iOS, kind);
+                foreach (var ic in icons) { ic.SetTextures(tex); n++; }
+                PlayerSettings.SetPlatformIcons(BuildTargetGroup.iOS, kind, icons);
+            }
+#endif
+            AssetDatabase.SaveAssets();
+            Debug.Log("CI: app icon set on " + n + " iOS icon slots");
+        }
+
+#if UNITY_IOS
+        // ProMotion: without this key iOS keeps apps at 60 Hz on 120 Hz iPhones
+        [UnityEditor.Callbacks.PostProcessBuild(100)]
+        public static void AfterBuild(BuildTarget target, string path)
+        {
+            if (target != BuildTarget.iOS) return;
+            var plistPath = Path.Combine(path, "Info.plist");
+            var pl = new UnityEditor.iOS.Xcode.PlistDocument();
+            pl.ReadFromFile(plistPath);
+            pl.root.SetBoolean("CADisableMinimumFrameDurationOnPhone", true);
+            pl.WriteToFile(plistPath);
+            Debug.Log("CI: Info.plist CADisableMinimumFrameDurationOnPhone = true");
+        }
+#endif
 
         public static void iOS()
         {
