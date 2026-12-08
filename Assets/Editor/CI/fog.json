@@ -1,11 +1,26 @@
 {
- "Assets/SCENES/Secret Scene.unity": {
-  "light_scale": 0.03141592648823999
- },
  "Assets/SCENES/Menu Scene.unity": {
-  "light_scale": 1.0771175214922644
+  "light_scale": 1.0771175214922644,
+  "sky_top": [0.26, 0.28, 0.34],
+  "sky_middle": [0.15, 0.16, 0.19],
+  "sky_bottom": [0.06, 0.06, 0.06]
  },
  "Assets/SCENES/Game Scene.unity": {
-  "light_scale": 0.3100657256654217
+  "light_scale": 0.3100657256654217,
+  "fog_mode": "exp",
+  "fog_density": 0.085,
+  "fog_color": [0.21, 0.225, 0.27],
+  "sky_top": [0.26, 0.28, 0.34],
+  "sky_middle": [0.15, 0.16, 0.19],
+  "sky_bottom": [0.06, 0.06, 0.06]
+ },
+ "Assets/SCENES/Secret Scene.unity": {
+  "light_scale": 0.03141592648823999,
+  "fog_mode": "exp",
+  "fog_density": 0.085,
+  "fog_color": [0.21, 0.225, 0.27],
+  "sky_top": [0.26, 0.28, 0.34],
+  "sky_middle": [0.15, 0.16, 0.19],
+  "sky_bottom": [0.06, 0.06, 0.06]
  }
 }

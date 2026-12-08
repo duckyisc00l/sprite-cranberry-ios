@@ -16,8 +16,7 @@ Material:
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
   stringTagMap: {}
-  disabledShaderPasses:
-  - MOTIONVECTORS
+  disabledShaderPasses: []
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
@@ -31,10 +30,6 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: {}
     m_Floats:
-    - _Cull: 2.0
-    - _ZWrite: 1.0
-    - _DstBlend: 0.0
-    - _SrcBlend: 1.0
       _AddPrecomputedVelocity: 0
       _CullMode: 2
       _EditorExpendedAreas: 0
