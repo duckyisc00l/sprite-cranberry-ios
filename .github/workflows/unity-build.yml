@@ -103,6 +103,12 @@ jobs:
               n=$(find proj/Library/Il2cppBuildCache -name '*.cpp' 2>/dev/null | wc -l)
               echo "--- $(date +%H:%M) $(grep -c 'Compiling shader' out/unity.log 2>/dev/null) shader compiles; il2cpp pid=${pid:-none} cpu=${cpu:-0} cpp=$n; $(grep -v '^$' out/unity.log 2>/dev/null | tail -1 | cut -c1-120)"
               if [ -n "$pid" ] && [ "$cpu" = "$lastcpu" ]; then idle=$((idle+2)); else idle=0; fi; lastcpu=$cpu
+              # Unity 2021.3 on Linux: bee_backend can stall at 0% CPU; killing it lets a fresh one carry on
+              # (discussions.unity.com "Bee_backend hangs indefinitely ... Ubuntu (Unity 2021.3.45f2)")
+              if [ "$idle" -ge 6 ] && [ "${beekills:-0}" -lt 4 ]; then
+                bpid=$(pgrep -P "$pid" -f bee_backend | head -1)
+                if [ -n "$bpid" ]; then echo "bee_backend $bpid stalled: killing it" | tee -a out/bee-kills.txt; kill -9 "$bpid"; beekills=$((${beekills:-0}+1)); idle=0; fi
+              fi
               if [ "$idle" -ge 20 ]; then
                 echo "il2cpp stuck: no CPU for 20 min" | tee out/il2cpp-stuck.txt
                 ps -eo pid,ppid,stat,etime,cputime,wchan:20,args --forest | cut -c1-250 >> out/il2cpp-stuck.txt
