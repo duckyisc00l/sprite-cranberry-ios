@@ -84,6 +84,23 @@ namespace CI
                     }
                     cams++;
                 }
+                // HDRP drew the hands and held item with a second camera that didn't clear the screen. A
+                // URP base camera always clears, so that camera hid the whole house (black screen with the
+                // flashlight showing). Stack it on the main camera as an overlay instead.
+                var screenCams = Object.FindObjectsOfType<Camera>(true).Where(c => c.targetTexture == null).OrderBy(c => c.depth).ToList();
+                if (screenCams.Count > 1)
+                {
+                    var bd = screenCams[0].GetUniversalAdditionalCameraData();
+                    bd.renderType = CameraRenderType.Base;
+                    foreach (var c in screenCams.Skip(1))
+                    {
+                        var od = c.GetUniversalAdditionalCameraData();
+                        od.renderType = CameraRenderType.Overlay;
+                        od.renderPostProcessing = false;   // the main camera's post effects already run once
+                        if (!bd.cameraStack.Contains(c)) bd.cameraStack.Add(c);
+                        Debug.Log("CI URP: " + sc + ": camera " + c.name + " (depth " + c.depth + ") stacked on " + screenCams[0].name + " (depth " + screenCams[0].depth + ")");
+                    }
+                }
                 var e = FindEntry(fogText, sc);
                 if (e != null && e.fog_density > 0)
                 {

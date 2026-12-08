@@ -28,3 +28,14 @@ wait 3
 shot 6-take
 wait 10
 shot 7-later
+# MENU (top left) back to the cans menu; the GRAPHICS / 120 FPS switches show top right
+hold 29 632 0.3
+wait 8
+shot 8-menu-switches
+# GRAPHICS -> LOW, then play again to see the light mode
+hold 25 80 0.3
+wait 2
+shot 9-graphics-low
+hold 135 430 0.4
+wait 14
+shot 10-level-low
