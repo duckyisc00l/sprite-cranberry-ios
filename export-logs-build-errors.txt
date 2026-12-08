@@ -1,0 +1,87 @@
+25:[Licensing::Module] Error: Access token is unavailable; failed to update
+26-[Licensing::Client] Successfully updated license
+27-[Licensing::Client] Successfully resolved entitlement details
+28-[Licensing::Module] Serial number assigned to: "F4-JH8B-XEFD-84YN-M5Q4-XXXX"
+138:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+139:ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+140:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+141:ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+142:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+143:ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+144-ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+145:FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+146-Forced to initialize FMOD to to the device driver's system output rate 48000, this may impact performance and/or give inconsistent experiences compared to selected sample rate 48000
+147-ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+148:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+149:ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+150:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+151:ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+152:ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+153:ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+154-ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+155:FMOD failed to initialize the output device.: "Error initializing output device. " (60)
+156-FMOD initialized on nosound output
+157-[Subsystems] No new subsystems found in resolved package list.
+158-Package Manager log level set to [2]
+1369:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+1370:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,55): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+1371:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(11,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+1372:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(13,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+1373:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(11,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+1374:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(7,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+1375-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/JsonISerializableContract.cs(7,35): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+1376-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataGetter.cs(5,59): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+1377-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/JsonObjectContract.cs(16,36): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3303:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3304:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,55): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3305:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(11,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3306:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(13,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3307:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(11,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3308:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(7,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3309-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/JsonISerializableContract.cs(7,35): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3310-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataGetter.cs(5,59): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+3311-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/JsonObjectContract.cs(16,36): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+4087:UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+4088:UnityEngine.DebugLogHandler:LogException(Exception, Object)
+4089:UnityEngine.Logger:LogException(Exception, Object)
+4090:UnityEngine.Debug:LogException(Exception)
+4091-UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair(List`1, Action`1, List`1, Action`1, Boolean) (at /home/bokken/build/output/unity/unity/Editor/Mono/BuildPipeline/BuildPipelineInterfaces.cs:415)
+4092-UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess(BuildReport) (at /home/bokken/build/output/unity/unity/Editor/Mono/BuildPipeline/BuildPipelineInterfaces.cs:434)
+4093-UnityEditor.BuildPipeline:BuildPlayerInternalNoCheck(String[], String, String, BuildTargetGroup, BuildTarget, Int32, BuildOptions, String[], Boolean)
+5068:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+5069:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,55): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+5070-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Utilities/JavaScriptUtils.cs(460,89): warning CS0436: The type 'NotNullWhenAttribute' in '/home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Assets/Scripts/Newtonsoft.Json/System/Diagnostics/CodeAnalysis/NotNullWhenAttribute.cs' conflicts with the imported type 'NotNullWhenAttribute' in 'mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089'. Using the type defined in '/home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Assets/Scripts/Newtonsoft.Json/System/Diagnostics/CodeAnalysis/NotNullWhenAttribute.cs'.
+5071:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(11,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+5072:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(13,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+5073:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(11,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+5074:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(7,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+5075-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataGetter.cs(5,59): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+5076-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataSetter.cs(3,71): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+5077-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/IValueProvider.cs(5,38): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+6720:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+6721:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(19,55): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+6722-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Utilities/JavaScriptUtils.cs(460,89): warning CS0436: The type 'NotNullWhenAttribute' in '/home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Assets/Scripts/Newtonsoft.Json/System/Diagnostics/CodeAnalysis/NotNullWhenAttribute.cs' conflicts with the imported type 'NotNullWhenAttribute' in 'mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089'. Using the type defined in '/home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Assets/Scripts/Newtonsoft.Json/System/Diagnostics/CodeAnalysis/NotNullWhenAttribute.cs'.
+6723:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(11,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+6724:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorContext.cs(13,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+6725:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(11,31): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+6726:Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ErrorEventArgs.cs(7,16): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+6727-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataGetter.cs(5,59): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+6728-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataSetter.cs(3,71): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+6729-Assets/Scripts/Newtonsoft.Json/Newtonsoft/Json/Serialization/IValueProvider.cs(5,38): warning CS8632: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
+16693:Exception: Unity.IL2CPP.Building.BuilderFailedException: Build failed with 1 successful nodes and 0 failed ones
+16694:Error: Internal build system error. Backend exited with code 137.
+16695-STDOUT:
+16696-Finished compiling graph: 3 nodes, 3 flattened edges (3 ToBuild, 0 ToUse), maximum node priority 3
+16697-[BUSY       6s] IL2CPP_CodeGen /home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Library/Il2cppBuildCache/iOS/buildstate/artifacts/il2cpp_conv_en0t.traceevents
+16715:Rethrow as BuildFailedException: Exception of type 'UnityEditor.Build.BuildFailedException' was thrown.
+16716-  at UnityEditor.iOS.iOSBuildPostprocessor.PostProcess (UnityEditor.Modules.BuildPostProcessArgs args) [0x00014] in /home/bokken/build/output/unity/unity/PlatformDependent/iPhonePlayer/Extensions/Common/ExtensionModule.cs:49 
+16717-  at UnityEditor.Modules.DefaultBuildPostprocessor.PostProcess (UnityEditor.Modules.BuildPostProcessArgs args, UnityEditor.BuildProperties& outProperties) [0x00001] in /home/bokken/build/output/unity/unity/Editor/Mono/Modules/DefaultBuildPostprocessor.cs:28 
+16718-  at UnityEditor.PostprocessBuildPlayer.Postprocess (UnityEditor.BuildTargetGroup targetGroup, UnityEditor.BuildTarget target, System.Int32 subtarget, System.String installPath, System.String companyName, System.String productName, System.Int32 width, System.Int32 height, UnityEditor.BuildOptions options, UnityEditor.RuntimeClassRegistry usedClassRegistry, UnityEditor.Build.Reporting.BuildReport report) [0x000e5] in /home/bokken/build/output/unity/unity/Editor/Mono/BuildPipeline/PostprocessBuildPlayer.cs:370 
+16747:CI BUILD ERROR [Build player]: Building Player failed
+16749-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+16750-UnityEngine.Logger:Log (UnityEngine.LogType,object)
+16768:CI BUILD ERROR [Cross-compiling assemblies]: Exception: Unity.IL2CPP.Building.BuilderFailedException: Build failed with 1 successful nodes and 0 failed ones
+16769:Error: Internal build system error. Backend exited with code 137.
+16770-STDOUT:
+16771-Finished compiling graph: 3 nodes, 3 flattened edges (3 ToBuild, 0 ToUse), maximum node priority 3
+16772-[BUSY       6s] IL2CPP_CodeGen /home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Library/Il2cppBuildCache/iOS/buildstate/artifacts/il2cpp_conv_en0t.traceevents

@@ -1,0 +1,34 @@
+unity exit 1
+C# errors: 0
+CI BUILD RESULT: Failed errors=3 (phone, 441 s)
+CI BUILD ERROR [Build player]: Building Player failed
+CI.Build:Export (bool,string) (at Assets/Editor/CI/Build.cs:88)
+CI.Build:iOSBoth () (at Assets/Editor/CI/Build.cs:50)
+
+(Filename: Assets/Editor/CI/Build.cs Line: 88)
+
+CI BUILD ERROR [Preprocess Player]: MissingReferenceException: The variable m_AtlasTextures of TMP_FontAsset doesn't exist anymore.
+You probably need to reassign the m_AtlasTextures variable of the 'TMP_FontAsset' script in the inspector.
+CI.Build:Export (bool,string) (at Assets/Editor/CI/Build.cs:88)
+CI.Build:iOSBoth () (at Assets/Editor/CI/Build.cs:50)
+
+(Filename: Assets/Editor/CI/Build.cs Line: 88)
+
+CI BUILD ERROR [Cross-compiling assemblies]: Exception: Unity.IL2CPP.Building.BuilderFailedException: Build failed with 1 successful nodes and 0 failed ones
+Error: Internal build system error. Backend exited with code 137.
+STDOUT:
+Finished compiling graph: 3 nodes, 3 flattened edges (3 ToBuild, 0 ToUse), maximum node priority 3
+[BUSY       6s] IL2CPP_CodeGen /home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Library/Il2cppBuildCache/iOS/buildstate/artifacts/il2cpp_conv_en0t.traceevents
+[1/2        8s] IL2CPP_CodeGen /home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Library/Il2cppBuildCache/iOS/buildstate/artifacts/il2cpp_conv_en0t.traceevents
+*** il2cpp requires additional run (8.08 seconds), 1 items updated, 2 evaluated
+*** Additional run caused by: contents change of /home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Library/Il2cppBuildCache/iOS/il2cppOutput
+STDERR:
+[W] opendir() failed: /home/runner/work/sprite-cranberry-ios/sprite-cranberry-ios/proj/Library/Il2cppBuildCache/iOS/il2cppOutput/Symbols
+
+   at il2cpp.Program.DoRun(String[] args, RuntimePlatform platform, Il2CppCommandLineArguments il2CppCommandLineArguments, BuildingOptions buildingOptions, Boolean throwExceptions) in /Users/bokken/build/output/unity/il2cpp/il2cpp/Program.cs:line 339
+CI.Build:Export (bool,string) (at Assets/Editor/CI/Build.cs:88)
+CI.Build:iOSBoth () (at Assets/Editor/CI/Build.cs:50)
+
+(Filename: Assets/Editor/CI/Build.cs Line: 88)
+
+CI BUILD RESULT: Failed errors=3 (phone, 441 s)
