@@ -159,7 +159,7 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-        with: { path: lab, sparse-checkout: ci/sim }
+        with: { path: lab, sparse-checkout: "ci/sim\nci/ccache" }
       - uses: actions/download-artifact@v4
         with: { name: xcode-project, path: ios }
       - name: Build and run in the iPhone Simulator
@@ -172,6 +172,15 @@ jobs:
           [ "$xc" = 0 ] || exit 1
           app=$(find dd/Build/Products -maxdepth 2 -name '*.app' | head -1); cd ..
           lab/ci/sim/run.sh "ios/$app" out/sim 40
+      - name: Restore the compile cache (ccache)
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.ccache
+          key: ccache-${{ inputs.name }}-dev-${{ github.run_id }}
+          restore-keys: ccache-${{ inputs.name }}-dev-
+      - name: Compile through ccache (only C++ whose content changed is compiled again)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: CI_DIR=$( [ -d lab/ci ] && echo lab/ci || echo ci ); "$CI_DIR/ccache/setup.sh"
       - name: Build unsigned IPA
         if: inputs.mode == 'ipa' || inputs.mode == 'both'
         run: |
@@ -180,7 +189,7 @@ jobs:
           set +e
           # TERM=dumb: Unity's IL2CPP tool (.NET) crashes in System.ConsolePal ("Array dimensions exceeded") with the runner's TERM.
           TERM=dumb xcodebuild -project Unity-iPhone.xcodeproj -scheme Unity-iPhone -configuration Release -sdk iphoneos \
-            -destination 'generic/platform=iOS' -derivedDataPath dd \
+            -destination 'generic/platform=iOS' -derivedDataPath dd $XC_CCACHE \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build > ../out/xcodebuild.log 2>&1
           xc=$?; echo "xcodebuild exit $xc" | tee -a ../out/log.txt
           grep -E "error:|\*\* BUILD" ../out/xcodebuild.log | head -40 | tee -a ../out/log.txt
@@ -188,6 +197,15 @@ jobs:
           app=$(find dd/Build/Products -maxdepth 2 -name '*.app' | head -1); [ -n "$app" ] || exit 1
           mkdir -p Payload && cp -R "$app" Payload/ && zip -qry "../${{ inputs.name }}.ipa" Payload
           cd .. && ls -la *.ipa | tee -a out/log.txt
+      - name: Compile cache stats
+        if: always()
+        run: CI_DIR=$( [ -d lab/ci ] && echo lab/ci || echo ci ); "$CI_DIR/ccache/setup.sh" stats | tee -a out/ccache.txt
+      - name: Save the compile cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.ccache
+          key: ccache-${{ inputs.name }}-dev-${{ github.run_id }}
       - name: Publish the IPA as a release
         if: inputs.mode == 'ipa' || inputs.mode == 'both'
         env: { GH_TOKEN: "${{ github.token }}" }
@@ -202,13 +220,24 @@ jobs:
     runs-on: macos-15-intel
     timeout-minutes: 90
     steps:
+      - uses: actions/checkout@v4
+        with: { path: lab, sparse-checkout: "ci/ccache" }
       - uses: actions/download-artifact@v4
         with: { name: xcode-project-sim, path: ios }
+      - name: Restore the compile cache (ccache)
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.ccache
+          key: ccache-${{ inputs.name }}-sim-${{ github.run_id }}
+          restore-keys: ccache-${{ inputs.name }}-sim-
+      - name: Compile through ccache (only C++ whose content changed is compiled again)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: CI_DIR=$( [ -d lab/ci ] && echo lab/ci || echo ci ); "$CI_DIR/ccache/setup.sh"
       - name: Build for the iPhone Simulator (x86_64; Apple-chip Macs run it through Rosetta)
         run: |
           mkdir -p out; cd ios; set +e
           TERM=dumb xcodebuild -project Unity-iPhone.xcodeproj -scheme Unity-iPhone -configuration Release -sdk iphonesimulator \
-            -destination 'generic/platform=iOS Simulator' -derivedDataPath dd ARCHS=x86_64 ONLY_ACTIVE_ARCH=NO EXCLUDED_ARCHS="" \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath dd ARCHS=x86_64 ONLY_ACTIVE_ARCH=NO EXCLUDED_ARCHS="" $XC_CCACHE \
             DEBUG_INFORMATION_FORMAT=dwarf COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO build > ../out/xcodebuild-sim.log 2>&1
           xc=$?; echo "xcodebuild (simulator) exit $xc" | tee ../out/sim-build.txt; grep -E "error:|\*\* BUILD" ../out/xcodebuild-sim.log | head -30 | tee -a ../out/sim-build.txt
           [ "$xc" = 0 ] || exit 1
@@ -216,15 +245,26 @@ jobs:
           mkdir -p ../sim/Payload && cp -R "$app" ../sim/Payload/ && (cd ../sim && zip -qry app.zip Payload)
       - uses: actions/upload-artifact@v4
         with: { name: unity-sim-app, path: sim/app.zip }
+      - name: Compile cache stats
+        if: always()
+        run: CI_DIR=$( [ -d lab/ci ] && echo lab/ci || echo ci ); "$CI_DIR/ccache/setup.sh" stats | tee -a out/ccache.txt
+      - name: Save the compile cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.ccache
+          key: ccache-${{ inputs.name }}-sim-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: simbuild-logs, path: out }
   sim:
-    needs: simbuild
+    # starts alongside simbuild (not after it): the simulator boots on its own Mac while the app compiles
+    needs: export
     if: inputs.mode == 'both'
     uses: ./.github/workflows/fast-sim.yml
     with:
       app_artifact: unity-sim-app
+      wait_for_app: 90
       wait: 60
       steps_file: ci/sim/steps/SpriteCranberry.txt
       axe_version: v1.6.0

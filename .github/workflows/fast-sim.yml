@@ -12,6 +12,7 @@ on:
       steps_file: { type: string, default: "", description: "ci/sim steps file in the repo (taps, shots, expects)" }
       axe_version: { type: string, default: "", description: "e.g. v1.6.0 for landscape games (see ci/sim/run.sh)" }
       arm_grace: { type: number, default: 240, description: "seconds the Intel job waits for an Apple-chip Mac" }
+      wait_for_app: { type: number, default: 0, description: "minutes to wait for app_artifact to be uploaded: lets the caller start this job alongside the job that builds the app, so the simulator boots while the app compiles" }
 jobs:
   arm:
     runs-on: macos-15
@@ -26,6 +27,10 @@ jobs:
       - name: Get the iPhone Simulator ready in the background (boot, AXe, tools)
         if: steps.go.outputs.run == 'yes'
         run: (SIM_PREP_BOOT=1 nohup ci/sim/prep.sh > /dev/null 2>&1 &)   # nothing is built in this job: boot right away
+      - name: Wait for the app to be built (the simulator boots meanwhile)
+        if: steps.go.outputs.run == 'yes' && inputs.wait_for_app > 0
+        env: { NAME: "${{ inputs.app_artifact }}", MINUTES: "${{ inputs.wait_for_app }}" }
+        run: ci/sim/wait-artifact.sh "$NAME" "$MINUTES"
       - uses: actions/download-artifact@v4
         if: steps.go.outputs.run == 'yes'
         with: { name: "${{ inputs.app_artifact }}", path: simapp }
@@ -48,6 +53,10 @@ jobs:
       - name: Get the iPhone Simulator ready in the background (boot, AXe, tools)
         if: steps.go.outputs.run == 'yes'
         run: (SIM_PREP_BOOT=1 nohup ci/sim/prep.sh > /dev/null 2>&1 &)
+      - name: Wait for the app to be built (the simulator boots meanwhile)
+        if: steps.go.outputs.run == 'yes' && inputs.wait_for_app > 0
+        env: { NAME: "${{ inputs.app_artifact }}", MINUTES: "${{ inputs.wait_for_app }}" }
+        run: ci/sim/wait-artifact.sh "$NAME" "$MINUTES"
       - uses: actions/download-artifact@v4
         if: steps.go.outputs.run == 'yes'
         with: { name: "${{ inputs.app_artifact }}", path: simapp }
